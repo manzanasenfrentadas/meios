@@ -1,0 +1,330 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:16.120
+Muy buenas, yo soy Albert de Ambrick Mac para los amigos, y este es el Manzana Sin formandas
+
+2
+00:00:16.120 --> 00:00:26.640
+del viernes 24 de julio de dos mil veintiséis, arrancamos, y es que Open ahi ha comenzado
+
+3
+00:00:26.640 --> 00:00:33.960
+este jueves 23 de julio, el despliegue de health en chavgpt, para usuarios mayores de edad en
+
+4
+00:00:33.960 --> 00:00:41.240
+estados unidos, la función está llegando a la web y a la iphone en los planes free go plus y pro,
+
+5
+00:00:41.240 --> 00:00:48.000
+de momento no está disponible en España, y la nueva edad se está en que permite conectar de forma
+
+6
+00:00:48.000 --> 00:00:56.620
+voluntaria a pel health y determinados historiales médicos combatibles, con ese permiso chatgpt
+
+7
+00:00:56.620 --> 00:01:03.260
+puede utilizar datos personales como medicamentos, resultados de laboratorio, visitas médicas,
+
+8
+00:01:03.260 --> 00:01:11.420
+actividad, sueño o entrenamientos para responder con más contexto, por ejemplo, puede comprobar
+
+9
+00:01:11.420 --> 00:01:16.340
+un nuevo análisis con los anteriores, resumir que ha cambiado desde la última consulta,
+
+10
+00:01:16.340 --> 00:01:23.020
+ayudarte a preparar preguntas para el médico o buscar relaciones entre tu descanso y tu actividad
+
+11
+00:01:23.020 --> 00:01:29.260
+física, la idea no es que tengamos que subir una y otra vez los mismos informes, sino que el
+
+12
+00:01:29.260 --> 00:01:36.580
+sistema pueda trabajar con una historia más completa, y aquí conviene precisar algo importante,
+
+13
+00:01:36.580 --> 00:01:44.300
+esto no es una función creada por apel ni integrada dentro de la aplicación salud, es chatgpt
+
+14
+00:01:44.300 --> 00:01:52.540
+solicitando acceso a la información que el usuario guarda en apel health, apel actúa como
+
+15
+00:01:52.540 --> 00:02:01.820
+repositorio y como pasarela de permisos, pero el análisis lo realiza OpenAi. OpenAi ya
+
+16
+00:02:01.820 --> 00:02:08.020
+probaba un espacio dedicado a la salud con un grupo limitado, ahora la información conectada
+
+17
+00:02:08.020 --> 00:02:14.620
+podrá utilizarse, siempre insistimos con el permiso del usuario con versaciones normales,
+
+18
+00:02:14.620 --> 00:02:22.260
+la salud deja así de ser una consulta aislada y pasa a convertirse en contexto personal,
+
+19
+00:02:22.820 --> 00:02:29.940
+y precisamente ahí está lo más interesante y también lo más delicado. OpenAi asegura que los
+
+20
+00:02:29.940 --> 00:02:38.420
+historiales, los datos de apel health y las conversaciones que los usuarios utilicen no servirán para
+
+21
+00:02:38.420 --> 00:02:47.300
+entrenar sus modelos ni para orientar publicidad, chatgpt pedirá permiso antes de emplearlos, salvo que
+
+22
+00:02:47.300 --> 00:02:55.700
+autorizamos un acceso permanente, si desconectamos una fuente, sus datos singronizados se deberían eliminar
+
+23
+00:02:55.700 --> 00:03:03.540
+en un máximo de 30 días, aunque lo escrito en una conversación seguirá ahí hasta que borremos ese chat,
+
+24
+00:03:03.540 --> 00:03:11.020
+son controles importantes pero no eliminan el riesgo, los datos médicos no son como una lista de
+
+25
+00:03:11.020 --> 00:03:18.700
+reproducción, son una de las informaciones más sensibles que podemos compartir, cuanto más útil
+
+26
+00:03:18.700 --> 00:03:26.780
+resulte conectarlos más fácil será conceder ese acceso sin pensarlo demasiado. También debemos separar
+
+27
+00:03:26.780 --> 00:03:34.580
+dos cosas, explicar información médica no es lo mismo que diagnosticar, la inteligencia artificial puede
+
+28
+00:03:34.580 --> 00:03:42.580
+traducir un informe, ordenar una cronología y ayudarnos a formular preguntas pero puede equivocarse,
+
+29
+00:03:42.580 --> 00:03:50.980
+como cualquier y ya de vecino, ignorar contexto o responder con demasiado seguridad, la frontera debería
+
+30
+00:03:50.980 --> 00:03:59.300
+ser clara, utilizarla para entender mejor la información no para delegar decisiones médicas importantes.
+
+31
+00:04:00.260 --> 00:04:06.500
+Cuanto más conoce la inteligencia artificial sobre nosotros, más útil puede ser, pero en salud
+
+32
+00:04:06.500 --> 00:04:13.860
+esa utilidad puede llegar siempre acompañada de una responsabilidad mucho mayor y mientras
+
+33
+00:04:13.860 --> 00:04:19.780
+open ahí intenta entrar en una de las partes más privadas de nuestra vida, Apple prepara otra forma
+
+34
+00:04:19.780 --> 00:04:26.820
+de estar presente en nuestro día a día, pero esta vez dentro del coche os los plico en la siguiente
+
+35
+00:04:26.820 --> 00:04:33.980
+noticia y es que Apple y Ford han anunciado que Apple Maps integrará directamente los futuros
+
+36
+00:04:33.980 --> 00:04:40.180
+vehículos eléctricos de Ford construidos sobre su nueva plataforma universal, los primeros
+
+37
+00:04:40.180 --> 00:04:48.940
+modelos compatibles llegarían en 2027, la clave está en la palabra directamente, no hablamos únicamente
+
+38
+00:04:48.940 --> 00:04:55.460
+de conectar un iPhone y proyectar carplay en la pantalla, Ford utiliza un nuevo kit de Apple llamado
+
+39
+00:04:55.460 --> 00:05:03.140
+MapKit Ford Automotive para incorporar y personalizar Apple Maps dentro de su propio sistema de vehículo,
+
+40
+00:05:03.140 --> 00:05:09.300
+la analgación ofrecerá a indicaciones girogiro con lenguaje natural, tráfico a incidencias en tiempo real,
+
+41
+00:05:09.300 --> 00:05:15.740
+búsqueda de lugares y rutas específicas para coches eléctricos, entre otras funciones estará el
+
+42
+00:05:15.740 --> 00:05:21.980
+prea condicionamiento de la batería que permite preparar su temperatura antes de llegar a un cargador para
+
+43
+00:05:21.980 --> 00:05:27.300
+mejorar la velocidad de carga, Ford también utilizará información de las carreteras proporcionadas
+
+44
+00:05:27.300 --> 00:05:34.060
+por Apple Maps para desarrollar su próxima generación de blue cruise, su sistema de conducción manos
+
+45
+00:05:34.060 --> 00:05:41.140
+libres en autopista, aquí también hace falta un matiz, abre la puerta a los mapas y datos, pero Ford
+
+46
+00:05:41.140 --> 00:05:47.300
+sigue siendo responsable del sistema que conduce el vehículo, el modelo puede atraer a marcas que no
+
+47
+00:05:47.300 --> 00:05:53.340
+quieren entregar toda su interfaz a carplay y ultra, pero sí aprovechar una categoría ya desarrollada,
+
+48
+00:05:53.340 --> 00:05:59.860
+Ford conserva su identidad, el control del vehículo y sus servicios, y Apple aporta la navegación,
+
+49
+00:05:59.860 --> 00:06:05.780
+Ford será uno de los primeros fabricantes en incorporarlo, lo que apunta una plataforma destinada a más
+
+50
+00:06:05.780 --> 00:06:12.460
+marcas, Apple asegura que no vinculará la ubicación y la actividad del mapa del vehículo con una persona,
+
+51
+00:06:12.460 --> 00:06:18.580
+aunque habrá que comprobar cómo convive esa promesa con los sistemas de cada fabricante.
+
+52
+00:06:18.580 --> 00:06:25.380
+La lectura estratégica es clara, Apple canceló su proyecto de fabricar un coche, pero no ha renunciado
+
+53
+00:06:25.380 --> 00:06:31.380
+al automóvil, puede que ya no quiera construir un vehículo completo, pero sí suministran algunas
+
+54
+00:06:31.380 --> 00:06:38.020
+de sus capas digitales. Apple no necesita fabricar el coche para construir que sus servicios formen
+
+55
+00:06:38.020 --> 00:06:44.740
+parte del vehículo. Y pasamos a la tercera y última noticia del día de hoy, y es que la
+
+56
+00:06:44.740 --> 00:06:52.780
+Comisión Europea ha impuesto a Google dos multas que suman 890 millones de euros. La primera de
+
+57
+00:06:52.780 --> 00:06:59.620
+460 millones afecta al buscador. Bruselas considera que Google favorece sus servicios de compras,
+
+58
+00:06:59.620 --> 00:07:06.100
+hoteles, transporte o resultados deportivos, frente a alternativas de terceros. La cuestión
+
+59
+00:07:06.100 --> 00:07:11.140
+no es que Google tenga prohibido mostrar sus productos. El problema reside en que, según la
+
+60
+00:07:11.140 --> 00:07:17.380
+Comisión, es que la empresa controla la puerta de entrada y al mismo tiempo coloca sus servicios
+
+61
+00:07:17.380 --> 00:07:24.140
+en posiciones más visibles, con elementos gráficos y filtros que sus competidores no reciben en las
+
+62
+00:07:24.140 --> 00:07:32.100
+mismas condiciones. La segunda multa de 430 millones afecta a Google Play, la tienda de aplicaciones
+
+63
+00:07:32.180 --> 00:07:39.340
+de Google. Los desarrolladores deberán poder informar 5T de ofertas alternativas fuera de la
+
+64
+00:07:39.340 --> 00:07:46.140
+tienda. La Comisión considera que Google limitó esa comunicación y mantuvo tarifas y condiciones
+
+65
+00:07:46.140 --> 00:07:53.100
+que seguían dificultando esas compras externas. Google tiene 60 días para poner fin a los
+
+66
+00:07:53.100 --> 00:08:00.460
+incumplimientos, y si no lo hace podría enfrentarse a penalizaciones periódicas de hasta el 5% de su
+
+67
+00:08:00.460 --> 00:08:08.380
+factoración mundial. La compañía también puede recurrir todas estas decisiones. Google ya está
+
+68
+00:08:08.380 --> 00:08:14.340
+probando cambios en el buscador y en sus condiciones para desarrolladores. La Comisión también estudiará
+
+69
+00:08:14.340 --> 00:08:21.060
+cómo aplicar estas reglas a iOverviews y a iMode, porque la inteligencia artificial abre el mismo
+
+70
+00:08:21.060 --> 00:08:27.860
+debate. ¿Quién recibe visibilidad y bajo qué condiciones? Esta noticia tiene una conexión muy
+
+71
+00:08:27.860 --> 00:08:34.580
+directa con Apple. En abril de 2025 la Comisión multó a Apple con 500 millones de euros por
+
+72
+00:08:34.580 --> 00:08:39.980
+restricciones similares a la hora de permitir que los desarrolladores informas en sobre ofertas externas
+
+73
+00:08:39.980 --> 00:08:45.660
+en la app store. Por eso resulta difícil sostener que Europa haya diseñado estas normas únicamente
+
+74
+00:08:45.660 --> 00:08:52.140
+contra Apple. Su aplicación puede ser discutible o demasiado compleja, pero el principio se está
+
+75
+00:08:52.140 --> 00:08:57.820
+utilizando contra distintos guardianes de acceso. Una multa tampoco mejora automáticamente la vida
+
+76
+00:08:57.820 --> 00:09:03.380
+del usuario. Pero lo importante es que si Google modifica de verdad el buscador y Google Play para
+
+77
+00:09:03.380 --> 00:09:10.080
+permitir más competencia, información y precios alternativos, da una sensación de que en cambios
+
+78
+00:09:10.080 --> 00:09:16.280
+visibles sirve para bastante poco. Esto ha sido el mazanas informadas de hoy,
+
+79
+00:09:16.280 --> 00:09:20.140
+esperamos que os haya gustado, que lo compartáis con los amigos y os esperamos esta noche
+
+80
+00:09:20.140 --> 00:09:26.220
+por aquello de las 23 horas en directo en el canal de YouTube y de Twitch para la grabación en
+
+81
+00:09:26.220 --> 00:09:28.220
+directo del mazanas enfrentadas.
+
+82
+00:09:28.220 --> 00:09:29.220
+Frente a todos.
+
