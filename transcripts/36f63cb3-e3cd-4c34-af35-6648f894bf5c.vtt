@@ -1,0 +1,338 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:18.480
+Hola hola que tal muy buenas a todos y bienvenidos al manzanas informadas del lunes 15 de junio de
+
+2
+00:00:18.480 --> 00:00:24.520
+2026, yo soy José Luis y os vamos a traer la noticias del mundo de la manzana y del mundo de la
+
+3
+00:00:24.520 --> 00:00:31.800
+tecnología, pero con el puntito que le damos siempre, el puntito con ella. Bueno, pues después
+
+4
+00:00:31.800 --> 00:00:40.440
+de la de la semana de la WWDC de 2026, del cual os hemos dado cumplida, cumplida información de
+
+5
+00:00:40.440 --> 00:00:46.400
+todo lo que de todas las cosías que hemos visto, nuestras opiniones y sub totalmente subjetivas y con
+
+6
+00:00:46.400 --> 00:00:52.000
+muchas tortas como ese, como en normal en nosotros, quería comenzar la semana, como yo siempre,
+
+7
+00:00:52.000 --> 00:00:57.840
+como yo siempre hago, con noticias un poquito más distintas, también de la manzana y del mundo de
+
+8
+00:00:57.840 --> 00:01:03.280
+la tecnología, pero que no tengan que ver tanto con esa WW, que tanto de la que ya tanto hemos
+
+9
+00:01:03.280 --> 00:01:10.920
+hablado y de la que tanto, ya incluso podréis estar cansados, artos enfadados o contentos según cada uno.
+
+10
+00:01:10.920 --> 00:01:18.120
+Y la primera noticia que os quería traer hoy, yo creo que es la noticia apagitándola de la conferencia
+
+11
+00:01:18.120 --> 00:01:24.480
+de desarrolladores de Apple, que es que, bueno, Antropic ha desactivado sus modelos de inteligencia
+
+12
+00:01:24.480 --> 00:01:31.720
+artificial más avanzados por restricciones que la impuesto Estados Unidos. Ha desactivado estos
+
+13
+00:01:31.720 --> 00:01:38.360
+modelos que son el Fable 5 y el Mito 5, después del que el gobierno pusiera una nueva restricción
+
+14
+00:01:38.360 --> 00:01:45.360
+relacionada con el tema de la Segúnidad Nacional y los controles de portación. En principio parece que el
+
+15
+00:01:45.360 --> 00:01:51.960
+gobierno había puesto unas limitaciones bastante difíciles para cumplir por el tema de, bueno,
+
+16
+00:01:51.960 --> 00:01:58.400
+por la parte de la compañía de Antropic, porque el gobierno pedía que este modelo estuviera inaccesible,
+
+17
+00:01:58.400 --> 00:02:04.840
+incluso dentro de Estados Unidos, para todas las personas que no fueran directamente de procedencia
+
+18
+00:02:04.840 --> 00:02:10.800
+estadounidense, es decir, que obviamente fuera de las fonteiras estuviera inaccesible, pero que también
+
+19
+00:02:10.800 --> 00:02:16.080
+dentro de las fonteiras de Estados Unidos, el person, las personas que quisieran tener acceso a
+
+20
+00:02:16.080 --> 00:02:22.160
+estos modelos, pues no lo tuvieran disponible para poderlo usar por temas de seguridad nacional.
+
+21
+00:02:22.160 --> 00:02:28.000
+Fijaos hasta donde ha llegado el tema de la inteligencia artificial para que el gobierno de Estados Unidos
+
+22
+00:02:28.000 --> 00:02:36.440
+intenta imponer estas restricciones, pues, bueno, tan pintores, casi tan varios pintas. Al final,
+
+23
+00:02:36.760 --> 00:02:44.280
+Antropic ante la dificultad de completar esta tarea, por ver, claro, cómo van a diciernir ellos
+
+24
+00:02:44.280 --> 00:02:49.840
+los que son dentro de Estados Unidos, los que son estadounidenses o no, es muy complicado, pues,
+
+25
+00:02:49.840 --> 00:02:55.360
+lo que ha tomado la determinación es ni para ti, ni para mí, pues, los desactivos y directamente,
+
+26
+00:02:55.360 --> 00:03:01.280
+si en alguna ocasión tengo la posibilidad de hacer esta distinción, pues los volveré, los volveré
+
+27
+00:03:02.240 --> 00:03:07.760
+activar. Esta decisión puede ser una decisión un tanto histórica, por decirlo alguna manera o crear
+
+28
+00:03:07.760 --> 00:03:12.480
+un antiguille después, ya que sobre todo los gobiernos siempre habían, y sobre todo el gobierno
+
+29
+00:03:12.480 --> 00:03:18.320
+estadounidense siempre han intervenido, en sobre todo en cuestiones de hardware, como ya comentamos por
+
+30
+00:03:18.320 --> 00:03:26.240
+ejemplo el banque, hicieron a Huawei o incluso, por ejemplo, las limitaciones de exportación que le
+
+31
+00:03:26.240 --> 00:03:33.640
+pusieron al powermark de la compañía de la manzana, por superar el gigaflop en su powermark
+
+32
+00:03:33.640 --> 00:03:41.840
+G4, incluso jarray de esto estichos lo convirtió en un anuncio que todos recordaréis con varios
+
+33
+00:03:41.840 --> 00:03:49.840
+tanques apuntando al powermark, digamos por ese ban de la Seguridad Nacional, que realizó el
+
+34
+00:03:49.840 --> 00:03:55.000
+gobierno de los Estados Unidos. También en otra noticia que ha salido, relativamente hace poco,
+
+35
+00:03:55.000 --> 00:04:02.360
+parece ser que Amazon ha tenido mucho que ver en este ban que le ha realizado la Casa Blanca,
+
+36
+00:04:02.360 --> 00:04:06.080
+o en esta petición que le ha realizado la Casa Blanca, porque parece ser que sus expertos
+
+37
+00:04:06.080 --> 00:04:12.880
+habían estado trasteando con estos modelos de antropic y habían visto según ellos a los unos
+
+38
+00:04:12.880 --> 00:04:19.960
+fallos de seguridad y trasladaron sus recomendaciones a la Casa Blanca, y esto ha hecho que el gobierno de los
+
+39
+00:04:19.960 --> 00:04:26.400
+Estados Unidos acelerara esas peticiones a antropic que de momento no han podido cumplir y por esos
+
+40
+00:04:26.400 --> 00:04:31.600
+todos los modelos están desactivados para todo el mundo. La segunda noticia que os quería
+
+41
+00:04:31.600 --> 00:04:36.960
+traer viene relacionada con la compañía de Samsung y es que parece que la compañía podría romper
+
+42
+00:04:36.960 --> 00:04:45.240
+una de sus más grandes tradiciones y es incorporar una pantalla de tecnología china en uno de sus
+
+43
+00:04:45.240 --> 00:04:51.320
+modelos tope de ganas del año que viene en concreto con el Samsung Galaxy S27. Parece ser que la
+
+44
+00:04:51.320 --> 00:04:57.760
+compañía se estaría planteando el utilizar pantalla soleb del fabricante china como boe para
+
+45
+00:04:57.760 --> 00:05:03.760
+para esta gama que es un poco, digamos, entre comillas la más económica dentro de la gama alta de los
+
+46
+00:05:03.760 --> 00:05:13.760
+Samsung Galaxy S27. Luego después el S27 Plus en este caso el S27 Pro 6 que llegarás al ir y el
+
+47
+00:05:13.760 --> 00:05:21.560
+S27 Ultra seguiría en contacto con pantallas de Samsung Display, pero claro esto ya rompe algunos
+
+48
+00:05:21.560 --> 00:05:27.680
+moldes porque parece ser que la compañía estaría reservando esa capacidad de fabricación para otros
+
+49
+00:05:27.680 --> 00:05:35.920
+modelos de compañías por ejemplo como por ejemplo puede ser Apple o otras compañías que también
+
+50
+00:05:35.920 --> 00:05:41.560
+le compra Samsung y además a su vez me intentar ganar más dinero por estas pantallas que vendería
+
+51
+00:05:41.560 --> 00:05:49.760
+un tercero y reducir el costo de sus propios terminales incorporando una pantalla de una
+
+52
+00:05:49.760 --> 00:05:56.200
+peor calidad, digamos, entre comillas siempre dentro de unos límites por supuesto en su modelo más
+
+53
+00:05:56.200 --> 00:06:07.360
+económico dentro de la gama alta. Al final pues ya está moviendo un poco como cambian los temas y lo que
+
+54
+00:06:07.360 --> 00:06:13.480
+es el montante dentro de una compañía porque Samsung por ejemplo es la compañía que más está
+
+55
+00:06:13.480 --> 00:06:20.880
+ganando por la memoria, porque se utilizan sobre todo para los ordenadores con inteligencia artificial
+
+56
+00:06:20.880 --> 00:06:27.040
+etcétera, incluso ellos mismos han decidido cancelar los pedidos que tienen para su propia división
+
+57
+00:06:27.040 --> 00:06:34.600
+interna de móviles para vender este chips a terceros para si poder ganar mucho más dinero debido a
+
+58
+00:06:34.600 --> 00:06:41.880
+la crisis de la de la memoria que se está generando que está moviendo todos y para sacar más
+
+59
+00:06:41.880 --> 00:06:48.480
+beneficio, entonces pues bueno veremos a ver lo que pasa pero más bien una noticia que con
+
+60
+00:06:48.480 --> 00:06:56.040
+curiosidad y por ver por dónde van los tiros pues me ha parecido también muy muy muy interesante y
+
+61
+00:06:56.040 --> 00:07:01.560
+a por último una noticia que ya sí que tiene que ver con la compañía de convertido con nuestra
+
+62
+00:07:01.560 --> 00:07:09.120
+compañía, con la compañía de Apple y es que la compañía de Waymo ha comprado por 220 millones
+
+63
+00:07:09.120 --> 00:07:16.880
+de dólares las instalaciones donde Apple probó su coche autónomo y ya sabemos este famoso Apple Car que bueno
+
+64
+00:07:16.880 --> 00:07:22.960
+hay muchos todavía por ahí que decían que que no se iba a salir o que Apple no estaba trabajando en
+
+65
+00:07:22.960 --> 00:07:29.240
+ello como ya sabemos esto se conocía con el nombre de proyectos Titan y fíjase y fíjase y fíjase
+
+66
+00:07:29.240 --> 00:07:35.160
+estaba tan avanzado al día las cosas que incluso tenían unos terrenos para probar el tema de la
+
+67
+00:07:35.160 --> 00:07:41.520
+conducción autónoma, parece ser que estos terrenos se los han vendido a la compañía de Waymo que ya
+
+68
+00:07:41.520 --> 00:07:46.960
+sabemos que una empresa de conducción autónoma perteneciente a Alphabet, vamos a Google por no decir
+
+69
+00:07:46.960 --> 00:07:52.640
+otra otra cosa, veis hay otra unido más entre las dos compañías aparte de las que ya tenemos
+
+70
+00:07:52.640 --> 00:07:57.080
+de lo del tema del buscador, de lo del tema de la inteligencia artificial pues ahora esta
+
+71
+00:07:57.560 --> 00:08:04.160
+esta pequeña venta porque solamente ha sido por 220 millones de dólares y tiene pues eso una carga muy
+
+72
+00:08:04.160 --> 00:08:10.960
+simbólica porque significa el fin de un proyecto o bueno el fin ya le dieron el fin obviamente pero
+
+73
+00:08:10.960 --> 00:08:17.280
+como el fin definitivo de una de las iniciativas más ambiciosas y también misteriosa de la compañía de
+
+74
+00:08:17.280 --> 00:08:23.800
+la manzana, ya sabemos que canceló en principio este este proyecto a principios de 2024 sobre todo
+
+75
+00:08:23.800 --> 00:08:30.080
+para centrar sus esfuerzos en temas de inteligencia artificial y otras áreas consideradas más prioritarias
+
+76
+00:08:30.080 --> 00:08:41.600
+centrando todos sus ingenieros en otras áreas, al final la compañía de vuelvo de Waymo opera miles
+
+77
+00:08:41.600 --> 00:08:47.400
+de robotaxis sobre todo en Estados Unidos y continuan ampliando sus operaciones y acumulando
+
+78
+00:08:47.400 --> 00:08:52.680
+millones de kilómetros de experiencia en conducción sin conductor y además con estas
+
+79
+00:08:52.680 --> 00:08:59.080
+instalaciones que han sido diseñada específicamente para todo este tema pues especializan todavía un paso
+
+80
+00:08:59.080 --> 00:09:07.920
+más y mucho más en este tipo de proyectos que a Pell decidí abandonar por su complejidad y por
+
+81
+00:09:07.920 --> 00:09:15.120
+centrarse también en otras tecnologías, me ha parecido una noticia muy muy muy simbólica para
+
+82
+00:09:15.120 --> 00:09:20.200
+aparecerrando en manzanas informadas, no olvides suscribiros a todas nuestras redes sociales, canal
+
+83
+00:09:20.200 --> 00:09:26.840
+de telegram, danos vuestro plan si lo consideréis oportuno, comenzamos otra semana, comenzamos otro
+
+84
+00:09:26.840 --> 00:09:33.400
+nuevo 7 de 7 particular, vamos con mitad de junio y lo tenemos chavales, vamos allá
+
