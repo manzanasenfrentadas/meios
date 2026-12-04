@@ -1,0 +1,406 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:15.800
+Muy buenas, yo soy Almerí Ambrick, mad para los amigos y esto es el mazana
+
+2
+00:00:15.800 --> 00:00:23.320
+sin formadas del miércoles 3 de junio de 2026. Esta semana ha pasado algo importante
+
+3
+00:00:23.320 --> 00:00:29.240
+en el mundo del hardware y es que envidia la resa que para muchos sólo ha conocido por sus
+
+4
+00:00:29.240 --> 00:00:36.120
+tarjetas gráficas, acaba de presentar en la Computexteta y Pay su primer chip de consumo integrado.
+
+5
+00:00:36.120 --> 00:00:44.000
+Se le llama RTX Spark, y aunque pueda parecer otro anuncio más dentro de una industria que
+
+6
+00:00:44.000 --> 00:00:49.720
+vive de prometer revoluciones cada seis meses, lo que envidia está haciendo aquí es significativo,
+
+7
+00:00:49.720 --> 00:00:55.120
+porque no está solo presentando un chip, está intentando marcar hacia donde quiere que
+
+8
+00:00:55.120 --> 00:01:02.520
+vaya el PC. El RTX Spark es un system on a chip, un SOC, es decir, un sistema completo
+
+9
+00:01:02.520 --> 00:01:09.600
+integrado en un solo chip, ha sido co-desarrollado por Nvidia y MediaTek, y está fabricado por la
+
+10
+00:01:09.600 --> 00:01:16.760
+taigua en esa TSNC en un proceso de tres nanómetros. Si, si te suena es el mismo nodo de fabricación
+
+11
+00:01:16.760 --> 00:01:24.120
+que Apple utiliza para sus propios chips, en la parte técnica integra un CPU grez de hasta
+
+12
+00:01:24.120 --> 00:01:31.560
+20 núcleos basada en la arquitectura ARM, una GPU Blackwall, con hasta 6.144 núcleos
+
+13
+00:01:31.560 --> 00:01:41.240
+escuda, y hasta 128 gigabytes, terremoria unificada del tipo LPPT de R5X. CPU y GPU, por lo tanto,
+
+14
+00:01:41.240 --> 00:01:49.000
+se comunican mediante el NW link a 600 GB por segundo. Y eso, en inteligencia artificial,
+
+15
+00:01:49.000 --> 00:01:56.480
+se traduce que Nvidia habla de un tetaflop de precisión FP4. Sobre papel, eso permitiría
+
+16
+00:01:56.480 --> 00:02:02.680
+ejecutar modelos de hasta más de 100.000 millones de parámetros de forma local, sin
+
+17
+00:02:02.680 --> 00:02:07.760
+detender necesariamente de servidores remotos. La comparación con Apple es inevitable de los
+
+18
+00:02:07.760 --> 00:02:13.680
+MacBook Pro con M5 Max y integran GPUs con opciones que van desde los 30 a los 40 núcleos, con
+
+19
+00:02:13.680 --> 00:02:20.240
+memoria unificada configurable, y una arquitectura completamente propia, te apel. La idea del
+
+20
+00:02:20.240 --> 00:02:27.840
+RTX Spark recuerda a los chips em, integrar CPU GPU y memoria en un solo paquete, pero con la
+
+21
+00:02:27.840 --> 00:02:35.220
+diferencia clave, esto ocurre dentro del ecosistema de Windows. En Nvidia, ha confirmado que esta arquitectura
+
+22
+00:02:35.220 --> 00:02:41.380
+empezará a llegar a portátiles en otoño de 2026 con socios como Microsoft, con sus
+
+23
+00:02:41.380 --> 00:02:47.740
+Surface, laptop u otra, margas como ASUS del HP Lenovo EMC ya han confirmado que van a tener
+
+24
+00:02:47.740 --> 00:02:53.260
+también este tipo de portátiles. Y aquí está uno de los puntos más importantes del anuncio.
+
+25
+00:02:53.260 --> 00:03:02.180
+El RTX Spark corre Windows 11 de forma nativa durante su presentación de En San Juan, lo resumió
+
+26
+00:03:02.180 --> 00:03:08.300
+con una frase muy ambiciosa. Cada aplicación que Nvidia ha creado y cada aplicación que
+
+27
+00:03:08.300 --> 00:03:15.140
+Windows ha corrido, Microsoft y Nvidia las han obtenizado meticulosamente para que este ordenador
+
+28
+00:03:15.140 --> 00:03:22.540
+literalmente corra todo lo que el mundo haya creado. Y la idea es clara, Nvidia no quiere este chip
+
+29
+00:03:22.540 --> 00:03:28.260
+que nazca con la etiqueta de muy potente pero limitado por compatibilidad. Y esto recuerda
+
+30
+00:03:28.380 --> 00:03:33.940
+salvando las distancias a lo que Apple consiguió con Rosetta 2 cuando dio el salto de Intel
+
+31
+00:03:33.940 --> 00:03:40.620
+a Apple Silicon. Apple tenía que conseguir que el software por 86 de macOS sigue se funcionando
+
+32
+00:03:40.620 --> 00:03:47.540
+en chips arm, en el caso del RTX Spark en el foque es distinto, pero el problema de fondo
+
+33
+00:03:47.540 --> 00:03:53.180
+es parecido. Si el usuario compra un portátil nuevo y sus aplicaciones Windows no funcionan,
+
+34
+00:03:53.180 --> 00:03:58.620
+el futuro se acaba muy rápido porque el usuario va a devolver el portátil. Por eso la
+
+35
+00:03:58.620 --> 00:04:06.020
+compatibilidad no es un detalle técnico, es el centro de la estrategia. Además, convenías
+
+36
+00:04:06.020 --> 00:04:12.700
+como Adobe ya están optimizando sus aplicaciones, como Photoshop o Premiere Pro que van a recibir
+
+37
+00:04:12.700 --> 00:04:18.220
+optimizaciones nativas con promesas de hasta dos veces más velocidad en flujos creativos
+
+38
+00:04:18.220 --> 00:04:24.460
+que usen inteligencia artificial. En el apartador gráfico llega con todo el ecosistema
+
+39
+00:04:24.460 --> 00:04:33.460
+de Nvidia, DLSS4.5, Ray Trishing, Gisink y el stack de los usuarios de Windows y gaming que ya
+
+40
+00:04:33.460 --> 00:04:39.540
+conocen, es decir, no se trata solo de que los juegos funcionen, se trata de que funcionen
+
+41
+00:04:39.540 --> 00:04:45.100
+con tecnología moderna de renderizado. Vamos ahora con los primeros datos de rendimiento,
+
+42
+00:04:45.100 --> 00:04:50.700
+los resultados conocidos por acceden de un test clan de compilación de código. En este
+
+43
+00:04:50.700 --> 00:05:00.940
+benchmark el RTX Spark supera, al procesador M5 de Apple, estándar con 10 núcleos en un 54%
+
+44
+00:05:00.940 --> 00:05:10.080
+frente al M5 Pro de 15 núcleos en Spark queda con un 6,95% por detrás y frente al M5 Pro de 18
+
+45
+00:05:10.080 --> 00:05:18.840
+núcleos queda aproximadamente un 22% por detrás. Pero aquí hay que poner algo de contexto,
+
+46
+00:05:18.840 --> 00:05:25.940
+primero, es un único benchmark, no es una evaluación completa del chip, el rendimiento puede cambiar
+
+47
+00:05:25.940 --> 00:05:31.460
+mucho según la carga de trabajo, piensa e edición de video, compilación masiva, inferencia
+
+48
+00:05:31.460 --> 00:05:37.760
+de modelos de inteligencia artificial, gaming o tareas sostenidas durante mucho tiempo. Segundo,
+
+49
+00:05:38.120 --> 00:05:44.160
+algunos análisis técnicos han señalado que los núcleos de la CPU Greyskirt está utilizando
+
+50
+00:05:44.160 --> 00:05:51.040
+en video, segundo, algunos análisis técnicos han señalado de los núcleos de CPU Greys que utiliza
+
+51
+00:05:51.040 --> 00:05:57.640
+NVIDIA, pertenecen a una generación anterior frente a las arquitecturas de CPU que Apple está
+
+52
+00:05:57.640 --> 00:06:04.720
+usando ahora mismo en sus chips M. Apple lleva años reciendo su CPU propia. NVIDIA, en cambio,
+
+53
+00:06:04.720 --> 00:06:08.400
+está entrando en este mercado apoyándose en MediaTek.
+
+54
+00:06:09.600 --> 00:06:16.560
+Tercero, hablamos de hardware en fase de pre lanzamiento, los resultados sinales pueden variar,
+
+55
+00:06:16.560 --> 00:06:23.560
+así que la lectura razonable sería esta. En un test con teleto, el RTX Spark queda entre
+
+56
+00:06:23.560 --> 00:06:30.400
+el M5 Standard y el M5 Pro, es competitivo, sí, pero también deja una conclusión interesante.
+
+57
+00:06:30.720 --> 00:06:37.720
+La eficiencia por núcleo de Apple sigue siendo superior. Ahora bien, si nos quedamos solo en los
+
+58
+00:06:37.720 --> 00:06:43.440
+mails mark, nos perdemos la parte más interesante del anuncio, ya que durante Sub-Kin-Ock, Jenson
+
+59
+00:06:43.440 --> 00:06:52.160
+Juan repetió varias veces una frase. Microsoft y Nvidia van a reinventar el PC, y esta frase resune
+
+60
+00:06:52.160 --> 00:06:57.840
+toda la estrategia, ya que durante décadas el PC ha funcionado bajo una lógica muy clara,
+
+61
+00:06:57.840 --> 00:07:02.320
+abre su aplicación, acéscili, que escriben seditas guardas y exportas.
+
+62
+00:07:02.320 --> 00:07:09.360
+Ese ha sido el modelo, Nvidia propone otra idea, un PC donde el usuario no tenga que hacerlo
+
+63
+00:07:09.360 --> 00:07:15.080
+todo manualmente, sino explicarlo a agentes de inteligencia artificial que quiere conseguir,
+
+64
+00:07:15.080 --> 00:07:20.960
+y que esos agentes generen código, usen herramientas, ejecuten tareas y entre que resultados.
+
+65
+00:07:21.680 --> 00:07:29.920
+Para eso, Nvidia ha anunciado Agent Toolkit y Nvidia Open Shell, son frameworks pensados para ejecutar
+
+66
+00:07:29.920 --> 00:07:36.800
+agentes de inteligencia artificial de forma segura en máquinas locales sin necesidad de enviar datos
+
+67
+00:07:36.800 --> 00:07:43.600
+a servidores remotos. Además, Microsoft y Nvidia han optimizado Windows 11 para que esos agentes
+
+68
+00:07:43.600 --> 00:07:49.440
+puedan ejecutarse en segundo plano, como asistentes personales que trabajan continuamente.
+
+69
+00:07:50.400 --> 00:07:57.120
+La pregunta es evidente, estamos ante una reinvención real del PC o ante una frase de marketing
+
+70
+00:07:57.120 --> 00:08:03.920
+muy bien colocada. La respuesta dependerá de cómo funciona todo esto, cuando los usuarios reales
+
+71
+00:08:03.920 --> 00:08:12.640
+tengan esos portátiles delante. Pero el posicionamiento de Nvidia es claro, no quiere vender simplemente un chip
+
+72
+00:08:12.640 --> 00:08:19.120
+más potente, quiere vender una forma de usar el ordenador, apel por su parte está siguiendo otro camino,
+
+73
+00:08:19.120 --> 00:08:24.960
+ha intentado integrar la inteligencia artificial a nivel de sistema operativo con Apple Intelligence,
+
+74
+00:08:24.960 --> 00:08:30.880
+pero sin cambiar de forma radical, como abrimos y usamos y entendemos las aplicaciones.
+
+75
+00:08:30.880 --> 00:08:37.040
+Creo son dos enfogues diferentes, y aquí entra otro punto clave, el ecosistema Nvidia ha
+
+76
+00:08:37.040 --> 00:08:42.480
+conseguido que buena parte de los principales fabricantes de PC se comprometan públicamente con la
+
+77
+00:08:42.480 --> 00:08:49.120
+visión de RTX Spark, un total de más de 30 portátiles 10 equipos de escritorio llegaran en
+
+78
+00:08:49.120 --> 00:08:56.000
+otoña de 2026, esto no es un lanzamiento marginal, es una apuesta coordinada de buena parte de la
+
+79
+00:08:56.000 --> 00:09:00.720
+industria y Nvidia no se ha quedado en un único producto, ya que también ha presentado una
+
+80
+00:09:00.720 --> 00:09:08.080
+jodera de ruta pública hasta 2030, llegando a los 2030 con Rosa Feyman Spark, con CPU Rosa y
+
+81
+00:09:08.080 --> 00:09:14.960
+memoria de próxima generación. El mensaje es claro, Nvidia está decidiendo que cada nueva generación
+
+82
+00:09:14.960 --> 00:09:21.200
+de su arquitectura tendrá una la versión Spark para consumo, el RTX Spark llega con fortanezas
+
+83
+00:09:21.200 --> 00:09:28.400
+evidentes, integración completa de CPU con bateridad con Windows, soporte nativo para CUDA, gaming con
+
+84
+00:09:28.400 --> 00:09:37.520
+DLSS 4.0 ray tracing y G-Sync y hasta 128 GB de memoria unificada, a PSYLE con por su parte mantiene
+
+85
+00:09:37.520 --> 00:09:44.240
+ventajas importantes, eficiente, por núcleo e integración profunda con macOS, Neural Engine especializado,
+
+86
+00:09:44.240 --> 00:09:52.640
+software y optimizado y años, de ventaja refinando su arquitectura, quizá en realidad esto no es un
+
+87
+00:09:52.640 --> 00:10:01.360
+besos, son mercados diferentes, quizá quien compra un band pro suele elegir a PSYLE con porque quiere
+
+88
+00:10:01.360 --> 00:10:08.720
+macOS, o el ecosistema de Apple y esa integración entre el hardware y software, quizá quien
+
+89
+00:10:08.720 --> 00:10:14.480
+conbe un portátil Windows en cambio tiene más opciones, porque tenemos procesadores de
+
+90
+00:10:14.560 --> 00:10:22.880
+Dragon, los coreultra de Intel, ray tracing con su AMD y ahora pues Nvidia con RTX Spark, la llegada
+
+91
+00:10:22.880 --> 00:10:29.680
+de este chip simplemente amplia las opciones, y eso para los usuarios suele ser una buena noticia.
+
+92
+00:10:29.680 --> 00:10:35.280
+En el sumen, Nvidia ha presentado un chip competitivo con especificaciones ambiciosas, una estrategia
+
+93
+00:10:35.280 --> 00:10:40.720
+clara y una compatibilidad con Windows, con la edición de futuro para el PC y una coadición
+
+94
+00:10:40.720 --> 00:10:46.080
+industrial importante de grass, los mainstbarks son sólidos, aunque quizá no te moledores.
+
+95
+00:10:47.120 --> 00:10:53.120
+Tanto Nvidia como Microsoft, parecen convencias de que esto puede ser un cambio profundo para el
+
+96
+00:10:53.120 --> 00:10:59.840
+mercado, el PC ahora tiene una opción más, que eso siempre que haya competencia real suele ser
+
+97
+00:10:59.840 --> 00:11:05.680
+bueno para el usuario, hasta aquí el manzana sin formadas de hoy, nos vemos en el próximo episodio y
+
+98
+00:11:05.760 --> 00:11:11.600
+bueno, desde que Nvidia haya presentado esta reinvención del PC, Jensen Juan ha dicho que el 100%
+
+99
+00:11:11.600 --> 00:11:20.800
+del industria del PC se ha unido a ellos, lo cual hoy es técnicamente es cierto, si cuenta solo a
+
+100
+00:11:20.800 --> 00:11:27.840
+los socios Windows, porque a pesar siguen por ahí, quizá no tan tranquila como antes, pero vendiendo
+
+101
+00:11:27.840 --> 00:11:34.240
+millones de Macbooks, veremos donde queda todo esto, nos vemos a mi le a poner un Mac en vuestra vida
+
