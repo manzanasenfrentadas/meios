@@ -1,0 +1,1338 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:29.980
+Bienvenidos a Round One de Manzanas Enfrentadas y hoy debatimos
+
+2
+00:00:29.980 --> 00:00:36.820
+a la próxima la 26.5. ¿Qué nos traerá? ¿Será una actualización buena, mala,
+
+3
+00:00:36.820 --> 00:00:40.720
+regulera, pasadas sin penal y gloria? ¡Fight!
+
+4
+00:00:40.720 --> 00:00:45.980
+Chan, chan, chan, si tuviera los efectos esto es lo que vendría, porque lógicamente esto es lo que
+
+5
+00:00:45.980 --> 00:00:51.620
+traía además afortunados o no tan afortunados, somos lo que estamos en la Unión Europea.
+
+6
+00:00:51.620 --> 00:00:58.420
+Esta vez creo que a más de uno se levantará del asilla o de sillón o de donde sea, aplaudir
+
+7
+00:00:58.420 --> 00:01:04.500
+porque podría utilizar dispositivos que no podemos hacerlo actualmente. José vendrían
+
+8
+00:01:04.500 --> 00:01:12.420
+Smartwatch y otras marcas, a competir con nuestros, bueno, nuestros, con algunos de nuestros
+
+9
+00:01:12.420 --> 00:01:21.940
+de Apple Watches. La verdad es que sí, la verdad es que bueno, quitando el punto y aparte que
+
+10
+00:01:21.940 --> 00:01:27.860
+sería el tema de la de la inteligencia artificial, que parece ser que no va a traer esta nueva
+
+11
+00:01:28.020 --> 00:01:34.100
+actualización nada, nada interesante y ese es el borrón de siempre porque ya obviamente le pedimos
+
+12
+00:01:34.100 --> 00:01:41.340
+siempre que traiga algo pero ya no viene y no creemos ya que vaya a venir hasta la, hasta la
+
+13
+00:01:41.340 --> 00:01:48.820
+WWDC, pero sin embargo, lo hemos pasado, los has comentado tu en el informado, ya salió
+
+14
+00:01:48.820 --> 00:01:53.340
+alguna, alguna pincelada también en otros, en otros informados de semanas anteriores con
+
+15
+00:01:53.340 --> 00:01:58.700
+las anteriores vetas y es que está 26.5 a pesar de no traer la inteligencia artificial que
+
+16
+00:01:58.700 --> 00:02:05.660
+obviamente ya no vamos a escupir ya más, vamos a vomitar ya más mierda del mismo tema que ya.
+
+17
+00:02:05.660 --> 00:02:09.580
+Ah, y José lo que podemos hacer es esperar hasta el día 8 y ver si han hecho algún trabajo.
+
+18
+00:02:09.580 --> 00:02:15.940
+Ojalá, ojalá hice cumple porque ahora fíjate esta misma tarde, hemos estado hablando de eso
+
+19
+00:02:15.940 --> 00:02:25.540
+en el grupo de Telegram, ahí tu, yo, misterio es, no sé si estaba alguien más por ahí, por ahí
+
+20
+00:02:25.540 --> 00:02:33.460
+metido en la pomada y estábamos hablando de precisamente eso, pero la verdad es que la 26.5 pese a
+
+21
+00:02:33.460 --> 00:02:41.500
+todo, nos trae cosas muy, muy interesante y una de ellas es la que tú has comentado eso, la posible
+
+22
+00:02:41.500 --> 00:02:48.060
+integración de uérabols de terceros en iOS o una mejor integración de los uérabols de tercero
+
+23
+00:02:48.060 --> 00:02:55.740
+en iOS. Bueno, mejor, José, esto antes se existía, o sea podría haber una aplicación de un
+
+24
+00:02:55.740 --> 00:03:02.540
+tercero como de Samsung o otros y directamente estaba muy capado que ya directamente ni siquiera
+
+25
+00:03:02.540 --> 00:03:06.780
+funcionaban y siquiera permitían ese tipo de conexión, sin embargo ahora la presión de la
+
+26
+00:03:06.780 --> 00:03:17.580
+DMA va a poder digamos que muchos fabricantes podrían utilizar esa apertura de parte de iOS para
+
+27
+00:03:17.580 --> 00:03:25.460
+que funcionasen, pues por ejemplo una mi vano, un Samsung si lo quieren hacer a la mejor de las
+
+28
+00:03:25.460 --> 00:03:31.380
+maneras, un emparejamiento rápido, una notificación que te llegue, una life activity, o sea que
+
+29
+00:03:31.500 --> 00:03:39.540
+prácticamente se equipararía en muchos aspectos a lo que tenemos con un Apple Watch. Eso es separamos un
+
+30
+00:03:39.540 --> 00:03:44.100
+poquito porque obviamente lo que tú estás diciendo es decir, es decir, con el tema de Apple Watch
+
+31
+00:03:44.100 --> 00:03:51.100
+sobre todo tiene que ver con las notificaciones estas de tercero, entonces ya supuestamente con todo
+
+32
+00:03:51.100 --> 00:03:57.300
+esto, ya no necesitaríamos esa aplicación extra, sino que el propio iPhone enviaría directamente
+
+33
+00:03:57.300 --> 00:04:03.460
+las notificaciones de una manera nativa, nativa, hay que ver a ver cómo le implementan también
+
+34
+00:04:03.460 --> 00:04:11.340
+porque esto lo de siempre, lo abrirán, pero lo abrirán del todo bien para que sea 100% nativo
+
+35
+00:04:11.340 --> 00:04:17.460
+como lo hacen el Apple Watch, eso está por ver, pero sí que la enviará de manera nativa a estos
+
+36
+00:04:17.460 --> 00:04:24.420
+a estos uéraboles de tercero para recibir esas notificaciones desde el propio iPhone, es decir,
+
+37
+00:04:24.420 --> 00:04:29.940
+no tendrá que haber un bridge o un puente con la aplicación de terceros para
+
+38
+00:04:29.940 --> 00:04:35.300
+tallar y puede generar una mala experiencia como pasaba anteriormente. Claro, lo contaba yo, no sé,
+
+39
+00:04:35.300 --> 00:04:42.740
+por si no sé si fuera de la semana pasada o en el programa, o en el programa del viernes y tal,
+
+40
+00:04:42.740 --> 00:04:50.540
+que yo cuando me pase a iPhone y todo eso, yo tenía mi Samsung Galaxy Watch Actif, creo que era
+
+41
+00:04:50.540 --> 00:04:55.980
+Watch Actif, había uno a Tif 1 a Tif 2, si no estaba mal, está en suelo. No, no, estaba bien,
+
+42
+00:04:55.980 --> 00:05:02.060
+estaba bien, es decir, yo he tenido muchos de Samsung y como, como uéraboles eran, eran muy buenos y
+
+43
+00:05:02.060 --> 00:05:08.780
+son siguen y lo siguen siendo, para que no se Samsung y tal, pero claro, cuando lo conectas con el
+
+44
+00:05:08.780 --> 00:05:13.820
+iPhone y tal que tenías que hacerlo a través de la aplicación, pues ya tenía el típico problema de
+
+45
+00:05:13.820 --> 00:05:19.580
+si en el iPhone se cerraba la aplicación o tú la cerrabas de la multitarea o se cerraba nada más que
+
+46
+00:05:19.580 --> 00:05:26.060
+por esa optimización de batería o lo que sea, pues ya se cerraba la aplicación y ni te contaba
+
+47
+00:05:26.060 --> 00:05:31.020
+los pastos ni te contaba en los heques ni tenían las notificaciones y, además, cuando las tenías,
+
+48
+00:05:31.020 --> 00:05:37.100
+esas notificaciones no estaban enriquecida, por ejemplo yo me acuerdo perfectamente de las notificaciones
+
+49
+00:05:37.100 --> 00:05:42.080
+del guasa y todo eso, pues obviamente cuando yo tenía mi mi teléfono andro y tal, pues tú
+
+50
+00:05:42.080 --> 00:05:51.920
+a ti te llegaba la notificación y se te aparecía el logotipo de la aplicación o el la batar de la
+
+51
+00:05:51.920 --> 00:05:56.880
+persona en la que era, de decir una notificación mucho más visual y todo eso y sin embargo luego,
+
+52
+00:05:56.880 --> 00:06:01.920
+después cuando te lo ponías con el iPhone, pues te llegaba una notificación guarrera que decía que
+
+53
+00:06:01.920 --> 00:06:07.440
+mierda esto, o sea, yo no es, te llegaba en de la misma manera, ya en el telegram de guasa de lo que
+
+54
+00:06:07.440 --> 00:06:18.240
+se trouce era una poquita mierda en ese sentido y con esto teóricamente va a ir mucho más fluido
+
+55
+00:06:18.240 --> 00:06:24.400
+y totalmente directo. Yo tendremos que utilizar la aplicación seguramente por otras cosas, pero no
+
+56
+00:06:24.400 --> 00:06:29.480
+para las notificaciones y lo que dice. Sí, las cosas más cotidianas, claro, que funcionan de forma
+
+57
+00:06:29.480 --> 00:06:35.680
+correcta, que Apple haya hecho una buena labor y la experiencia ya que permiten que se abra, pues
+
+58
+00:06:35.680 --> 00:06:40.840
+como tú de fija Jose, que no podamos dudar de que realmente no están haciendo un gran trabajo,
+
+59
+00:06:40.840 --> 00:06:45.080
+sino una apertura de que esto esté funcionando y es que según estamos contando que vamos a tener
+
+60
+00:06:45.080 --> 00:06:49.840
+este emparejamiento inmediato a la hora experiencia de él, pues cuando abre la tapa de emparejamiento,
+
+61
+00:06:49.840 --> 00:06:54.880
+que otros lo van a poder tener como experiencia cercana que hemos tenido nosotros desde siempre,
+
+62
+00:06:54.880 --> 00:07:00.720
+como si a la mismo Jose o cualquiera se compra uno real mí como lo que tienes, abre la tapa y
+
+63
+00:07:00.840 --> 00:07:05.560
+automáticamente hace un emparejamiento que no tengas que buscar el dispositivo en Bluetooth, que
+
+64
+00:07:05.560 --> 00:07:09.720
+no es que sea incómodo ni mucho menos, pero realmente es una facilidad de uso que hasta ahora era
+
+65
+00:07:09.720 --> 00:07:16.560
+exclusiva de los productos de Apple. Entonces, cuando yo veo que todo esto va sucediendo y me parece
+
+66
+00:07:16.560 --> 00:07:20.720
+muy interesante en cuanto a integración, lógicamente hay una cadena de producción que esto
+
+67
+00:07:20.720 --> 00:07:28.280
+llegará pagando, como como diciendo que no me refiero a pagando más, me refiero a que tardará lo mejor
+
+68
+00:07:28.280 --> 00:07:34.040
+que llegue a otros productos porque tendrá una cadena de producción para que esto primero vendan lo
+
+69
+00:07:34.040 --> 00:07:38.920
+que ya existe y que salga un poco más barato para luego llegar a una segunda línea con todo lo que
+
+70
+00:07:38.920 --> 00:07:43.640
+venga que parece muy interesante, pero yo quiero ir un poco más allá aparte de ganar un poco todo
+
+71
+00:07:43.640 --> 00:07:50.840
+esto y es que si esto se aproxima tanto a la experiencia de un producto de Apple en ecosistema que
+
+72
+00:07:50.840 --> 00:07:58.760
+tiene preparado Apple para que en Europa sea diferente, o sea, me refiero si la experiencia de uso va a ser
+
+73
+00:07:58.760 --> 00:08:05.480
+parecida en el emparejamiento y uso a un Apple Watch o a un AirPods que tiene preparado Apple para
+
+74
+00:08:05.480 --> 00:08:12.360
+una nueva exclusividad, que vamos a disfrutar los que si estamos dentro del sistema. Claro, claro,
+
+75
+00:08:12.360 --> 00:08:18.320
+es que eso es lo que siempre decimos, es decir, esta es un poco lo que debería de ser nuestro
+
+76
+00:08:18.320 --> 00:08:26.320
+Win, no tanto que te llegue esto, sino que permita que en esa carrera que hay, apelse ponga las pilas,
+
+77
+00:08:26.320 --> 00:08:32.160
+porque ahora mismo, pues obviamente ya tenemos, siempre decimos los Herpo, generan más dinero que todos los
+
+78
+00:08:32.160 --> 00:08:39.960
+Spotify, o no ser era Spotify, o no sé qué, o un montón de empresas nada más que con los
+
+79
+00:08:39.960 --> 00:08:46.000
+Herpo, o sea, el Apple Watch, pues es, sin duda, alguno de los Gueramol más vendidos del mundo,
+
+80
+00:08:46.000 --> 00:08:52.400
+sino en cuanto a satisfacción y tal, y es un gran producto, pero son productos que muchos de ellos,
+
+81
+00:08:52.400 --> 00:08:58.240
+en el OERPO últimamente han crecido bastante en cuanto a funcionalidad y etal, pero por ejemplo,
+
+82
+00:08:58.240 --> 00:09:03.680
+Apple Watch es que es súper continuista, aquí la prueba, la prueba la tengo aquí al lado mío,
+
+83
+00:09:03.680 --> 00:09:09.960
+Magnanny, fan número uno de Apple, number one, Apple ha vuelto a hacer este año, no se ha cambiado
+
+84
+00:09:09.960 --> 00:09:16.880
+el Apple Watch, eso quiere decir algo, eso quiere decir que dentro de todo lo que le guste la
+
+85
+00:09:16.880 --> 00:09:21.040
+compañía y tal, no le ha merecido la pena, los cambios que traen tanto nivel de software como
+
+86
+00:09:21.040 --> 00:09:31.600
+de hardware para realizar ese cambio, entonces, eso quiere decir algo, pero no en el onsen,
+
+87
+00:09:31.600 --> 00:09:38.720
+sino en el onsen, en el ultra, en el S&N, en ninguno de toda la línea, entonces eso tiene que
+
+88
+00:09:38.720 --> 00:09:46.520
+obligar a Apple, a hacer algo más, si quiere vender algo más en Europa, decir también que hay
+
+89
+00:09:46.520 --> 00:09:50.680
+una puntualización muy importante en esto, sobre todo con el tema del Apple Watch y tal,
+
+90
+00:09:50.680 --> 00:09:55.640
+que lo hemos comentado aquí fuera de cámara, que es que no es que ellos lo pueden abrir,
+
+91
+00:09:55.640 --> 00:10:00.920
+pero luego después depende de esa compañía de terceros, el implementarlo en sus dispositivos,
+
+92
+00:10:00.920 --> 00:10:05.440
+quiere decir, tienen que decidir en qué dispositivos se hacen y esa compañía de terceros,
+
+93
+00:10:05.760 --> 00:10:10.680
+por ejemplo Samsung, que en el caso que estábamos poniendo y tal, puede decir, no, es que está
+
+94
+00:10:10.680 --> 00:10:19.040
+compatibilidad exclusiva con los iPhone, lo van a tener nada más que los, y va a decir,
+
+95
+00:10:19.040 --> 00:10:30.560
+Samsung Watch, GT, el Huawei GT, no sé qué, el último Watch y la gama más barata no lo va a tener,
+
+96
+00:10:30.560 --> 00:10:34.960
+más detiene que seguir haciendo la aplicación en guarera, eso también es una cosa que lo tiene que
+
+97
+00:10:34.960 --> 00:10:40.360
+abrir esa compañía de tercero y decidir si lo implementan todos sus modelos, ¿no o qué es lo que
+
+98
+00:10:40.360 --> 00:10:46.520
+hace? La competencia por una parte me parece genial, lo que pasa es que estamos hablando de que esto
+
+99
+00:10:46.520 --> 00:10:52.200
+está un poco por presión del Unión Europea y que a que nosotros pensamos que en el resto del mundo,
+
+100
+00:10:52.200 --> 00:10:57.520
+esto en principio no se va a tener, que vamos a ser por una parte, pues como la cienda de terceros,
+
+101
+00:10:57.520 --> 00:11:02.160
+que tampoco haya sido un espectáculo, porque casi nadie lo se usaron, que es verdad que está Epic,
+
+102
+00:11:02.160 --> 00:11:07.120
+o está una serie de cosas que solamente se pueden instalar a través de ese tipo de portales para
+
+103
+00:11:07.120 --> 00:11:12.000
+lo que quieran Fortnite y otras y otro tipo de aplicaciones, pero lo que por ejemplo está
+
+104
+00:11:12.000 --> 00:11:17.960
+sucediendo es que a la gente se puede pelear en que viajó, pues yo quiero utilizar esa nueva
+
+105
+00:11:17.960 --> 00:11:25.080
+tecnología para, para emparejar un producto que yo tenga o que vaya a salir o que me guste o
+
+106
+00:11:25.080 --> 00:11:29.880
+y tal, entonces para tener que poner la región en Europa, todo lo contrario, lo que tenemos, se perderá
+
+107
+00:11:29.880 --> 00:11:36.480
+unas cosas y ganará otra, sea una cosa, como parece como superraro de que estemos en un mundo
+
+108
+00:11:36.480 --> 00:11:43.280
+que aparecemente es global, pero luego cuando te da cuenta, no es tan global, o sea, vamos a tener
+
+109
+00:11:43.280 --> 00:11:49.940
+otra diferencia en esta aspecto positiva, porque va a haber más presión, porque hay más competencia y a su
+
+110
+00:11:49.940 --> 00:11:55.520
+vez, porque hay gente que no quiere un esmargo, simplemente, no quiere un esmargo es cuadrado, no quiere
+
+111
+00:11:55.520 --> 00:12:00.780
+un esmargo es que, por ejemplo, le dure la batería un día y dos horas, a lo mejor lo quiere
+
+112
+00:12:00.780 --> 00:12:06.440
+decirte y se lo da jugo a hoy, claro, claro, claro, claro, es que ese es el punto donde tiene que
+
+113
+00:12:06.440 --> 00:12:13.360
+o lo mismo en mi trozo de tela, aquí lo tengo, se decide, se decide mañana de que va a implementar
+
+114
+00:12:13.360 --> 00:12:18.000
+notificaciones de la iPhone, que cada vez que te llegue una, te vibre, aunque no tú no vean nada en la
+
+115
+00:12:18.000 --> 00:12:22.800
+pantalla, pero ya tienes una alerta, pero ya tiene una alerta, ya tiene una alerta que cuando tiene el
+
+116
+00:12:22.800 --> 00:12:27.520
+móvil, a mí me valdría, a mí me valdría con eso, yo daría más con la oreja por tener nada más
+
+117
+00:12:27.520 --> 00:12:31.680
+que eso, porque no me interesa nada. Parece una tontería, pero la mayoría de personas mayores y que
+
+118
+00:12:31.680 --> 00:12:36.360
+se acostumben a la pelucocho, lo que ya más y básicamente quieren es que estén pendientes del
+
+119
+00:12:36.360 --> 00:12:40.680
+teléfono de la forma senanciosa y efectiva, y una de las cosas es la vibración en la muñeca,
+
+120
+00:12:40.680 --> 00:12:45.600
+entonces no es ninguna tontería que incluso llegue lo típico, igual que tenemos airtags de al
+
+121
+00:12:45.600 --> 00:12:50.280
+esprés con fight mea y que lo unió que le falta a la proximidad de los últimos metros, tú imaginate
+
+122
+00:12:50.280 --> 00:12:56.400
+que salgan cualquier producto como tú dices, es un nada que vibre simplemente y la gente con eso
+
+123
+00:12:56.400 --> 00:13:02.200
+les sirva, o sea que aquí se abre un sin fin de posibilidades que aprovechen la conectividad y los
+
+124
+00:13:02.200 --> 00:13:09.240
+extras que va a permitir en 26.5 este servicio de hecho, yo ahora mismo tengo 26.5 beta de momento no
+
+125
+00:13:09.240 --> 00:13:14.560
+he visto nada, pero aparentemente esto está dentro del código y esto va a salir, esto no es ninguna
+
+126
+00:13:15.080 --> 00:13:23.440
+tontería. Claro, claro es que vamos a salir, va a salir segurísimo y tal, aunque aunque tú lo tengas me
+
+127
+00:13:23.440 --> 00:13:29.760
+falta ese otra parte que he comentado de los terceros poderlo implementar, porque lo que tú
+
+128
+00:13:29.760 --> 00:13:34.920
+estaba diciendo el amparejamiento por proximidad de tal, por si yo lo quiero tener, yo esto no
+
+129
+00:13:34.920 --> 00:13:40.960
+lo voy a tener a no ser que actualiza en el firmware o lo que sea de mis Realme o lo que tal y
+
+130
+00:13:41.560 --> 00:13:48.480
+que lo implementen o los futuros que saque Realme o cualquier otra compañía o píselo o los que sea y
+
+131
+00:13:48.480 --> 00:13:54.280
+todo eso, entonces eso lo tienen que implementar y la otra de novedad y todo eso que comentábamos era
+
+132
+00:13:54.280 --> 00:14:00.360
+el tema de lo que tú has dicho, el tema de las activities, es decir, mostrar en el en tiempo real
+
+133
+00:14:00.360 --> 00:14:10.560
+el estado de apps de navegación, también es otro punto súper también interesante.
+
+134
+00:14:11.280 --> 00:14:19.520
+Lo veo entre comillas, así que no es tan importante, pero es verdad que hay genera
+
+135
+00:14:19.520 --> 00:14:24.280
+expectación como cuanto menos, porque seguir un evento y no depender de que lo tengas solamente
+
+136
+00:14:24.280 --> 00:14:28.080
+la pelu voz, lo que le pasa es que lo iguala como uno a uno, o sea que si el producto es
+
+137
+00:14:28.080 --> 00:14:32.440
+bueno y de calidad y tienes esas tres cosas, como dices tú, oye pues a lo mejor no me compro
+
+138
+00:14:32.440 --> 00:14:38.040
+una pelu voz. Claro, es que por ejemplo, claro, sí, sí, y en el caso de las activities, pues
+
+139
+00:14:38.120 --> 00:14:44.360
+tres cuartos de lo mismo, es decir, por ejemplo, yo utilizo como aplicación de seguimiento
+
+140
+00:14:44.360 --> 00:14:49.960
+de deportes, sofas cor, ¿vale? ¿Sofas cor? Una aplicación como otras cualquiera, como
+
+141
+00:14:49.960 --> 00:14:56.640
+fotmobo, como otras, mucha etal. Y esa aplicación tiene la hi-factivity, es decir, pero fíjate lo
+
+142
+00:14:56.640 --> 00:15:03.560
+que son las estas, la propia aplicación no el puede lanzar las lias activities y eso pasa,
+
+143
+00:15:03.560 --> 00:15:08.880
+o yo alas por lo menos hasta donde probé todas las propias aplicaciones estas, no hacen igual que
+
+144
+00:15:08.880 --> 00:15:16.240
+por ejemplo Apple Sports, que te lanza la hi-factivity automaticamente, ni en el watch, ni en el
+
+145
+00:15:16.240 --> 00:15:25.480
+teléfono ojo, por ejemplo en el sofas cor y tal, y en las otras que probé también en Flashcore,
+
+146
+00:15:25.480 --> 00:15:31.480
+me parece que era otra y en fotmobo y todas esas, tú te tienes que meter, te metes en el partido y ahí
+
+147
+00:15:31.480 --> 00:15:37.880
+ya le das a un botoncito de seguimiento y ya te activa la hi-factivity, pero lo tienes que activar,
+
+148
+00:15:37.880 --> 00:15:42.720
+tienes que meter dentro de eso, entonces a lo mejor con esta aplicación, pues en el Apple Watch o en
+
+149
+00:15:42.720 --> 00:15:48.920
+el propio iPhone y tal con aplicaciones de terceros, pues ya te dejan que te salte esa hi-factivity
+
+150
+00:15:48.920 --> 00:15:53.920
+automáticamente, es decir, que no tengas que no tengas, porque la notificación sí que te llega,
+
+151
+00:15:53.920 --> 00:15:58.720
+pero la hi-factivity no. Sí, tiene que haber un seguimiento de propio para que sepa que te interese y
+
+152
+00:15:58.720 --> 00:16:04.040
+te se ve como este directamente, a lo mejor te lo puede preguntar al inicio y de esa forma,
+
+153
+00:16:04.040 --> 00:16:09.520
+ya sabe que todo lo que conlleve al seguimiento de tu equipo o de tu pedido y demás,
+
+154
+00:16:09.520 --> 00:16:14.160
+sabe que es importante para que te salte. Bueno, interesante de todos esos cambios,
+
+155
+00:16:14.160 --> 00:16:18.800
+también va a haber algo relacionado con Apple Maps que parece que vamos a tener publicidad y
+
+156
+00:16:18.800 --> 00:16:23.320
+lugares sujeridos, que se va a equipar un poquito más a lo que eso tenemos con Google,
+
+157
+00:16:23.320 --> 00:16:27.840
+esto no gusta un poquito menos, aunque Apple parece que para la publicidad tiene un poco de
+
+158
+00:16:27.840 --> 00:16:35.200
+mejor, como decirlo, tiene como mejor gusto, no es muy invasiva, incluso cuando te dices si eres
+
+159
+00:16:35.200 --> 00:16:39.600
+mayor de las con las apuestas, puedes activar las apuestas directamente, por ejemplo,
+
+160
+00:16:39.600 --> 00:16:43.560
+por hacer una logía, una comparativa con lo que acabas de decir de Apple Sports,
+
+161
+00:16:43.560 --> 00:16:48.200
+que puedes quitar las apuestas, pues quizás no es que puedas quitar la publicidad,
+
+162
+00:16:48.200 --> 00:16:53.200
+pero la mejor la puedes condicionar a que sea la mínima expresión. La verdad que esto es
+
+163
+00:16:53.200 --> 00:16:59.920
+muy llamativo que una aplicación de mapas de Apple, de Apple publicidad, es una cosa que
+
+164
+00:16:59.920 --> 00:17:06.080
+a mí me gusta un poquito. Hombre, a mí, a mí, a mí, a mí, a mí, todo lo que sea publicidad
+
+165
+00:17:06.080 --> 00:17:12.520
+e tal, me parece como querer rascar ya un poco más de donde no debe y, sobre todo, Apple,
+
+166
+00:17:12.520 --> 00:17:19.920
+que siempre ha sido una daíz del tema de la no invasibilidad, no invasibilidad, perdón,
+
+167
+00:17:19.920 --> 00:17:28.480
+no querer aprovecharse del usuario en cuanto a datos, en cuanto a tal, entonces lo veo un poco
+
+168
+00:17:28.480 --> 00:17:34.720
+mes, lo veo un poco rascar y tal en el tema de, pues eso, un añadido más para que ingresa
+
+169
+00:17:34.720 --> 00:17:38.480
+la cuenta de los servicios, que esto irá la cuenta de los servicios, que ya es bastante gorda,
+
+170
+00:17:38.480 --> 00:17:45.400
+como siempre decimos en todos nuestros programas y tal, por lo que están generando y el poco
+
+171
+00:17:46.360 --> 00:17:52.480
+mucho lo que reportan en cuanto a beneficios y muy poco lo que tienen que invertir en eso,
+
+172
+00:17:52.480 --> 00:17:58.040
+entonces esto es querer rascar otro poco más. Yo como mínimo, lo que les pido es como parece
+
+173
+00:17:58.040 --> 00:18:04.840
+que así va a ser, por lo menos parece, es que venga y eso hagan un ejercicio de
+
+174
+00:18:04.840 --> 00:18:11.880
+determinización y tal, que venga súper bien indicado que es publicidad y que no, es decir,
+
+175
+00:18:11.880 --> 00:18:19.640
+que si tú vas a poner ahí y busques restaurantes, que te aparezcan, no sé si dos primeros o
+
+176
+00:18:19.640 --> 00:18:24.200
+los segundos, pero que te aparezca y tal y que te digan, este anuncio está protrocinado,
+
+177
+00:18:24.200 --> 00:18:32.160
+en bien gordo, así, y que sepa, lo que han puesto lo primero, porque han pagado un dinero y tal.
+
+178
+00:18:32.160 --> 00:18:36.440
+Lo más parecido que podemos tener, ahora que estoy pensando que no la analogía ha
+
+179
+00:18:36.440 --> 00:18:40.200
+intentado hacer con apuestas de sports, sino realmente con lo que es el Apple Store,
+
+180
+00:18:40.200 --> 00:18:44.120
+o sea, la tienda de aplicaciones tiene anuncios. Eso es, eso es.
+
+181
+00:18:44.120 --> 00:18:47.720
+¿Y sabes que es un anuncio? Claro, claro, claro, pues eso es un anuncio,
+
+182
+00:18:47.720 --> 00:18:55.200
+es decir, es decir, que venga perfectamente, perfectamente especificado y bien claro para
+
+183
+00:18:55.200 --> 00:19:01.840
+que la gente, porque aquí esto es lo típico, nosotros lo miramos y probablemente sepamos muy claro
+
+184
+00:19:01.840 --> 00:19:09.040
+que esto es un anuncio y todo eso, pero podemos también pensar que estos teléfono lo usa
+
+185
+00:19:09.040 --> 00:19:16.640
+a la persona de 70 años también y que buscarán seguramente un restaurante o un oficina de correo,
+
+186
+00:19:16.640 --> 00:19:24.880
+una oficina de correo, no, porque no es un local, pero sí otras cosas y todo eso,
+
+187
+00:19:24.880 --> 00:19:33.040
+y le tiene que ser, verdaderamente claro para que ellos no tengan ninguna duda de que esto es
+
+188
+00:19:33.040 --> 00:19:38.400
+un anuncio y que ojo que está ahí, porque han pagado un dinero, que no quiere decir que sea ni el
+
+189
+00:19:38.400 --> 00:19:43.520
+más cercano ni el mejor ni nada de eso, entonces. No, podría coincidir si hay en verdad que
+
+190
+00:19:43.520 --> 00:19:47.760
+puede ser a fin, pero efectivamente eso es porque tiene una posición privilegiada respecto al
+
+191
+00:19:47.760 --> 00:19:51.560
+dinero que han pagado, de aquí lo que veo aparte que el beneficio que puede recibir a
+
+192
+00:19:51.560 --> 00:19:56.880
+perdesto también podría ser, porque lo que tenemos es una especie de que la gente
+
+193
+00:19:56.880 --> 00:20:03.720
+quiera mostrar su negocio dentro de, es como captación, o sea, no, es verdad, saludamos a Roberto
+
+194
+00:20:03.720 --> 00:20:09.560
+Chandorro que es acercado a vernos un ratito, muchas gracias. Siempre está ahí el tío,
+
+195
+00:20:09.560 --> 00:20:15.320
+sí señor, y que a lo mejor pues no es solamente el tema de que requer el rascar dinero, aunque lo van a
+
+196
+00:20:15.320 --> 00:20:20.720
+rascar, sino de que la gente potencia, hay gente que quiere estar en todos los lados y la manera
+
+197
+00:20:20.720 --> 00:20:25.200
+está en todos los lados, es pagando estar el primera modo en negocio y que el interés de Apple Maps
+
+198
+00:20:25.200 --> 00:20:30.200
+suba respecto a lo que tenemos en comparativa a Google Maps, bueno, es una estrategia que vamos a
+
+199
+00:20:30.200 --> 00:20:34.520
+darme 16.5, al igual que también vamos a ver unos pequeños cambios que soy que son interesantes,
+
+200
+00:20:34.520 --> 00:20:38.960
+ahí me gustan mucho cuando estoy cargando la pelgots, que me diga que está el pelgots totalmente
+
+201
+00:20:38.960 --> 00:20:43.880
+cargado, y es que parece ser que los accesorios que tenemos de Apple en nuestro Mac, como por ejemplo,
+
+202
+00:20:43.880 --> 00:20:48.000
+el Trap, Pac-Man y que más o si demás, también no van a de estos tipos de avisos, son pequeñas
+
+203
+00:20:48.000 --> 00:20:57.240
+cositas que emolan cuando te pasas. Y no solamente eso, sino que me parece que antes también,
+
+204
+00:20:57.640 --> 00:21:03.640
+por ejemplo, cuando tú los conectabas y cuando los querías enlazar, digamos de alguna manera,
+
+205
+00:21:03.640 --> 00:21:08.720
+tanto en el Mac como en el propio iPhone o lo que sea, que también recordamos que se pueden enlazar
+
+206
+00:21:08.720 --> 00:21:13.880
+esto, esto es dispositivo en el iPhone, pues tú tenías que conectarlo, por ejemplo, inicialmente
+
+207
+00:21:13.880 --> 00:21:18.920
+tenías que conectarlos por USB-C y luego después hacer la conexión Bluetooth, pues para
+
+208
+00:21:18.920 --> 00:21:23.000
+lo que parece que ahora va a ser mucho más sencillo y el dispositivo también va a establecer esa
+
+209
+00:21:23.000 --> 00:21:29.480
+conexión Bluetooth automáticamente sin que tengas que hacer nada más. Entonces son, al final,
+
+210
+00:21:29.480 --> 00:21:36.800
+pequeñas mejorillas también que van bien y todo eso. También es otra mejora, también bastante
+
+211
+00:21:36.800 --> 00:21:41.800
+importante que, en principio, parece que ya va a llegar con 26.5, que la van quitando y la van
+
+212
+00:21:41.800 --> 00:21:48.280
+poniendo en según qué beta va saliendo, que es el tema de los RCS, que también es una que también,
+
+213
+00:21:48.280 --> 00:21:54.600
+hoy en día, pues aquí, pues, que mal que menos pusa su guasa, puse a su telegram o lo que sea,
+
+214
+00:21:54.600 --> 00:22:03.640
+con lo cual, los mensajes, pues, bueno, tiene menos protagonismo, pero allí en Estados Unidos y
+
+215
+00:22:03.640 --> 00:22:09.880
+todo eso que bastante importante, porque lo haces a través de a y message y ya sabemos lo que
+
+216
+00:22:09.880 --> 00:22:14.760
+pasaba con las burbujitas, que no sé qué, el de Andro y de gente tan clásica, que no quiere
+
+217
+00:22:14.760 --> 00:22:19.800
+de blata formas como las de Meta ni la de Instagram ni ninguna de ellas ni Telegram, que es muy
+
+218
+00:22:19.800 --> 00:22:29.240
+tradicional, como por ejemplo, pues, el expresidente del gobierno José María Aznar o incluso Florentino Pérez,
+
+219
+00:22:29.240 --> 00:22:37.120
+ni de Coña tienen guasa. Entonces, son gente que son potencial uso de material incristado y con un
+
+220
+00:22:37.120 --> 00:22:43.000
+elriquecimiento de contenido de RCS, que parece que es una cosa rara, pero que mucha gente que lo usa,
+
+221
+00:22:43.000 --> 00:22:47.800
+bueno, mucha, gente sobre todo importante que reniega de conectividad de guasa, que sabes que luego
+
+222
+00:22:47.800 --> 00:22:53.520
+hay una serie de filtraciones, de cosas que no gustan y que la gente está entre comillas, tan
+
+223
+00:22:53.520 --> 00:23:01.480
+importante, no cuenta con esas plataformas. Claro, claro, pues esto introduciría ese cambio y además
+
+224
+00:23:01.480 --> 00:23:07.960
+cifraría a los mensajes, desde que les decimos, el usage entre iPhone y Andro y quedarían cifrados con lo
+
+225
+00:23:07.960 --> 00:23:13.840
+cual ya tendría la seguridad teóricamente, de que nadie te podría ver esos mensajes que estás
+
+226
+00:23:13.840 --> 00:23:23.200
+cruzando con usuarios de Andro y entonces, al final, obviamente, pues eso es un punto,
+
+227
+00:23:23.200 --> 00:23:29.440
+al estilo con ella y no es todo lo que dice Trek y que siempre están con los RCS, es que al final parece
+
+228
+00:23:29.440 --> 00:23:33.480
+que no, pero tiene razón, parece un cachondeo, pero no dan con la tecla de tener todo esto
+
+229
+00:23:33.480 --> 00:23:37.920
+funcional y tampoco nos importa tanto en el fondo, sí que es una novedad, pero a muchos de ellos
+
+230
+00:23:37.920 --> 00:23:42.280
+como decía, seguramente que dan para el más con las orejas, aunque no seamos ninguno de los demás
+
+231
+00:23:42.280 --> 00:23:48.600
+canales rentadas. Ya por finalizar, José, si tenemos unos cambios que sí parecen interesantes,
+
+232
+00:23:48.600 --> 00:23:56.560
+la zona de la jornal lectura y es que recordamos que nuestro tanto iPhone, iPad, incluso Mac, se
+
+233
+00:23:56.560 --> 00:24:02.120
+pueden utilizar para leer con la aplicación libros o eibuchs y lo que tenemos ahí es una especie
+
+234
+00:24:02.120 --> 00:24:07.480
+de logros, que parece que van a dar de alta o que se ha visto en esas trazas del 26.5 relacionadas
+
+235
+00:24:07.480 --> 00:24:12.320
+con la motivación y con los trofeos y los logros. Entonces, cuando estamos leyendo, van a poder
+
+236
+00:24:12.320 --> 00:24:17.800
+digamos motivarnos para lectura, al igual que nos motivan para hacer ejercicio. Entonces, bueno,
+
+237
+00:24:17.800 --> 00:24:24.280
+adaptar eso a este contenido no me parece nada mal, porque a lo mejor sugiere que la gente
+
+238
+00:24:24.280 --> 00:24:29.600
+despierte y diga, pues, necesito mi hora de lectura, me quiero desconectar o al igual que
+
+239
+00:24:29.600 --> 00:24:33.920
+haces un ejercicio, pues también la haces un ejercicio mental o al leyéndote o islándote
+
+240
+00:24:33.920 --> 00:24:39.960
+con ese momento único. Y yo voy a ir un poco más allá y voy a ser un poquito malo en ese
+
+241
+00:24:39.960 --> 00:24:46.920
+sentido, sino que muchas veces te atan a este ecosistema y todo eso, con todo esto, temas
+
+242
+00:24:46.920 --> 00:24:52.640
+de los logros, los anillos y todo eso. O sea, porque yo lo habéis vivido, y tal, competiciones
+
+243
+00:24:52.640 --> 00:24:59.320
+de anillos, etcétera, aquí, un saludo a la amigo Enrique Espal y nuestro grupo de Close
+
+244
+00:24:59.320 --> 00:25:04.160
+in Rings en el que yo estoy todavía ahí, pero no puedo cerrar nada porque mi trozo de
+
+245
+00:25:04.160 --> 00:25:09.520
+tela no cierra. No cierra anillos. No cierra anillos. No puedes compartir la salud para
+
+246
+00:25:09.520 --> 00:25:14.480
+que te cierra anillos. Es que no me no me lo cuenta, no me lo cuenta como pasarrar
+
+247
+00:25:14.480 --> 00:25:19.440
+al pasarrar anillos. Me lo va a hacer en su propia aplicación de Woot, pero no me lo cuenta
+
+248
+00:25:19.440 --> 00:25:29.600
+en la aplicación de Fadmire. Claro, es lo que pasa. Entonces al final, este tema
+
+249
+00:25:29.600 --> 00:25:34.640
+del libro, también voy a ser un poco malo en ese sentido de que obviamente para ganar
+
+250
+00:25:34.640 --> 00:25:44.480
+esas insignias o como lo quieran llamar o es hasta lo van a incitar a comprar más libros
+
+251
+00:25:44.480 --> 00:25:53.280
+y eso es también dinerito para la pelsa. Al final, no solamente, obviamente vas a tener
+
+252
+00:25:53.280 --> 00:25:57.920
+un reporte, igual que en el tema de la salud, en tu salud, en este caso es en el tema de
+
+253
+00:25:57.920 --> 00:26:03.520
+leer y tal, que yo desde aquí siempre, vamos, desde aquí, siempre digo a todo el mundo
+
+254
+00:26:03.520 --> 00:26:14.200
+que yo, como decirlo, me gusta mucho la gente que leer porque yo no soy capaz, yo no
+
+255
+00:26:15.200 --> 00:26:22.680
+no soy capaz de leer, lo he intentado muchas veces y todo eso y me da mucho, me da mucho, me da
+
+256
+00:26:22.680 --> 00:26:30.480
+mucho, me da mucha envidia de la gente que se lee los libros, ahí, a tal, sí la verdad, me pasa,
+
+257
+00:26:30.480 --> 00:26:37.280
+me pasa lo mismo, de aquí ojalá pueda suscitar a alguien como activo a mí que leamos un poco más,
+
+258
+00:26:37.280 --> 00:26:41.920
+debe hacer un poquito más malo como diría que él y digamos que a lo mejor te puede
+
+259
+00:26:41.920 --> 00:26:46.320
+cuantificar también un libro que te han pasado, que es descargable, que gratis o que directamente
+
+260
+00:26:46.320 --> 00:26:51.480
+lo has cogido una procedencia que no es la más correcta y a lo mejor también te motiva y también
+
+261
+00:26:51.480 --> 00:26:56.640
+sabe que estás leyendo y te dices exactamente lo mismo, eso no todavía no lo sabemos, pero lógicamente
+
+262
+00:26:56.640 --> 00:27:01.080
+invocamos de aquí que cada uno, pues a parte de que haga lo que quiera, pues que lo haga
+
+263
+00:27:01.080 --> 00:27:06.360
+puede el procedimiento habitual, porque al final los libros tampoco sean mucho más caros que otras
+
+264
+00:27:06.360 --> 00:27:11.520
+cosas y se pueden pagar también, así que en una cosa o de la otra, igual que si le es el
+
+265
+00:27:11.520 --> 00:27:16.920
+libro de nuestro compañero Dreckie, pues que puedas leer alguno libre como que alguno de otra
+
+266
+00:27:16.920 --> 00:27:21.800
+procedencia y que también te dí a ese tipo de pauta en cuanto, hoy has leído una hora,
+
+267
+00:27:21.800 --> 00:27:28.400
+ok, perfecto, eso estaría bien. Pues sí, la verdad que sí, o sea, quiero decir tanto,
+
+268
+00:27:28.400 --> 00:27:32.800
+o sea por una cosa, por como por la otra paganar dininotal, siempre va a tener ese redito de
+
+269
+00:27:32.800 --> 00:27:41.280
+tu llevarte esa lectura o esa información o... Sí, una apagación, esa álbuma de ADC también un control
+
+270
+00:27:41.280 --> 00:27:46.160
+un control que también está muy bien, está entrenando una hora, está leyendo una hora y al
+
+271
+00:27:46.160 --> 00:27:51.240
+final parece que no, pero se hace más indispensable los productos de Apple y el control sobre esos
+
+272
+00:27:51.240 --> 00:27:56.200
+sobre esas actividades que has hecho, al igual que está el tiempo de uso para redes sociales,
+
+273
+00:27:56.200 --> 00:28:00.800
+está el tiempo de uso con logros con algo tan beneficioso como puede ser la lectura.
+
+274
+00:28:00.800 --> 00:28:06.480
+Totalmente, totalmente, yo por ejemplo tengo el tiempo de uso, me parece una herramienta muy buena,
+
+275
+00:28:06.480 --> 00:28:12.520
+yo por ejemplo para Instagram, tengo puesto el tiempo de uso porque no aparece ahí 500 horas,
+
+276
+00:28:12.520 --> 00:28:20.440
+claro, es que al final te pones a hacer scrolling y todo eso y te puedes tirar ahí las
+
+277
+00:28:20.440 --> 00:28:26.080
+horas muertas, sé que yo tengo restringido a me parece que es 40 minutos al día o lo que sea
+
+278
+00:28:26.080 --> 00:28:32.120
+de Instagram y todo eso, y lo suele consumir esos 40 minutos. Sí, sí, sí, sí, sí,
+
+279
+00:28:32.840 --> 00:28:39.320
+y nunca hacía los ampliados, ¿me alguna vez, sobre todo cuando me voy a, si ya me lo
+
+280
+00:28:39.320 --> 00:28:44.560
+cumplido y tal, pues cuando me voy a costar, pues sí que sí que he hecho un vistacil
+
+281
+00:28:44.560 --> 00:28:52.120
+ahí al al móvil a todo y les suelo dar la ampliación esa o del minuto más, nada más que para
+
+282
+00:28:52.120 --> 00:28:59.360
+mirar si hay algo, o los 15 minutos más esos que te deja de que te deja ampliarlo y y hasta
+
+283
+00:28:59.360 --> 00:29:05.120
+pero me parece una opción super, super interesante y hay muchas plataformas que se están uniendo
+
+284
+00:29:05.120 --> 00:29:09.960
+nativamente a eso, por ejemplo esto como una pequeña entre comillas, información extra y tal,
+
+285
+00:29:09.960 --> 00:29:17.000
+pues por ejemplo YouTube en su última actualización para dispositivos móviles, ha incluido una funcionalidad
+
+286
+00:29:17.000 --> 00:29:24.400
+en el que te permite poner en cero minutos el tiempo de shorts, ¿vale? Entonces si tú no te va a poder
+
+287
+00:29:24.400 --> 00:29:30.960
+dejar hacer el scrolling infinito en los shorts, puedes ver, individualmente uno el que tú quieras,
+
+288
+00:29:30.960 --> 00:29:36.520
+pero ya sabe que si tiras para arriba te va a decir, no, me parece muy bien y creo que eso era
+
+289
+00:29:36.520 --> 00:29:40.480
+una siguiente también por temas de leyes que querían cortarlo que no fueran infinitos,
+
+290
+00:29:40.480 --> 00:29:46.880
+sí, pero todavía no estaba eso, yo creo que eso era un previsión, pero bueno información
+
+291
+00:29:46.880 --> 00:29:52.480
+lo probaré porque al final a veces ves cosas pues sí que bueno, al final para eso está, pero estamos
+
+292
+00:29:52.480 --> 00:30:00.000
+ya estamos finalizando el ronguán y damos las últimas coletadas a este episodio indicando,
+
+293
+00:30:00.000 --> 00:30:05.320
+pues sea al que al final te das cuenta de que cuando consume mucho contenido relacionado con shorts y
+
+294
+00:30:05.320 --> 00:30:12.080
+con ril y con o sea ese tipo de cosas, cuando un podcast luego tiene sus 20, 30 minutos te das cuenta
+
+295
+00:30:12.080 --> 00:30:17.680
+de que al final ya no valoras igual el trabajo este de hacer una conversación tranquila entre dos
+
+296
+00:30:17.680 --> 00:30:24.760
+personas que están informando como nosotros y opinando y solamente quieres las tres cosas importantes
+
+297
+00:30:24.760 --> 00:30:31.840
+que hemos dicho en un ril o en un en un ril o en un shorts, entonces dices, es que la gente se está
+
+298
+00:30:31.840 --> 00:30:37.440
+acostumbrando de una manera que no es la normal porque tuve una conversación, hay muchas más cosas
+
+299
+00:30:37.440 --> 00:30:42.640
+que hemos hablado o cosas más importantes que hemos tratado o el programa pierde sentido cuando
+
+300
+00:30:42.640 --> 00:30:50.400
+la gente solamente consume los tres trotos importantes de este programa, entonces vale si hay contenido
+
+301
+00:30:50.400 --> 00:30:55.880
+para todo, tú si quieres ver si quieres o te encanta esto, vas a ver lo completo, no te digo que no,
+
+302
+00:30:55.880 --> 00:31:03.640
+pero la mayoría de la gente en un sector de un 90% mucho más se está acostumbrando a ver solamente
+
+303
+00:31:03.640 --> 00:31:09.360
+lo jugoso de cada cosa y la vida no solamente son momentos jugosos de ésta, es otro composición
+
+304
+00:31:09.360 --> 00:31:14.760
+diferente, pierde el atractivo de lo que es el podcast y es otro contenido superagresivo en el
+
+305
+00:31:14.760 --> 00:31:23.400
+cual si no te da lo que quieres en ese momento, fue eso y es que eso no lo veo muy bueno para
+
+306
+00:31:23.400 --> 00:31:30.120
+gente que no está muy formada como por ejemplo, pues la gente que tenemos por debajo de nosotros en edad
+
+307
+00:31:30.120 --> 00:31:36.640
+incluso mucha gente pues que pues eso solamente es acostumbre estímulo y la vida no solamente estímulo,
+
+308
+00:31:37.240 --> 00:31:43.040
+claro lo que estábamos diciendo por ejemplo con el tema de los libros es decir hay que aprender a
+
+309
+00:31:43.040 --> 00:31:50.320
+disfrutarlo y mira si te si te esto te logra crear una rutina de leerte todos los días, lo que
+
+310
+00:31:50.320 --> 00:31:56.920
+se no tiene que ser una hora de lectura, pero incluso 15 minutos 20 minutos lo que sea y tal con
+
+311
+00:31:56.920 --> 00:32:01.760
+mira eso que has ganado y eso que deja de hacer otras cosas como tú dices de los estímulos
+
+312
+00:32:01.760 --> 00:32:11.040
+rápidos y el escroro infinito y todo eso que tanto nos me lo he limitado también por ejemplo por
+
+313
+00:32:11.040 --> 00:32:15.760
+el tema de que cuando me ponía a ver alguna serie, alguna película lo que sea por distintivamente
+
+314
+00:32:15.760 --> 00:32:20.480
+tu coge el móvil palo que sea y empiezas a ir a hacer escrolo otra vez y me quedó bien me estoy
+
+315
+00:32:20.480 --> 00:32:26.960
+perdiendo, me estoy perdiendo la película y me daba mucha, me daba tanta rabia de decir esto y dije
+
+316
+00:32:26.960 --> 00:32:33.800
+tomar por culo, limitar lo mejor que se puede hacer es darse cuenta a uno si no si llega a ser
+
+317
+00:32:33.800 --> 00:32:39.560
+gracias a que alguna conversación como la nuestra me alegro que sea así aunque todo siempre podamos
+
+318
+00:32:39.560 --> 00:32:45.240
+pecar y hacer lo que estamos lo justo hablando pero claro está en cada uno saber dónde están esos
+
+319
+00:32:45.240 --> 00:32:50.240
+límites si te interesan hacerlos y si quieres valorar otras cosas que también están ahí como
+
+320
+00:32:50.240 --> 00:32:55.080
+por ejemplo estamos acostumbrando lo que tú dices ver una serie con el móvil no es la mejor
+
+321
+00:32:55.080 --> 00:33:00.000
+combinación para enterarte de lo que es una serie en condiciones pero si tú respondes a las
+
+322
+00:33:00.000 --> 00:33:04.800
+dos cosas y estás conforme con lo que estás haciendo adelante nosotros creemos que no es la mejor
+
+323
+00:33:04.800 --> 00:33:10.560
+forma de hacerlo pero cada uno es libre de querer usar la tecnología y su contenido multimedia como
+
+324
+00:33:10.560 --> 00:33:16.760
+quiera y hemos finalizado este ronguajos en invocamos mañana la masa para el manzana
+
+325
+00:33:16.760 --> 00:33:22.400
+sin formadas los que son primes como Roberto que lo vegan a partir de la silla de mañana de la silla
+
+326
+00:33:22.400 --> 00:33:29.520
+de la mañana de mañana y luego tiene ese mismo día que es mañana hay muchas invocaciones para
+
+327
+00:33:29.520 --> 00:33:37.640
+mañana para que vengan al poca al poca largo de manzana enfrentada a la salto a la Junsa de la
+
+328
+00:33:37.640 --> 00:33:44.120
+noche más más que menos como sí más que menos efectivamente y luego por nada pues que este
+
+329
+00:33:44.120 --> 00:33:50.440
+ronguan pues estará justo el día siguiente de este viernes así que nada tenemos todo completo los
+
+330
+00:33:50.440 --> 00:33:55.520
+primes lo tienen con bastante enteración relacionados con los propias anteriores y no
+
+331
+00:33:55.520 --> 00:34:01.600
+despedimos hasta la próxima oportunidad que es todos los días porque siete de siete y ya va un año
+
+332
+00:34:01.600 --> 00:34:09.000
+y cuatro meses vaya que sí pues sí hemos estado filosofando un poco al final pero yo creo que no
+
+333
+00:34:09.000 --> 00:34:14.120
+ha quedado muy muy redondo este mero así que esperamos que esperamos que usted para lo que para
+
+334
+00:34:14.120 --> 00:34:19.000
+los que lo oigan el el sagado a la seis de la mañana la piedra filoso false la tenemos
+
