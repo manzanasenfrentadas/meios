@@ -1,0 +1,330 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:16.460
+Bienvenidos al episodio de 196 de Manzanas Informadas, tu mini podcast para empezar el
+
+2
+00:00:16.460 --> 00:00:23.440
+día informado. Empezar el día y terminar la semana porque hoy es viernes 20 de febrero.
+
+3
+00:00:23.440 --> 00:00:28.520
+Y vamos a empezar con una noticia que me encanta porque días atrás, ayer donde
+
+4
+00:00:28.520 --> 00:00:33.920
+hayas, os hablábamos de la nueva función que habíamos descubierto en el código de
+
+5
+00:00:33.920 --> 00:00:45.800
+iOS 26.4, si esa reproducción de vídeo en CarPlay. Si bien no podemos todavía meterle
+
+6
+00:00:45.800 --> 00:00:51.280
+mano, todavía probar esta nueva función o sus características, os hemos puesto lo
+
+7
+00:00:51.280 --> 00:00:56.760
+frente al lado con esta noticia, pero es que ayer mismo hay el jueves, a última hora un
+
+8
+00:00:56.760 --> 00:01:04.920
+desarrollador con la herramienta de Xcode, con su simulador en el Mac, ha conseguido hacer
+
+9
+00:01:04.920 --> 00:01:12.760
+funcionar esta nueva característica, ha conseguido hacer unos primeros ensayos o mostrano cómo
+
+10
+00:01:12.760 --> 00:01:19.360
+iría, cómo va a funcionar esta nueva reproducción de vídeo en nuestros autos, en nuestros
+
+11
+00:01:19.360 --> 00:01:25.600
+coches y la verdad es que pinta muy muy bien, este vídeo lo tenéis disponible en YouTube
+
+12
+00:01:25.600 --> 00:01:30.760
+y la verdad es que me ha resultado muy interesante, si bien es una primera toma de contacto, muy
+
+13
+00:01:30.760 --> 00:01:37.600
+muy limitada al ámbito de los desarrollos, pero me ha parecido una manera muy bonita de
+
+14
+00:01:37.600 --> 00:01:43.760
+hacer no ver lo que va a venir y creo que es lo más revolucionario o lo más interesante
+
+15
+00:01:43.760 --> 00:01:50.640
+que hemos tenido en nuestros autos o en nuestro CarPlay desde hace bastante tiempo y continuo
+
+16
+00:01:50.640 --> 00:01:56.720
+afidome eco de noticias que perfectamente os han ido contando, os han ido adelantando mis
+
+17
+00:01:56.720 --> 00:02:01.880
+compañeros en los más grandes informadas de estos días atrás de los que comentaban que Apple
+
+18
+00:02:01.880 --> 00:02:07.320
+estaba trabajando en otros dispositivos de interés artificial o que iría llevar la interés
+
+19
+00:02:07.320 --> 00:02:11.560
+artificial, la que no consigue llevar a nuestros teléfonos, pues está planeando con llevarla
+
+20
+00:02:11.560 --> 00:02:17.160
+o conseguir llevarla a otros dispositivos y muchas veces cuando hemos hecho referencia
+
+21
+00:02:17.160 --> 00:02:22.840
+a ese dispositivo que estamos esperando con mayor ilusión o con más ganas, esas gafas de
+
+22
+00:02:22.840 --> 00:02:30.120
+Apple con interés artificial, no esas gafas, no es evisor sino las gafas, siempre preferimos
+
+23
+00:02:30.120 --> 00:02:36.960
+a la marca meta porque a la raiva meta para hacer el frente a este modelo porque es lo más
+
+24
+00:02:36.960 --> 00:02:43.800
+parecido a esa idea que tiene Apple, no, entonces mientras Apple está planeando hacer unas
+
+25
+00:02:43.800 --> 00:02:55.040
+raiva meta a la Apple meta ha dicho que si tú vas a hacer gafas, yo voy a hacer watch y meta
+
+26
+00:02:55.040 --> 00:03:00.960
+ha planeado, bueno ha planeado porque este proyecto ya lo tuvo hace tiempo pero lo dejó
+
+27
+00:03:01.960 --> 00:03:07.360
+apartado y ahora lo va a retomar luego meta tiene planeado un dispositivo que llevará
+
+28
+00:03:07.360 --> 00:03:14.800
+en tu muñeca y que también llevará por supuesto su versión de IA, que por lo que veo está
+
+29
+00:03:14.800 --> 00:03:22.920
+bastante más avanzada o más adelantada que Apple por lo menos en estos Google, continuamos con
+
+30
+00:03:22.920 --> 00:03:29.680
+otra noticia, nota agradable como estas anteriores y es que tenemos el primer fallo reportado,
+
+31
+00:03:29.680 --> 00:03:35.400
+si bien es cierto que simplemente por un usuario y en la red repite que hay que darle esa
+
+32
+00:03:35.400 --> 00:03:40.800
+credibilidad cogida con pinzas, pues este señor ha reportado el primer error, el primer fallo
+
+33
+00:03:40.800 --> 00:03:49.480
+documentado en el fantástico modem c1x de Apple, ese modo en que hace escasos minutos estamos hablando
+
+34
+00:03:49.480 --> 00:03:57.160
+de él grabando nuestro ron-guan de esta semana en el cual rumoreábamos sobre las posibles
+
+35
+00:03:57.160 --> 00:04:03.760
+características que iban a tener los nuevos Macbook, esta gama de acceso y que soñamos con
+
+36
+00:04:03.760 --> 00:04:09.480
+que lo implementaran, aunque por lo menos tuvieramos la opción del estilo como extra como añadido,
+
+37
+00:04:09.480 --> 00:04:17.840
+este fantástico modem pues escasos minutos de estas palabras de estos deseos mostrados por los
+
+38
+00:04:17.840 --> 00:04:24.200
+integrantes del ron-guan, pues se ha hecho pública esta noticia triste a la espera de confirmarse y
+
+39
+00:04:24.200 --> 00:04:30.200
+deber que simplemente un problema aislado de un solo usuario o que no sea un nuevo gate,
+
+40
+00:04:30.200 --> 00:04:36.320
+esperemos que no, porque estamos deseando que este modem se extienda al resto de la familia de
+
+41
+00:04:36.320 --> 00:04:44.080
+productos de Apple, como también comentábamos en fantástico ron-guan, no solo se presentará
+
+42
+00:04:44.080 --> 00:04:49.120
+a productos seguro que Apple saca pecho y hacer algún vídeo o algún guiño en la presentación,
+
+43
+00:04:49.680 --> 00:04:56.200
+a su niña bonita, sus Apple Vision Pro y también a los derechos recién adquirido una
+
+44
+00:04:56.200 --> 00:05:03.240
+puesta fuerte por la fórmula 1, luego ese famoso vídeo o esa forma de disfrutar la fórmula 1 de
+
+45
+00:05:03.240 --> 00:05:09.320
+forma inmersiva, muy probablemente sea ahí, sea en esa prestación del 4 de marzo, cuando
+
+46
+00:05:09.320 --> 00:05:16.040
+primeramente o cuando la primera vez se ha mostrado al público y es un gesto más desapuesta por el
+
+47
+00:05:16.040 --> 00:05:24.320
+contenido por Apple TV, que ya sabéis que no solo es ese deporte o esa retramisión por la
+
+48
+00:05:24.320 --> 00:05:31.760
+que ha puesto Apple sino que está más que confirmado que la liga de fútbol americano, la mayor
+
+49
+00:05:31.760 --> 00:05:40.600
+like soccer, también estará en abierta un servicio que el año pasado había que abonarlo a parte,
+
+50
+00:05:40.600 --> 00:05:46.120
+era una suscripción a parte, este año esta temporada va a venir incluido lo que nos
+
+51
+00:05:46.120 --> 00:05:52.360
+sabemos una vez más es si será al nivel mundial o simplemente en la zona americana, en la zona
+
+52
+00:05:52.360 --> 00:05:59.520
+USA y que estará disponible desde este sábado, el sábado empieza la liga, empieza los derechos
+
+53
+00:05:59.520 --> 00:06:09.240
+de Apple y la retransvisión en Apple TV, continuemos con una noticia de el departamento o de la
+
+54
+00:06:09.240 --> 00:06:18.680
+sección del legal, porque si hay una nueva demanda contra Apple y esta vez es por te va a sorprender,
+
+55
+00:06:18.680 --> 00:06:26.320
+pero por tener demasiada consideración nuestra privacidad y me explico el estado de Virginia ha
+
+56
+00:06:26.320 --> 00:06:34.160
+demandado Apple porque según ellos la plataforma iCloud es un nido o es una manera muy fácil y está
+
+57
+00:06:34.160 --> 00:06:42.640
+siendo usada para compartir pornografía infantil y todo porque Apple, muy celosa de la privacidad, no
+
+58
+00:06:42.640 --> 00:06:50.440
+está haciendo verdaderos escaneos de los archivos que se suben, esto como todo hay dos maneras de verlo,
+
+59
+00:06:51.340 --> 00:06:56.600
+por supuesto creo que nadie estará, nadie sus anuncios que escuche de este poca, estará a favor de que
+
+60
+00:06:56.600 --> 00:07:04.160
+se suba ese contenido a la red, pero también hay que pensar que puede ser una estrategia de lo político
+
+61
+00:07:04.160 --> 00:07:12.080
+para que Apple haga un escaneo de todos nuestro producto y ve que no estará, producto que los archivos
+
+62
+00:07:12.080 --> 00:07:20.860
+que subimos y que nuestra privacidad esté seriamente afectada porque según esto no solo iCloud se
+
+63
+00:07:20.860 --> 00:07:27.700
+debería afectada o podría ser sujeto de esta demanda sino que cualquier otra plataforma de contenido
+
+64
+00:07:27.700 --> 00:07:34.740
+la forma de su vida de backup de archivos en la nube podría ser susceptible de la misma demanda, pero
+
+65
+00:07:34.740 --> 00:07:43.860
+claro Apple hace a la arde de su apuesta por la pirbacidad, claro a quien le va nada pues a la primera
+
+66
+00:07:44.780 --> 00:07:53.580
+a por ella y esta vez ha sido el estado de Virginia y para terminar e hílandolo con la noticia
+
+67
+00:07:53.580 --> 00:07:59.900
+anterior, os traigo una noticia curiosa y es ese correo que se filtró, todo bueno, ya venía una
+
+68
+00:07:59.900 --> 00:08:06.980
+polémica atrás por un anuncio de la compañía Ring, esa famosa compañía de timbres, timbre
+
+69
+00:08:07.900 --> 00:08:14.780
+inteligentes que en Estados Unidos es muy extendida y de hecho es más de una vez la fuente o el
+
+70
+00:08:14.780 --> 00:08:22.860
+origen de divertidos vídeos que vemos en redes pues ha tenido una gran cogida, ese dispositivo y
+
+71
+00:08:22.860 --> 00:08:30.700
+están muy instalados en muchos hogares de Estados Unidos, pues entre el anuncio que se produjo en la
+
+72
+00:08:30.700 --> 00:08:38.700
+superbol de nuevas características y un correo filtrado queda más que demostrado que Ring tenía
+
+73
+00:08:38.700 --> 00:08:47.700
+planeado con su red de timbres, da el un toquecito a la privacidad y muy probablemente hacer un
+
+74
+00:08:47.700 --> 00:08:53.460
+reconocimiento de caras o de personas, si bien podido usarse para personas desaparecidas o incluso le
+
+75
+00:08:53.460 --> 00:08:59.700
+anuncio en lo que suberían para más cotas, también hay que pensar como decía la noticia anterior
+
+76
+00:08:59.700 --> 00:09:05.580
+que entre una cosa y la otra también se está vulnerando la privacidad del resto de personas que
+
+77
+00:09:05.580 --> 00:09:15.780
+simplemente pasan por tu puerta, luego una vez más el tema de la privacidad está debate y si más
+
+78
+00:09:15.780 --> 00:09:25.340
+de pedimos este maltenas informadas de este viernes y como hoy por la noche a las 2300 más o menos
+
+79
+00:09:25.340 --> 00:09:32.140
+más o menos tenemos nuestro podcast, matanas y enfrentadas con toda la familia, te invito a que
+
+80
+00:09:32.140 --> 00:09:40.620
+vengas y nos veas en ese directo, incluso que participes en nuestro chat en vivo, no más me
+
+81
+00:09:40.620 --> 00:09:47.620
+despido, sin más y esta noche nos vemos y ya sabes que este paga parte con 577, lo tenemos familia,
+
+82
+00:09:47.620 --> 00:09:47.820
+chao!
+
