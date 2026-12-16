@@ -1,0 +1,306 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:16.240
+Bienvenido a mantanas informadas, tu podcast diario de tecnología en el que te
+
+2
+00:00:16.240 --> 00:00:23.520
+comentamos, todo lo nuevo de Apple, pero de una forma diferente, hoy miércoles, 28 de
+
+3
+00:00:23.520 --> 00:00:32.240
+dinero, el 2016, agarrate que comentamos y comenzamos con actualizaciones, actualizaciones que
+
+4
+00:00:32.240 --> 00:00:37.200
+han recibido dispositivos super, super, super antiguos, cuando digo super antiguos quedan
+
+5
+00:00:37.200 --> 00:00:46.600
+decir 5S y iPhone 6 en los cuales se han actualizado a la 12.5.8, los teléfonos que son super
+
+6
+00:00:46.600 --> 00:00:51.520
+antiguos, que tienen muchos años, pero que gracias a estas actualizaciones no solamente pueden
+
+7
+00:00:51.520 --> 00:00:56.520
+tener un poco más de seguridad, así que no digamos que se renovan permisos para que siga
+
+8
+00:00:56.520 --> 00:01:03.600
+funcionando, hay message, FaceTime y el teléfono, esto parece que no, pero son certificados
+
+9
+00:01:03.600 --> 00:01:08.200
+que están internos, que aparentemente siempre van a estar funcionando, pero con esta actualización
+
+10
+00:01:08.200 --> 00:01:14.320
+lo que van a seguir, esos tres patas van a seguir activas en dispositivos tan antiguos
+
+11
+00:01:14.320 --> 00:01:21.080
+como estos, la iPhone 5S y bien conocido, con lo mejor que vino con el del primer TouchiD,
+
+12
+00:01:21.080 --> 00:01:26.200
+el arquitectura es 74 bits y el teléfono tan emblemático que llegaba desde esquina, con el
+
+13
+00:01:26.200 --> 00:01:32.080
+pulgar, van pasando los años y van siguiendo su uso, no sé si tienes por ahí uno o que es
+
+14
+00:01:32.080 --> 00:01:37.400
+hacer una prueba realmente pues hay gente que lo está actualizando tanto ese como la iPhone 6,
+
+15
+00:01:37.400 --> 00:01:44.920
+que justo es el siguiente con esas pulgadas renovadas respecto a lo anterior con las cuatro pulgadas
+
+16
+00:01:44.920 --> 00:01:53.880
+del 5S y las cuatro con siete, ella tenía el fauloso iPhone 6, muy interesante todo esto
+
+17
+00:01:53.880 --> 00:01:59.040
+para los que somos coleccionistas, nos gusta seguir usando los dispositivos o incluso personas
+
+18
+00:01:59.040 --> 00:02:05.120
+que aunque sea muy antiguos quieren seguir usándolos, pues es la manera de tenerlos a proteger
+
+19
+00:02:05.120 --> 00:02:13.200
+los vivos y seguir funcionando con estas maravillas, quería comentarte que las redes están ardiendo
+
+20
+00:02:13.200 --> 00:02:18.640
+porque ahora solamente se habla de una cosa en cuestiones de intriguencias artificiales que
+
+21
+00:02:18.640 --> 00:02:25.480
+además no tiene que ver con Apple logicamente, pero tiene que ver con Apple y lo que a mí me está
+
+22
+00:02:25.480 --> 00:02:33.520
+llegando y estoy viendo con el tainline que yo tengo es que no hay, cada vez que hago slide para
+
+23
+00:02:33.520 --> 00:02:41.280
+arriba y para abajo, todo, todo, todo, se está hablando de Cloudbot, ¿qué es esto que está
+
+24
+00:02:41.280 --> 00:02:47.160
+petándolo en redes? Es muy interesante y además podrías instalarlo si quieres en tu Mac,
+
+25
+00:02:47.160 --> 00:02:54.240
+en tu Linux y con algún apaño en tu Windows, pero realmente la gente se está fiando mayoritariamente
+
+26
+00:02:54.240 --> 00:03:01.760
+en hacerlo en Mac y es que parece que la arquitectura que tiene la seguridad hacen que pueda ser más
+
+27
+00:03:01.760 --> 00:03:11.160
+satisfactorio el uso que le puedes dar a esta barbaridad, bueno, esto de Cloudbot, exactamente,
+
+28
+00:03:11.160 --> 00:03:17.960
+es una línea de código y un programa que se instala por terminal, no voy a andar con
+
+29
+00:03:17.960 --> 00:03:23.160
+técnismos, creo que todo el mundo conocemos terminal, todo el mundo sabemos que pegando ahí una
+
+30
+00:03:23.160 --> 00:03:30.040
+dirección, una digamos un comando, te instala por terminal este Cloudbot y se configura, ya al
+
+31
+00:03:30.040 --> 00:03:36.280
+configurarlo le das el cierto esparámetros, le dices que vas a acceder a tu ordenador y que esto
+
+32
+00:03:37.000 --> 00:03:41.960
+lógicamente tiene sus riesgos, porque al darle acceso al total de tu ordenador es que pueda
+
+33
+00:03:41.960 --> 00:03:47.240
+hacer cualquier cosa, casi cualquier cosa con lo que tienes en tu ordenador, vale, una vez que decimos
+
+34
+00:03:47.240 --> 00:03:53.640
+que entendemos esos riesgos directamente lo que nos lleva es a intentar elegir la plataforma de
+
+35
+00:03:53.640 --> 00:04:00.200
+indirigencia artificial que tenemos contratadas con APIs o de forma local, yo esta la parte que más me está
+
+36
+00:04:00.920 --> 00:04:05.880
+costando, porque ahora mismo no tengo una idea tan fuerte, como para que me consume de tokens
+
+37
+00:04:05.880 --> 00:04:12.200
+hay que pagar una barbaridad, y voy a intentar tenerlo en forma local con un Mac Mini M1 que tengo,
+
+38
+00:04:12.200 --> 00:04:17.400
+los requisitos, voy a tres situantes, si tienes un Mac Mini, un ordenador de Apple, el país es muy bien,
+
+39
+00:04:17.400 --> 00:04:22.440
+si tienes Linux también lo vas a puertener y con Windows ya se me escapó un poco, pero necesitas
+
+40
+00:04:22.440 --> 00:04:29.160
+más configuración todavía porque no corre de forma nativa en Windows 11 y nivelivaos, bueno, pues
+
+41
+00:04:29.160 --> 00:04:35.760
+continuamos con decir que, por ejemplo, pues al verga todo tipo de tecnología ya en cuanto a tokens y en cuanto a
+
+42
+00:04:35.760 --> 00:04:41.160
+suscriciones, ahí es cuando te dice cuál es la que vas a usar, lo puede ser, la que más recomiendan es
+
+43
+00:04:41.160 --> 00:04:50.600
+cloud 4.5 opus y que realmente esas la que mejor trato humano va a tener y mejor inteligencia va a tener,
+
+44
+00:04:50.600 --> 00:04:57.640
+dicen que la más rentable es mini Macs, pues entonces en ese aspecto para intentar economizarlo al máximo,
+
+45
+00:04:57.640 --> 00:05:03.240
+si no lo puedes hacer de forma local o es necesario tener este tipo de suscripción, es cuando nos ponemos con
+
+46
+00:05:03.240 --> 00:05:11.520
+mini Macs que creo que sale aproximadamente por unos 10 euros al mes y o 15 euros de aproximadamente, pues con
+
+47
+00:05:11.520 --> 00:05:19.360
+esa inversión, con esa configuración, vamos diciendo que va a tener acceso a esta barbaridad que te contaba y es
+
+48
+00:05:19.360 --> 00:05:27.600
+que puede tener acceso a notas a recordatorios, al navegador, a One Password, a todo lo que tengamos prácticamente en el
+
+49
+00:05:27.600 --> 00:05:37.400
+equipo en forma aplicaciones y cómo se interactúa con ella, pues que creando un bot directamente con la propia
+
+50
+00:05:37.400 --> 00:05:45.100
+interfaz que te está haciendo la configuración en terminal y en este caso telegram, puede ser el bot que vas a
+
+51
+00:05:45.100 --> 00:05:52.960
+crear, puede ser en whatsapp que se escanean un código QR, también puede ser en imensaje y en mistral y en un montón de
+
+52
+00:05:52.960 --> 00:06:01.240
+mensajería que puedas existir actualmente, aunque casi todo el mundo recomenda hacerlo por telegram, pues una vez que ya
+
+53
+00:06:01.240 --> 00:06:08.920
+tenemos todo eso configurado, ahora es cuando viene el hogordo, y es que aquí directamente les puedes pedir casi
+
+54
+00:06:08.920 --> 00:06:21.160
+cualquier cosa a este bot, a este cloud, que lo que hace para que podamos resumirlo así un poco a lo agroso modo, es que
+
+55
+00:06:21.160 --> 00:06:28.600
+tú podrías decirle, por ejemplo, que envíe un mail a quien sea, en el formato que quieras, con que
+
+56
+00:06:28.600 --> 00:06:34.000
+ajunte cualquier cosa de tu ordenador, pero no solamente eso que podría hacerlo prácticamente cualquier
+
+57
+00:06:34.000 --> 00:06:41.840
+interije artificial, yo cuando me he quedado un poquito extrañada, cuando le dices, por ejemplo, que sin tener
+
+58
+00:06:41.840 --> 00:06:49.160
+configurado Twitter, le dices que quieres saludar a Twitter, a todo a tu comunidad, y él dice que no puede
+
+59
+00:06:49.160 --> 00:06:56.720
+porque no tiene las credenciales, ¿vale? y entonces tú le dices, busca la forma de poder hacerlo y él va viendo la
+
+60
+00:06:56.720 --> 00:07:07.400
+forma eficaz de Twitter y en este aspecto Twittería o pondría un post en la plataforma que tú lo habás y la verdad es que se
+
+61
+00:07:07.400 --> 00:07:18.240
+busca la vida y funciona, entonces aprende tus parámetros, lo configura si tienes un empleado 24-7 con este tipo de bot del
+
+62
+00:07:18.240 --> 00:07:26.520
+interije artificial, todo a un salto brutal, esto ha salido a 3 casas dos semanas, ahora cuando está petando, todo el mundo está
+
+63
+00:07:26.520 --> 00:07:36.680
+dando de ello, nuestro grupo de Twitter también lo hemos hecho y falta un poco de profundidad, simplemente a Tonito me quedo con esto que está
+
+64
+00:07:36.680 --> 00:07:45.120
+pasando, porque si tienes muchas cosas configuradas, muchas cuentas, todo esto al final quiere decir que podría gestionarte cada cosa del
+
+65
+00:07:45.120 --> 00:07:52.160
+ordenador de forma automatizada, incluso de poner resúmenes costantes de lo que tú tienes, puedes programar las tareas para
+
+66
+00:07:52.160 --> 00:07:59.800
+que las haga por ti y las vaya ejecutando, puede ser un asistente de código para decirle que vaya mejorando cada uno de los códigos que
+
+67
+00:07:59.800 --> 00:08:10.040
+tienes creados de aplicaciones, puede decir que examine directamente los timelimes y lo más importante de lo que tú sigas para que él siempre
+
+68
+00:08:10.040 --> 00:08:24.400
+te esté dando ese tipo de información sin tu pedirsela, es una auténtica locura, lo que hace este bot, este cloud bot y la verdad es que no deja de sorprenderme,
+
+69
+00:08:24.400 --> 00:08:34.400
+estoy intentando configurarlo para contaros con profundidad más de esta historia y creo que empieza a moverse mucho lo que es la
+
+70
+00:08:34.400 --> 00:08:45.680
+ira y sobre todo la capacidad que va a tener a la hora de integrarse en los dispositivos, hay gente que está comprando constantemente para poder hacer esto
+
+71
+00:08:45.680 --> 00:08:54.880
+Mac Mini M4, que parece ser una de las cosas que más solamente funciona, para no tener que empeñar tu propio ordenador en meterle esta historia,
+
+72
+00:08:54.960 --> 00:09:10.440
+yo como tengo este Mac Mini, como decía lo voy a probar y simplemente decir que me estoy atonito y no estoy nada preocupado porque al final esto es no poder, digamos que no vamos a poder frenarlo,
+
+73
+00:09:10.440 --> 00:09:19.720
+porque lo que va a hacer es un aumento constante de lo que va a ser este herramienta para el día a día de cada uno de los que usamos la tecnología,
+
+74
+00:09:19.720 --> 00:09:26.120
+incluso los que podremos generar y gestionar mejor todo lo que hacemos con nuestros ordenadores,
+
+75
+00:09:26.120 --> 00:09:35.160
+así que bueno creo que era una cosa importante que tiene que contar para mañana, mucho más y mejor esperamos tu frame para poder apoyar este
+
+76
+00:09:35.160 --> 00:09:43.280
+manzana se enfrentadas y manzanas informadas y Ronguan y como siempre ya lo sabéis lo tenemos, va
+
