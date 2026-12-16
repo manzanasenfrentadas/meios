@@ -1,0 +1,278 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:17.180
+Bienvenidos a manzanas informadas tu podcast de tecnología con noticias calientitas como el primer
+
+2
+00:00:17.180 --> 00:00:26.680
+sorbo de café por la mañana. Comenzamos con noticias acerca de Open, AI y chat gpt enfocado en el
+
+3
+00:00:26.680 --> 00:00:33.880
+tema de salud y es que bueno les cuento que Open AI anunció el lanzamiento de chat gpt hilt una nueva
+
+4
+00:00:33.880 --> 00:00:41.320
+sección dentro de chat gpt dedicada exclusivamente a consultas sobre algo muy importante para nosotros
+
+5
+00:00:41.320 --> 00:00:49.200
+que es la salud y el bienestar en este caso pues bueno la principal novedad es su integración con
+
+6
+00:00:49.200 --> 00:00:55.920
+Apple con la parte de salud pues lo que pues bueno le permite a los usuarios obtener respuestas más
+
+7
+00:00:55.920 --> 00:01:04.040
+personalizadas a partir de sus propios datos siempre que bueno se otorguen los permisos respectivos y
+
+8
+00:01:04.040 --> 00:01:12.500
+cómo funciona esto bueno al conectar Apple Hilt chat gpt hilt puede acceder información como
+
+9
+00:01:12.500 --> 00:01:20.520
+actividad física sueño y también patrones de movimientos además pues bueno también se integra con
+
+10
+00:01:20.520 --> 00:01:28.080
+otras plataformas de bienestar como my fitness pal como weight watchers all trails pelotón y bueno
+
+11
+00:01:28.080 --> 00:01:35.760
+algunas otras no y bueno en el caso de en estados unidos además este la herramienta puede analizar
+
+12
+00:01:35.760 --> 00:01:42.840
+algunos otros datos como por ejemplo registros médicos y también resultados de laboratorio cargados pues
+
+13
+00:01:42.840 --> 00:01:50.480
+por el usuario para ayudar a comprender exámenes o también para prepararse para citas médicas y
+
+14
+00:01:50.480 --> 00:01:55.520
+como sabemos pues estos temas son bastantes delicados todo lo que tiene que ver con salud y es por
+
+15
+00:01:55.520 --> 00:02:02.400
+eso que open ahí a clara que chat gpt hilt no ofrece diagnósticos ni tratamientos y no reemplaza la
+
+16
+00:02:02.400 --> 00:02:08.720
+atención de profesionales de la salud sin embargo pues su objetivo es simplemente servir como apoyo
+
+17
+00:02:08.720 --> 00:02:16.000
+informativo y de preparación además pues bueno la compañía destacó que las nuevas funciones
+
+18
+00:02:16.120 --> 00:02:22.920
+operan un entorno separado del chat gpt general y en este caso pues que tienen mayores medidas de
+
+19
+00:02:22.920 --> 00:02:30.120
+privacidad y también de seguridad además pues las conversaciones en hilt pues cuentan con si
+
+20
+00:02:30.120 --> 00:02:37.600
+frado específico y no se utilizan para entrenar los modelos base de la empresa y esta pues esta
+
+21
+00:02:37.600 --> 00:02:44.800
+opción de chat gpt hilt se lance inicialmente mediante lista de espera para los usuarios de los
+
+22
+00:02:44.800 --> 00:02:53.440
+planes free go plus y pro con acceso fuera del espacio económico europeo suiza y reino unido además
+
+23
+00:02:53.440 --> 00:02:59.000
+pues bueno les cuento que dope en ahí adelantó que el servicio se expandirá gradualmente en web y
+
+24
+00:02:59.000 --> 00:03:04.920
+también en iOS durante las próximas semanas aunque bueno algunas funciones lógicamente seguirán
+
+25
+00:03:04.920 --> 00:03:13.280
+limitadas por region así que me parece súper súper interesante que ahora la ira pues tenga
+
+26
+00:03:13.280 --> 00:03:19.520
+mucho que ver con la parte de salud yo creo que estas funciones son lo más importante independientemente
+
+27
+00:03:19.520 --> 00:03:28.040
+de crear una imagen de que creen un pront de desarrollar textos pues yo creo que esta es la manera real de
+
+28
+00:03:28.040 --> 00:03:35.480
+cómo vamos a ver el funcionamiento del aic que se vienen cosas muy muy interesantes y ahora les
+
+29
+00:03:35.480 --> 00:03:41.520
+traigo novedades sobre lo y tech y que bueno algunos usuarios de maco es que utilizan periféricos
+
+30
+00:03:42.240 --> 00:03:48.640
+reportaron fallas luego de que la compañía dejar esperar un certificado de seguridad lo que
+
+31
+00:03:48.640 --> 00:03:55.480
+impidió el funcionamiento de sus aplicaciones log y opción plus y g hop como consecuencia pues
+
+32
+00:03:55.480 --> 00:04:03.400
+ratones y teclados como por ejemplo los mxmaster y los mxks pues me la perdieron acceso a configuraciones
+
+33
+00:04:03.400 --> 00:04:10.720
+personalizadas y volvieron a los ajustes predeterminados este problema pues se produjo porque maco es bloquea
+
+34
+00:04:10.720 --> 00:04:18.280
+aplicaciones cuyo certificado debe lo per id ya no es válido y al explorar el certificado pues el
+
+35
+00:04:18.280 --> 00:04:24.720
+sistema evitó que el software se ejecutara pues correctamente y desabilitó también los mecanismos
+
+36
+00:04:24.720 --> 00:04:32.240
+de actualización automática pero bueno ya lo y tech ha lanzado un parche manual para maco es 26
+
+37
+00:04:32.240 --> 00:04:40.240
+o para 15 secuoyas 14 sonoma y 13 que es aventura y pues bueno esto tiene que instalarse
+
+38
+00:04:40.240 --> 00:04:47.000
+directamente desde su sitio de soporte la empresa además pues aseguró que los perfiles y las configuraciones
+
+39
+00:04:47.000 --> 00:04:53.640
+se mantendrán se va a conservar siempre que las aplicaciones no hayan sido desinstaladas y en el
+
+40
+00:04:53.640 --> 00:05:00.320
+caso pues de las versiones más antiguas de maco es pues recibirán una solución norita sino un
+
+41
+00:05:00.320 --> 00:05:08.080
+poquito más adelante y en un comunicado público lo y tech pues reconoció el incidente como un error
+
+42
+00:05:08.080 --> 00:05:14.440
+interdonable en palabras propias de la empresa y bueno pues pidieron disculpas de los usuarios por
+
+43
+00:05:14.440 --> 00:05:21.280
+este este este error que ha ocurrido no pues está cayendo que pronto pues van a revisar sus procesos
+
+44
+00:05:21.280 --> 00:05:29.160
+para evitar que una situación similar se repite y que pues sigan dando esa calidad en el servicio en
+
+45
+00:05:29.160 --> 00:05:36.840
+los productos que ya estamos acostumbrados a ver y finalmente pues traigo algunas novedades sobre
+
+46
+00:05:36.840 --> 00:05:44.240
+los iphone y es que Apple estaría evaluando la incorporación de imagen multispectral en futuras
+
+47
+00:05:44.240 --> 00:05:49.680
+generaciones de la iphone y que es esto pues bueno esto es una tecnología que podría mejorar el
+
+48
+00:05:49.680 --> 00:05:56.040
+procesamiento de las imágenes la detección de materiales y las funciones de visual intelligence
+
+49
+00:05:56.040 --> 00:06:03.240
+según información de la cadena de suministro citada por el medio mac groomers y que bueno de acuerdo
+
+50
+00:06:03.240 --> 00:06:11.320
+con el filtrador digital chat station pues Apple aún no ha iniciado pruebas en prototipos y se encuentra
+
+51
+00:06:11.320 --> 00:06:16.800
+pues únicamente en una fase de evaluación de componentes por lo que no se trataría directamente de
+
+52
+00:06:16.800 --> 00:06:25.320
+una función cercana que vaya a llegar al mercado bueno la imagen multispectral va más allá del
+
+53
+00:06:25.320 --> 00:06:33.240
+sistema tradicional que RGB y pues permite capturar datos en múltiples bandas de longitud de onda
+
+54
+00:06:33.240 --> 00:06:41.360
+incluyendo rangos no visibles como por ejemplo el infrarrojo y otros en un iphone pues como para
+
+55
+00:06:41.360 --> 00:06:47.520
+que tengamos una idea una mayor precisión de la información esto podría traducirse en una mejor
+
+56
+00:06:47.520 --> 00:06:53.760
+diferenciación de superficies y materiales además de mayor precisión en el reconocimiento de
+
+57
+00:06:53.880 --> 00:07:01.040
+sujetos y también un desempeño más consistente en condiciones de iluminación complejas sin embargo pues
+
+58
+00:07:01.040 --> 00:07:07.600
+bueno la adopción de esta tecnología implicaría sensores lógicamente mucho más complejos además
+
+59
+00:07:07.600 --> 00:07:15.600
+de mayor inversión mayores costos y también limitaciones de espacio lo que explica el enfoque
+
+60
+00:07:15.600 --> 00:07:22.320
+cauteloso de Apple en este caso en esta implementación de estas investigaciones pues no y bueno el
+
+61
+00:07:22.320 --> 00:07:29.600
+report indica que la compañía pues continúa prioritizando mejores ópticas más inmediatas como
+
+62
+00:07:29.600 --> 00:07:35.480
+por ejemplo la apertura variable en la cámara principal y una mayor apertura en el teleobjetivo de
+
+63
+00:07:35.480 --> 00:07:42.760
+futuros modelos de iphone pro mientras pues que tecnologías como la imagen multispectral siguen en
+
+64
+00:07:42.760 --> 00:07:48.600
+una etapa exploratoria pero que bueno igual son estos rumorsillos que siempre nos usa traer en
+
+65
+00:07:48.600 --> 00:07:53.440
+las áreas informadas para que estemos al día en todas las investigaciones y en todas las
+
+66
+00:07:53.440 --> 00:08:01.680
+cosas que vayamos escuchando por ahí en el mundo tecnológico y estas han sido los rumores las noticias
+
+67
+00:08:01.680 --> 00:08:07.960
+del día de hoy muchísimas gracias por acompañarme una mañana más en este mensaje informadas recuerden
+
+68
+00:08:07.960 --> 00:08:13.920
+seguirnos en nuestras redes sociales unirse a nuestra comunidad en telegram y ya saben que nos
+
+69
+00:08:13.920 --> 00:08:17.040
+escuchamos mañana con muchísima más información
+
