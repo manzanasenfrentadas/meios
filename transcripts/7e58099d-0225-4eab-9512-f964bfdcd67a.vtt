@@ -1,0 +1,298 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:18.460
+Bienvenido a manzanas informadas, tu podcast diario y tecnología en el que te contamos,
+
+2
+00:00:18.460 --> 00:00:25.200
+todo lo nuevo de Apple, pero de una forma diferente, hoy miércoles 23 de diciembre de
+
+3
+00:00:25.200 --> 00:00:34.200
+2021 a Jarraté que comenzamos y bueno pues quedando escasas horas para juntarnos y celebrar una
+
+4
+00:00:34.200 --> 00:00:41.540
+Navidad más, estamos casi en la noche buena, si también tenemos cosas que contarte en el día de hoy
+
+5
+00:00:41.540 --> 00:00:50.280
+y la verdad es que son importantes porque aunque Apple haya lanzado la 27.3.1 apenas una semana después
+
+6
+00:00:50.280 --> 00:00:56.880
+de la llegada de 27.3 y aunque la numeración pueda hacernos pensar que estamos ante una actualización
+
+7
+00:00:56.880 --> 00:01:04.400
+sin demasiada importancia en esta ocasión el contenido de seguridad merece tu atención y la
+
+8
+00:01:04.400 --> 00:01:10.960
+nuestra, claro, porque Apple ha corregido 3 vulnerabilidades y la más preocupante está relacionada
+
+9
+00:01:10.960 --> 00:01:17.240
+con el sistema de copias de seguridad del dispositivo que podría permitir la ejecución de código
+
+10
+00:01:17.240 --> 00:01:23.880
+malicioso, la compañía reconoce a ver recibir información sobre su posible utilización en
+
+11
+00:01:23.880 --> 00:01:31.880
+ataques muy sofisticados contra personas concretas que utilizaban versiones anteriores a IOS 27.3
+
+12
+00:01:31.880 --> 00:01:40.360
+y es que claro, aunque hace muy poquito ya ya hemos instalado la 27.3 parece que aún esa propia
+
+13
+00:01:40.360 --> 00:01:46.880
+actualización también es vulnerable y queremos hacer una distinción importante porque
+
+14
+00:01:46.880 --> 00:01:53.000
+Apple no está diciendo que todos los iPhones hayan sido atacados ni siquiera que exista una campaña
+
+15
+00:01:53.000 --> 00:01:59.480
+masiva contra los usuarios pero lo que sí sabemos es que había una vulnerabilidad que existe constancia
+
+16
+00:01:59.480 --> 00:02:06.440
+de su posible explotación y tenemos una actualización que lo corrige entonces que quiere decir que
+
+17
+00:02:06.440 --> 00:02:14.120
+tienes que actualizar a ver tampoco que te vaya la vida en ello pero no lo dejes si tienes tiempo
+
+18
+00:02:14.120 --> 00:02:21.360
+de poder hacerlo en este último me parece especialmente interesante porque hablamos de una herramienta cuyo
+
+19
+00:02:21.360 --> 00:02:29.320
+propósito es precisamente proteger de parte de nuestra propia privacidad cuando navegamos pues sí
+
+20
+00:02:29.320 --> 00:02:34.560
+porque era un problema, un fallo de webkit que podía permitir que una página web pues
+
+21
+00:02:34.560 --> 00:02:41.640
+le deramos nuestra dirección IP incluso teniendo activado el relay privado de iCloud si es que al final
+
+22
+00:02:42.200 --> 00:02:49.920
+las actualizaciones siempre aunque parezcan menores en esta no lo parece ser tanto y deberías de actualizar
+
+23
+00:02:49.920 --> 00:03:01.360
+tu dipositivo para estar un poco más protegido y bueno siempre que hacerla y como decíamos que
+
+24
+00:03:01.360 --> 00:03:08.200
+Apple no está de vacaciones pues también es que hay una nueva vuelta pero no la beta 2 porque la última
+
+25
+00:03:08.200 --> 00:03:15.880
+hora de ayer y sin abandonar las actualizaciones ayer por la tarde también a Apple empieza a
+
+26
+00:03:15.880 --> 00:03:23.920
+distribuir versiones revisadas de las primeras betas de 27.4 y otros sistemas operativos según informa
+
+27
+00:03:23.920 --> 00:03:30.280
+naïn tu 5 mag pero lo curioso es que apen no ha pasado a enumerarlas como beta 2 son nuevas
+
+28
+00:03:30.280 --> 00:03:36.480
+compilaciones de la primera beta y es que teniendo en cuenta que llegan justo después de las
+
+29
+00:03:36.480 --> 00:03:42.680
+aspiraciones de seguridad que acabamos de comentar es razonable preguntarse si ambas cosas están
+
+30
+00:03:42.680 --> 00:03:49.240
+relacionadas pero de momento apen no he explicado oficialmente el motivo de estas revisiones por lo que no
+
+31
+00:03:49.240 --> 00:03:55.400
+podemos asegurar que sea así así que si utilizas el iphone como vuestro del iphone o principal yo
+
+32
+00:03:55.400 --> 00:04:00.960
+seguiría recomendando las versiones estables especialmente durante estos días sabiendo que está
+
+33
+00:04:00.960 --> 00:04:09.520
+pasando todo el tema de estas vulnerabilidades que pueden que no estén del todo cerradas incluso las
+
+34
+00:04:09.520 --> 00:04:17.520
+betas aunque también para esto que sí no podemos asegurarlo así que bueno mucho cuidado y seguramente que
+
+35
+00:04:17.520 --> 00:04:24.520
+no vas a ser atacado pero mejor cerrar todas las puertas bueno pues es que también hay nuevas
+
+36
+00:04:24.520 --> 00:04:32.080
+informaciones relacionadas con Alexa porque parece que asoma la cabeza en iMessage y eso parece
+
+37
+00:04:32.080 --> 00:04:39.440
+ciencia ficción y es que un anuncio oficial de amazon y los agentes de ia llegan a conversaciones pero
+
+38
+00:04:39.440 --> 00:04:46.360
+lógicamente disponible inicialmente en estados unidos como poderis no podría ser de otra manera y
+
+39
+00:04:46.360 --> 00:04:52.280
+seguimos con la scherra de los asistentes de inteligencia artificial porque amazon acaba de
+
+40
+00:04:52.280 --> 00:05:01.120
+anunciar una colaboración bastante interesante con el asistente llamado instin la idea es que podamos
+
+41
+00:05:01.120 --> 00:05:07.280
+pedir recomendaciones de productos directamente desde una conversación de iMessage pero como puede
+
+42
+00:05:07.280 --> 00:05:16.160
+ser esto pues sí parece que siguen teniendo bastante están bastante aliados besos con este caso
+
+43
+00:05:16.720 --> 00:05:22.720
+porque esos acuerdos parece que se van hasta la mensajería de nuestros queridísimos ecosistema
+
+44
+00:05:22.720 --> 00:05:32.640
+apel y es que instin utiliza capacidades comerciales de Alexa para buscar esas recomendaciones pues podríamos
+
+45
+00:05:32.640 --> 00:05:37.400
+un ejemplo pedirnos auriculares para salir a correr con un presupuesto determinado y recibir
+
+46
+00:05:37.400 --> 00:05:42.560
+recomendaciones de amazon dentro de la propia conversación parece que es bastante más amigable y
+
+47
+00:05:42.560 --> 00:05:49.920
+que pues tendría sentido que nos fiasemos del propio amazon haciendo de vendedor de lo que
+
+48
+00:05:49.920 --> 00:05:56.800
+queremos comprar en su tierra bueno eso sí la compra se termina realizando en amazon no directamente
+
+49
+00:05:56.800 --> 00:06:03.840
+dentro de iMessage ya me parecería demasiado pero seguramente que todo se anlará bastante interesante
+
+50
+00:06:03.840 --> 00:06:09.720
+para mí es como los asistentes empiezan a introducirse en las aplicaciones que ya utilizamos sin
+
+51
+00:06:09.720 --> 00:06:15.200
+necesidad de que cambiamos constantemente entre diferentes servicios y es que realmente yo usando
+
+52
+00:06:15.200 --> 00:06:21.800
+museo museo como quiere llamarlo me di cuenta de que parece que el futuro no va con una aplicación de
+
+53
+00:06:21.800 --> 00:06:27.720
+terminada va con tu hablando con tu asistente y el metiéndose donde le haga falta aquí parece que
+
+54
+00:06:27.720 --> 00:06:34.280
+estamos en algo similar bueno pues estamos llegando hacia el final y es que esta última noticia como no
+
+55
+00:06:34.400 --> 00:06:40.240
+podría ser de otra manera con un culebrón que nunca cesa y es que Apple y OpenAi siguen en una
+
+56
+00:06:40.240 --> 00:06:47.200
+batalla que continúa tenemos novedades en el enfrentamiento judicial que mantiene Apple por supuesto con
+
+57
+00:06:47.200 --> 00:06:53.680
+uno de sus secretos empresariales Apple ha solicitado al tribunal que suspenda temporalmente la
+
+58
+00:06:53.680 --> 00:06:59.640
+recuperación de pruebas relacionada con las contra demandas presentadas por OpenAi mientras se
+
+59
+00:06:59.640 --> 00:07:04.960
+decide si esas reclamaciones deben de seguir adelante en este caso la compañía argumenta que las
+
+60
+00:07:04.960 --> 00:07:11.920
+peticiones de la documentación abarcan información interna de muchos años y podría afectar al calendario
+
+61
+00:07:11.920 --> 00:07:17.560
+judicial en esto conviene a aclarar que estamos hablando de una petición de Apple no de una
+
+62
+00:07:17.560 --> 00:07:24.920
+decisión ya adoptada por el juego estos son intereses personales de Apple tampoco se ha demostrado
+
+63
+00:07:24.920 --> 00:07:30.760
+todavía que ninguna de esas dos compañías haya cometido infraciones que se atribuyen
+
+64
+00:07:30.760 --> 00:07:38.600
+mutuamente están pegándose lo más grande entre ellas y parece que Apple tiene una estrategia de
+
+65
+00:07:38.600 --> 00:07:44.840
+pararlo de alguna forma y es que resulta llamativo como dos compañías que han colaborado para llevar
+
+66
+00:07:44.840 --> 00:07:51.520
+la inteligencia artificial a nuestro dispositivos al mismo tiempo mantiene un enfrentamiento judicial de
+
+67
+00:07:51.520 --> 00:07:59.800
+estas características la verdad es que esto es muy ascabroso hay cosas que podrían llenar
+
+68
+00:07:59.800 --> 00:08:06.400
+bastantes series de Netflix y no sabemos si en el futuro va a perjudicar a unos más que otros pero
+
+69
+00:08:06.400 --> 00:08:12.440
+yo creo que este vez Apple está un poquito mal parada solamente tenemos que esperar a que esto
+
+70
+00:08:12.440 --> 00:08:20.600
+vayamos hacia el final pero solamente te podrás enterar de una manera diferente en mazanas enfrentadas
+
+71
+00:08:20.600 --> 00:08:27.320
+en este caso mazanas informadas comparte el episodio si te ha gustado ya sabemos que mañana más
+
+72
+00:08:27.320 --> 00:08:34.160
+y mejor y que además pues tenemos que esperarte para todo lo que tenemos entre manos en este calendario sin
+
+73
+00:08:34.160 --> 00:08:41.800
+fin mazanas enfrentadas muchas gracias por apoyarnos muchas gracias por escucharnos y lo tenemos pasad
+
+74
+00:08:41.800 --> 00:08:47.640
+una feliz noche y preparando todo lo que viene con esta navidad lo tenemos
+
