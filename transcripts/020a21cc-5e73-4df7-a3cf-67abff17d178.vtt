@@ -1,0 +1,214 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:17.040
+Bienvenidos a Manzana Sin Formadas, tu podcast diario de tecnología en el que te contamos
+
+2
+00:00:17.040 --> 00:00:25.480
+todo lo nuevo de Apple, pero de una forma diferente. Hoy miércoles 6 de agosto del 2025,
+
+3
+00:00:26.120 --> 00:00:34.360
+que comenzamos. ¿Y qué suelen pasar los días de entre semana de estos meses en el que ya
+
+4
+00:00:34.360 --> 00:00:41.640
+estamos en agosto? Pues que un día te levantas, sucede la tarde y siempre hasta la 7 más o menos,
+
+5
+00:00:41.640 --> 00:00:48.640
+hay alguien que da el botón en cupertino y llegan las betas y ayer llegaron las betas 5 para
+
+6
+00:00:48.640 --> 00:00:54.800
+los dispositivos de Apple, las betas de desarrolladores no la publica ojo y que tenemos con esto, pues
+
+7
+00:00:54.800 --> 00:01:00.760
+como siempre van ajustando lo que es el cristal líquido, el liquid glass, van ajustando los
+
+8
+00:01:00.760 --> 00:01:06.520
+iconos, sobre todo de AirDrop, van poniendo funcionalidades, por ejemplo también a las notas
+
+9
+00:01:06.520 --> 00:01:12.240
+de Apple Watch y también tenemos un secreto culto que tenemos que decirte al final del episodio
+
+10
+00:01:12.240 --> 00:01:20.120
+para que estés informado de lo que han sacado dentro del código de iOS 26 beta 5, que tenemos
+
+11
+00:01:20.120 --> 00:01:25.800
+también en el icono, tenemos un icono de seleccionar que habíamos perdido nuevamente regresa en
+
+12
+00:01:25.800 --> 00:01:33.040
+mail y animaciones y gestos que esto está puliéndose para que en septiembre el nuevo hermano mayor
+
+13
+00:01:33.040 --> 00:01:40.080
+iPhone 17 Pro y 17 de la línea en general se deje ver. Parece que también hay compatibilidad en
+
+14
+00:01:40.080 --> 00:01:47.680
+vicio pro con mejoras en PSU VR2, en los mándos, que tiene soporte 160 y 330 grados, que tenemos
+
+15
+00:01:47.680 --> 00:01:52.640
+que probar también en profundidad para el caso que os interese, solamente tenemos que decir que
+
+16
+00:01:52.640 --> 00:01:59.240
+nuestro grupo de telegram estamos y que además Santi B, CCC nos habizo antes que nadie a que esta
+
+17
+00:01:59.240 --> 00:02:05.000
+beta se venía, así que nuevamente te animamos a que te incluyas en el grupo de Telegram para estar
+
+18
+00:02:05.000 --> 00:02:14.040
+a la última y comentarlo con nosotros, te esperamos y hoy son todas noticias super interesantes, no
+
+19
+00:02:14.040 --> 00:02:18.720
+solamente vamos a hablar de beta, aunque luego ya sabéis que hay tengo un tip que contaros,
+
+20
+00:02:18.720 --> 00:02:26.800
+segundo documentos filtrados de operadoras alemanas en este caso y como anticipó el periodista
+
+21
+00:02:26.800 --> 00:02:33.760
+Mark Gurman, vamos a llamarle periodista filtrador, colaborar con Bloomberg, es un medio, así que es
+
+22
+00:02:33.760 --> 00:02:40.920
+un periodista entiendo, Apple organizaría su evento de la iPhone 17 el martes 9 de septiembre
+
+23
+00:02:40.920 --> 00:02:49.680
+del 2025, pues logicamente esto tiene su orden y esto es martes 9 de septiembre del 2025 es que las
+
+24
+00:02:49.680 --> 00:02:56.280
+preventas se pueden inaugurar el viernes 12 con disponibilidad el día 19, me quedaros con
+
+25
+00:02:56.280 --> 00:03:00.680
+estas fechas, quedaros con esta semana, así quedaros con que esta operadora parece que ha podido
+
+26
+00:03:00.680 --> 00:03:08.720
+filtrar no se se habrá sido aposta o no, que va a estar este día, así que no a fecha en el calendario
+
+27
+00:03:08.840 --> 00:03:15.440
+y vamos a ir concretando cosas relacionadas con la iPhone 17 y su familia, porque se viene calentito
+
+28
+00:03:17.280 --> 00:03:23.320
+no se encanta hablar de patentes, no se encantan las cámaras de nuestros iPhone y que sucede con
+
+29
+00:03:23.320 --> 00:03:29.720
+esta noticia, pues que en julio de este mismo año del 2025 habían registrado una patente en el
+
+30
+00:03:29.720 --> 00:03:36.080
+que la compañía estaría desarrollando un sensor fotográfico con apilado con 20 stops de
+
+31
+00:03:36.080 --> 00:03:40.600
+rango dinámico, no tengo ni idea de lo que son los 20 stop ni siquiera sé si estoy diciendo
+
+32
+00:03:40.600 --> 00:03:46.320
+bien esta palabra, pero lo que sí te puedo explicar es que lo que va a intentar es que apel se
+
+33
+00:03:46.320 --> 00:03:51.760
+acerque al ojo humano, cómo lo puedo hacer, pues captando las escenas de luz, recogiendo la luz
+
+34
+00:03:51.760 --> 00:03:59.480
+máximo brillo posible, de las escenas y también la mayor oscuridad, aparentemente esto no lo hace
+
+35
+00:03:59.480 --> 00:04:06.520
+ninguna, o algunas se le puedo acercar, como parece que la ARRI Alexa 35 que tampoco sé qué tipo de
+
+36
+00:04:06.520 --> 00:04:11.720
+cámara si eres fotógrafo y sabes de esto, puedes contarnos lo mejor, incluso nuestro mactrompa,
+
+37
+00:04:11.720 --> 00:04:17.960
+podrías saberlo y nos tiene que explicar cómo se puede suceder todo esto, lo que sí que apel está
+
+38
+00:04:17.960 --> 00:04:25.320
+trabajando en patentes, trabajando en la cámara y acercándose al ojo humano, chan chan
+
+39
+00:04:25.320 --> 00:04:36.600
+y como lo prometido es deuda, han encontrado dentro del código de ello es 26 beta 5 información
+
+40
+00:04:36.600 --> 00:04:45.440
+relativa al apel watch ultra 3, y si te gusta esto no sé que te va a aparecer la evolución de la pantalla
+
+41
+00:04:45.440 --> 00:04:55.280
+porque pasamos de los 1,92 pulgadas, perdón 1,93 pulgadas que tiene el ultra 2 a 1,99
+
+42
+00:04:55.320 --> 00:05:02.160
+pulgadas que tendrá el ultra 3, además aquí lo que entendemos es la tendencia que tiene apel de
+
+43
+00:05:02.160 --> 00:05:08.080
+hacer los biseles más finos intentando ganar superficie de pantalla con el mismo chasis, creemos que
+
+44
+00:05:08.080 --> 00:05:14.880
+no van a poner un chasis diferente, simplemente es el mismo, con aproximándose siempre más hacia
+
+45
+00:05:14.880 --> 00:05:23.520
+fuera para ganar esa pantalla de 1,99 mm, la resolución sería la misma en píxeles por pulgada, la
+
+46
+00:05:23.520 --> 00:05:29.360
+desilla de píxeles y las funciones podrían ser lo que veníamos hablando los últimos informadas y
+
+47
+00:05:29.360 --> 00:05:35.400
+mantan las enfrentadas, ganaríamos la pantalla del serie 10 o incluso el serie 11, es que tiene
+
+48
+00:05:35.400 --> 00:05:41.520
+alguna mejora en refresco y también tendríamos la conectividad 5G a su vez, también pasaríamos
+
+49
+00:05:41.520 --> 00:05:47.920
+al sensor de impertención que lo estamos viviendo agritos, queremos más sensores, queremos
+
+50
+00:05:47.920 --> 00:05:54.120
+sensores de calidad y queremos cambios drásticos del dispositivo, como no se puede todo, veremos
+
+51
+00:05:54.120 --> 00:06:00.800
+que nos tienen preparado para la KNO, de septiembre que ya sabéis que es el 9 o que parece que lo es y
+
+52
+00:06:00.800 --> 00:06:06.840
+te esperamos en el grupo de 3 gran para comentar todo esto, toda esta información, todas estas filtraciones y como
+
+53
+00:06:06.840 --> 00:06:11.640
+siempre, siete de siete, manzanas enfrentadas, lo tenemos, va.
+
