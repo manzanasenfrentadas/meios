@@ -1,0 +1,330 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:18.600
+Bienvenido a Manzanas Informadas, tu podcast diario de tecnología en el que te comentamos,
+
+2
+00:00:18.600 --> 00:00:22.320
+todo lo nuevo de Apple, pero de una forma diferente.
+
+3
+00:00:22.320 --> 00:00:29.960
+Hoy miércoles, 30 de diciembre de 2006, agarraté, comenzamos y vamos a dejar de agarrar
+
+4
+00:00:29.960 --> 00:00:35.360
+el 26 para meternos al 27 porque queda nada, pero es que además esta misma noche tenemos
+
+5
+00:00:35.360 --> 00:00:42.680
+un evento, a las 23 horas en YouTube, web y en Twitch vendrá nuestra comunidad, la comunidad
+
+6
+00:00:42.680 --> 00:00:47.480
+Prime que nos apoya y que tienen mediante la aplicación la cita reservada para esta
+
+7
+00:00:47.480 --> 00:00:52.600
+noche estará en nuestro streaming en directo, celebrando esas preuvas tradicionales de
+
+8
+00:00:52.600 --> 00:00:57.680
+manzanas enfrentadas, que nosotros no lo pasamos genial y nuestra comunidad me consta
+
+9
+00:00:57.680 --> 00:01:02.280
+que también, así que disfrutaremos mucho y te esperamos a ti del otro lado que puedas
+
+10
+00:01:02.280 --> 00:01:08.000
+estar acompañándonos y celebrando este evento, además la mejor información, los mejores
+
+11
+00:01:08.000 --> 00:01:14.520
+comentarios, las risas no pueden faltar y como no, sorpresas, siempre y sorpresas y esta
+
+12
+00:01:14.520 --> 00:01:19.960
+noche la sabrá, así que sin hacer mucho más exponer de lo que tendremos esta noche, ya
+
+13
+00:01:19.960 --> 00:01:26.840
+lo desvelaremos y ahora nos tenimos a la actualidad, porque la actualidad manda y Apple parece que
+
+14
+00:01:26.840 --> 00:01:33.120
+no está haciendo muy buenas trabajos relacionados con las actualizaciones, porque si eres poseedor
+
+15
+00:01:33.120 --> 00:01:38.520
+de unos erpos pro3 puedes tener algún problema, hemos estado comentando en redes que esto
+
+16
+00:01:38.520 --> 00:01:43.600
+pues apalentemente era un error menor o un error que a lo mejor no le pasaba a mucha gente,
+
+17
+00:01:43.600 --> 00:01:48.520
+pero es que se está constatando y que no puede pasar por alto, los erpos pro3 no es que
+
+18
+00:01:48.520 --> 00:01:53.760
+están fallando de forma de que suenen mal, están fallando a la hora de instalar una actualización
+
+19
+00:01:53.760 --> 00:01:59.400
+que se hace en bucle y a su vez lo que está propiciando es que los datos del sistema sean
+
+20
+00:01:59.400 --> 00:02:05.400
+superiores gigas a lo que tienen que ser, esa descarga en bucle es una historia porque
+
+21
+00:02:05.400 --> 00:02:11.880
+en ajustes general y almacenamiento si te diriges abajo del todo donde pone datos del sistema
+
+22
+00:02:11.880 --> 00:02:18.080
+a mí me costan 38 gigas, una auténtica barbaridad que probablemente esté sufriendo esta problemática
+
+23
+00:02:18.080 --> 00:02:24.360
+que aparece en los erpos y es que la causa parece un chiste pero va en serio, tu iPhone
+
+24
+00:02:24.360 --> 00:02:31.520
+consulta al catalogo público movilit-aset para buscar actualizaciones, hay hay una errata en el
+
+25
+00:02:31.520 --> 00:02:39.880
+firmware 9b47 lanzado el 10 de noviembre, su versión empieza por 91 en lugar de 9 aunque les
+
+26
+00:02:39.880 --> 00:02:44.960
+tuche si marca el número correcto, al conectarlos el iPhone cree que hay una versión nueva y la
+
+27
+00:02:44.960 --> 00:02:52.600
+descarga unos 18 megas, los erpos la rechazan porque ya tienen la 9b47 y el bucle se repite,
+
+28
+00:02:52.600 --> 00:02:59.360
+mientras los llevas puestos iOS bulsa la limpieza y falla al borrar casi todas las copias,
+
+29
+00:02:59.360 --> 00:03:09.940
+pues madre mía, una barbaridad porque hay gente que ha llegado a registrar 137 gigas en datos del
+
+30
+00:03:09.940 --> 00:03:18.660
+sistema, pues si tienes un tera pues ni tenteras, miras más harido, pero claro, yo que tengo 256 y
+
+31
+00:03:18.660 --> 00:03:23.660
+esto va creciendo, pues no sé si tendré yo mayoritario a ese problema, lo que si es que utilizo
+
+32
+00:03:23.660 --> 00:03:29.700
+mucho los erpos proteles y estas cosas pues no me gustan así que entiendo que Apple ya tiene que
+
+33
+00:03:29.700 --> 00:03:37.860
+sacar algo para que pare esta historia, porque la verdad es que no se entiende que en estas alturas
+
+34
+00:03:37.860 --> 00:03:44.580
+tengamos errores de este calado en estos dispositivos y vamos a ver si esto se revierte lo antes
+
+35
+00:03:44.580 --> 00:03:50.620
+posible, bueno ya tienen que ponerse a trabajar antes de terminar el año para tener una nueva
+
+36
+00:03:50.620 --> 00:03:56.340
+actualización cuanto antes solventando este problema, bueno cuéntanos en el grupo de Treram si
+
+37
+00:03:56.340 --> 00:04:03.340
+has tenido esta desagradable bug en el cual se parece que luego del sistema se llegan a gigas,
+
+38
+00:04:03.340 --> 00:04:11.500
+bueno masivos seguimos con mas cosas porque no es lo único que tenemos para hoy y la verdad es que
+
+39
+00:04:11.500 --> 00:04:18.620
+no sé si recordáis cuando empezaron con el liquid glass y las actualizaciones de la pantalla
+
+40
+00:04:18.620 --> 00:04:24.340
+apagada como se personalizaban todo lo que había los tintes de los iconos, todo lo que ha
+
+41
+00:04:24.340 --> 00:04:30.060
+peleado cambiando a lo largo de los años y ahora parece que se ha desmelenado algo más y que
+
+42
+00:04:30.060 --> 00:04:36.940
+realmente tendremos cosas diferentes, aparentemente está Apple jugando con tener un sistema y un home
+
+43
+00:04:36.940 --> 00:04:42.780
+scream diferente al que poseemos en este momento y suele ser relativamente conservador en cada uno
+
+44
+00:04:42.780 --> 00:04:49.500
+de los pasos, pues aunque de momento no se puede constatar han visto en el sistema cosas que nadie
+
+45
+00:04:49.500 --> 00:04:56.060
+va a pensar que va a haber cambios, yo los veo bastante bien y creo que Apple debería de tomárselo
+
+46
+00:04:56.060 --> 00:05:02.100
+como esto en serio y el que quiera cambiar que cambiamos, realmente somos muy tradicionales y
+
+47
+00:05:02.100 --> 00:05:08.820
+generalmente la gente se queda con todo lo que tiene el origen, no le gusta cambiar o somos
+
+48
+00:05:08.820 --> 00:05:15.380
+más mayores o quizá pues no estamos hechos a los cambios, veo yo mucha gente con los iconos
+
+49
+00:05:15.380 --> 00:05:22.460
+tintados y yo creo que yo no llegado a estar un día completo con los iconos así, pero bueno mientras
+
+50
+00:05:22.460 --> 00:05:28.180
+se pueda revertir o te guste no no, Apple porque provee lo que quiera, pero aparentemente parece que
+
+51
+00:05:28.180 --> 00:05:34.580
+vienen cambios y que Apple los está aprobando porque se está filtrando toda esa información, seguimos
+
+52
+00:05:34.580 --> 00:05:43.980
+aún más porque hay más cosas que el iPhone Air pues ya dan casos concretos de la segunda generación
+
+53
+00:05:43.980 --> 00:05:50.780
+en el cual según las últimas informaciones Samsung y LG sería los encargados de fabricar los
+
+54
+00:05:50.780 --> 00:05:58.180
+paneles OLED del próximo iPhone Air y que van a mantener las 6,5 pulgadas con la tecnología
+
+55
+00:05:58.180 --> 00:06:08.020
+promoción de 120Hz, vale pues hasta ahí yo creo que todo bien que los principales fabricantes de
+
+56
+00:06:08.020 --> 00:06:15.060
+Pantheas OLED son ellos dos y que se van a disputar ese mercado, pero lo verdaderamente interesante no
+
+57
+00:06:15.060 --> 00:06:21.620
+está en la pantalla, que son hechos más constatados, es que Apple está intentando mejorar como siempre
+
+58
+00:06:21.620 --> 00:06:27.060
+y siempre se le ha criticado del lanzamiento, dos de los aspectos más cuestionados de la primera
+
+59
+00:06:27.060 --> 00:06:32.900
+generación, uno es la autonomía que por esa del gadez y el chasis que tiene es difícil de hacer
+
+60
+00:06:32.900 --> 00:06:38.940
+y el apartado fotográfico y es que los rumores apuntan a la incorporación de una segunda cámara
+
+61
+00:06:38.940 --> 00:06:46.140
+que veníamos diciendo y que se han visto muchos modelos y renders directamente incluso parecen algo
+
+62
+00:06:46.140 --> 00:06:52.940
+oficial en las redes, o sea que sería volver a hablar de lo mismo pero con más fuentes y luego
+
+63
+00:06:54.540 --> 00:07:01.820
+personalmente a mí me parece interesante porque es un producto que a todo nos encanta que se
+
+64
+00:07:01.820 --> 00:07:09.660
+siente general a mano y que bueno la evolución del producto al igual que el duro le falta a la
+
+65
+00:07:09.660 --> 00:07:16.380
+tercera cámara y no tiene el teléfoto, pues en esto pues es normal, deberíamos tener una segunda
+
+66
+00:07:16.380 --> 00:07:23.540
+y ya sabiendo que es un móvil super premium, pues cuanto más funcione tenga mejor y así decidir
+
+67
+00:07:23.540 --> 00:07:28.260
+el que más te guste y no decidirlo porque te haya inquietado cosas, decidirlo porque
+
+68
+00:07:28.740 --> 00:07:35.940
+hay iguales o parecidos te quedas a gusto con el que has decidido, al final Apple intenta ponerlo
+
+69
+00:07:35.940 --> 00:07:41.940
+fácil así pero lo que hace en algunos casos es un poco cabrearte porque se adita a gustar a leer y
+
+70
+00:07:41.940 --> 00:07:48.260
+te falta alguna cámara pues ya directamente no compártelo por eso, yo lo considero eso, una auténtica
+
+71
+00:07:48.260 --> 00:07:57.060
+pena, no sé lo que te parece a ti, pero parece que los hechos están constatando y ahí van los tiros
+
+72
+00:07:57.060 --> 00:08:02.380
+de la iPhone R de segunda generación que yo pensaba que incluso se podía quedar más tiempo así y
+
+73
+00:08:02.380 --> 00:08:09.180
+salir más económico pero parece que mis predicciones no han llegado a término y aquí te lo vamos a contar
+
+74
+00:08:09.180 --> 00:08:15.420
+como siempre en mazanas informadas, bueno pues después de toda la personalización de todos los
+
+75
+00:08:15.420 --> 00:08:22.020
+errores te pueden venir con los AirPods y esta última noticia que de la iPhone R terminamos este
+
+76
+00:08:22.580 --> 00:08:29.300
+podcast para desearte lo mejor que vamos a continuar de momento con todo lo que ya vamos haciendo
+
+77
+00:08:29.300 --> 00:08:35.460
+durante todos estos dos años más los cuatro creo que son que veníamos haciendo el programa de
+
+78
+00:08:35.460 --> 00:08:41.860
+forma en interrumpida, ya sabemos que estamos llegando a este último a últimos días de estos
+
+79
+00:08:41.860 --> 00:08:49.100
+informadas que estamos haciendo más el de esta noche que desperamos y que pues lo tenemos y lo
+
+80
+00:08:49.100 --> 00:08:55.220
+intentaremos seguir haciendo durante todos los días como los últimos dos años que se hizo
+
+81
+00:08:55.220 --> 00:09:02.140
+rápido, gracias por estar aquí, por acompañarnos, gracias por todo lo que haces para que esta comunidad
+
+82
+00:09:02.140 --> 00:09:11.700
+siga creciendo y solamente desearos lo mejor para este 2021, lo tenemos casi, lo tenemos
+
