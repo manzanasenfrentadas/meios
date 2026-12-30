@@ -1,0 +1,322 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:19.160
+con la que tal muy buenas a todos bienvenidos al manzanas informadas 26 19 83 42 el bingo
+
+2
+00:00:19.160 --> 00:00:25.160
+es correcto no se sabe señores pero si tenemos nuevos manzanas informadas después de
+
+3
+00:00:25.760 --> 00:00:34.000
+el día de ayer con la wwwdc de este año y os voy a traer algunas de las cositas más
+
+4
+00:00:34.000 --> 00:00:41.440
+interesantes y un poquito más que no han sido nombradas tanto en la wwwdc pero ya sabemos con
+
+5
+00:00:41.440 --> 00:00:47.840
+nuestro puntito canalla y bueno pues como estaba comentando veremos a ver de cuánto cuánto tiempo
+
+6
+00:00:47.840 --> 00:00:53.080
+me sale este este mini podcast diario porque hay tantas cositas que uno nos sabe por dónde
+
+7
+00:00:53.080 --> 00:00:58.840
+empezar y bueno la verdad que estoy un poquito enfadado porque ayer no me dejaron durante el
+
+8
+00:00:58.840 --> 00:01:05.400
+directo dar mi opinión y dar mi nota para esta keynote así que yo voy a aprovechar en el día de
+
+9
+00:01:05.400 --> 00:01:10.720
+hoy y voy a dar mi nota para la keynote vale y como ellos también lo dieron yo voy a darle
+
+10
+00:01:10.720 --> 00:01:19.760
+una puntuación de tres para mí dejo bastante que desear estoy seguro del punto de vista de
+
+11
+00:01:19.760 --> 00:01:25.680
+los desarrolladores habrá sido una keynote magnífica y estará siendo una keynote magnífica pero
+
+12
+00:01:25.680 --> 00:01:31.560
+desde el punto de vista del usuario que recordemos no es para los que está dirigida esta bueno esta
+
+13
+00:01:31.560 --> 00:01:38.520
+conferencia de desarrolladores para nosotros para mí no ha sido suficiente han dejado escapar
+
+14
+00:01:38.520 --> 00:01:46.000
+muchas oportunidades de dar su subersión y cortar muchas cositas o de avanzar en muchos temas que
+
+15
+00:01:46.000 --> 00:01:52.920
+estaban muy resagados y sin embargo me parece que han traído este diseño que bueno para mí se ha
+
+16
+00:01:52.920 --> 00:01:59.880
+quedado un poquito a mitad aunque tiene muchos detalles y muchas cosas buenas pero para mí no lo
+
+17
+00:01:59.880 --> 00:02:05.020
+sé de momento deja bastante que desear seguro que descubriremos entre estas cositas que estoy
+
+18
+00:02:05.020 --> 00:02:11.240
+como que voy a comentar y en los próximos días muchos detallitos que no gustarán eso siempre pasa
+
+19
+00:02:11.720 --> 00:02:19.160
+pero así a priori de momento en semi caliente porque ayer ya los compañeros hicieron la keynote en
+
+20
+00:02:19.160 --> 00:02:28.160
+la comentario de la keynote en caliente en semi caliente a mí ya os digo suspenso y bueno las
+
+21
+00:02:28.160 --> 00:02:35.120
+cosillas que os quería traer así más importantes la primera de ellas es que ha llegado ese es
+
+22
+00:02:35.120 --> 00:02:40.560
+modo de energía adaptativo que parece ser que es el que estaba rumoreando si recordáis que creo
+
+23
+00:02:40.560 --> 00:02:46.880
+que yo incluso que fui el que dio la la mini noticia en un manzanas informadas de que se preveía
+
+24
+00:02:46.880 --> 00:02:53.520
+la llegada de un modo adaptativo de batería basado en inteligencia artificial que sobre todo iba a
+
+25
+00:02:53.520 --> 00:02:59.760
+ayudar mucho al futuro a iphone 17 es vale que os recordamos que va a tener a priori una batería
+
+26
+00:02:59.760 --> 00:03:06.440
+bastante bastante pequeña de capacidad y parece ser que ese modo ha llegado se puede activar o
+
+27
+00:03:06.440 --> 00:03:14.960
+desactivar en las opciones del sistema lo cual ya comenté que era me parecía la forma correcta de
+
+28
+00:03:14.960 --> 00:03:23.040
+de implementarlo y pues bueno pues ya sabemos lo que puede pasar con este modo ellos mismos están
+
+29
+00:03:23.040 --> 00:03:31.760
+están diciendo apela comentado que en este modo pues digamos que las cosas que van a pasar en
+
+30
+00:03:31.760 --> 00:03:38.560
+segundo plano van a ir bastante más lentas con lo cual para mí directamente como ya comenté en
+
+31
+00:03:38.560 --> 00:03:44.560
+aquella ocasión va a ser tenerlo apagado sí o sí porque ya me peleé bastante con un modo muy
+
+32
+00:03:44.560 --> 00:03:51.920
+parecido en Android y eso provocaba retrooso de las notificaciones obviamente sí ahorra batería pero
+
+33
+00:03:51.920 --> 00:03:56.600
+claro a cambio de que las notificaciones no te llegaran cuando te tenían que llegar etcétera y
+
+34
+00:03:56.600 --> 00:04:02.640
+reducción del rendimiento con algunos lápios y tal esperemos que esto aquí no ocurra pero para mí
+
+35
+00:04:02.640 --> 00:04:11.560
+ese modo lo tendré desconectado sí o sí el segundo de los temas que os quería traer es que
+
+36
+00:04:11.560 --> 00:04:20.600
+apela confirmado que este maco es el tajo el tajo el pisoero y el tajo
+
+37
+00:04:21.600 --> 00:04:29.400
+este nueva versión de maco es va a ser la última compatible con todos los modelos de Intel
+
+38
+00:04:29.400 --> 00:04:36.400
+los modelos de Macbook o de Mac en basados en Intel ya con esta versión algún otro
+
+39
+00:04:36.400 --> 00:04:42.280
+modelo de Intel se han caído por ser demasiado antiguos pero ellos se han comentado en la
+
+40
+00:04:42.280 --> 00:04:46.920
+conferencia de desarrolladores que esta va a ser la última versión que soportara procesadores
+
+41
+00:04:47.640 --> 00:04:56.680
+con lo cual pero ya dejan paso si o si a la a la gama m en todo en todo eso es plendor y bueno
+
+42
+00:04:56.680 --> 00:05:02.120
+pues ya sabemos que para los que todavía esté disfrutando de un ordenador es Intel de
+
+43
+00:05:02.120 --> 00:05:10.560
+maco en Intel que bueno pueden ser perfectamente ser totalmente servibles en este en esta época
+
+44
+00:05:11.560 --> 00:05:17.160
+si queréis recibir actualizaciones del sistema no actualizaciones de seguridad porque ellos
+
+45
+00:05:17.160 --> 00:05:21.800
+han asegurado que van a seguir recibiendo actualizaciones de seguridad pero para actualizaciones del
+
+46
+00:05:21.800 --> 00:05:28.400
+sistema tendréis que iros a un modelo ya con procesador embe vale así que un minuto de silencio
+
+47
+00:05:30.600 --> 00:05:37.680
+que no que no soy trae aquí un minuto de silencio por ellos y pues bueno le sabemos que si queremos
+
+48
+00:05:37.680 --> 00:05:45.040
+autorizaciones tenemos que autorizar a ordenadores con procesador embe y la última minuticia bueno que
+
+49
+00:05:45.040 --> 00:05:52.480
+voy a sumar dos minuticias en una es la primera que han confirmado que bueno obviamente tienen
+
+50
+00:05:52.480 --> 00:05:56.920
+no cuenta de que esto es una beta muy beta de un nuevo sistema operativo de una nueva versión del
+
+51
+00:05:56.920 --> 00:06:04.000
+sistema operativo parece ser que han confirmado que es de las versiones con más bugs y más problemáticas
+
+52
+00:06:04.000 --> 00:06:10.920
+parecido de alguna manera de todos los rojas de ases que han tenido a pelo de los sistemas
+
+53
+00:06:10.920 --> 00:06:17.880
+operativos obviamente insisto es una beta con lo cual ya sabemos lo que puede pasar pero bueno
+
+54
+00:06:17.880 --> 00:06:23.080
+eso es lo que se está comentando en todas las redes e incluso margurman se ha hecho eco de de
+
+55
+00:06:23.080 --> 00:06:31.000
+ello vale y luego después la otra parte de la de la mininoticia es que parece ser que ya por
+
+56
+00:06:31.000 --> 00:06:38.360
+fin dispondremos de una notificación en nuestros dispositivos cuando a nuestros airpods este disponible
+
+57
+00:06:38.360 --> 00:06:47.040
+una actualización de su software vale ya sabíamos que antes teníamos que hacer un poco de maje a
+
+58
+00:06:47.040 --> 00:06:52.840
+negra matar a alguna virgen sangre de unicornio etcétera conectarlo de conectarlo para el
+
+59
+00:06:52.840 --> 00:07:03.520
+cien del router de conectar windows etcétera para poder para poder actualizarlos los airpods y ahora
+
+60
+00:07:03.520 --> 00:07:10.000
+parece ser que ya incluso tenemos una notificación que nos avisará de que tenemos una nueva actualización con
+
+61
+00:07:10.000 --> 00:07:15.560
+lo cual pues bueno es un pasito más por lo menos para asegurar no de que tenemos nuestro dispositivo
+
+62
+00:07:15.960 --> 00:07:24.120
+actualizado a las últimas versiones y bueno pues podremos generar esa esa serie de circunstancias de
+
+63
+00:07:24.120 --> 00:07:28.960
+conectarla a la corriente etcétera y tal lo que hay que hacer que ya nos comentaron en la
+
+64
+00:07:28.960 --> 00:07:37.400
+en una nota de una noticia de prensa de apple para poder actualizar nuestros dispositivos de audio
+
+65
+00:07:38.120 --> 00:07:46.720
+con lo cual pues un mini punto en este sentido para para apple y bueno no quería que todas las
+
+66
+00:07:46.720 --> 00:07:53.560
+noticias que diera fueran de la wwwc ya me perdonará mis compañeros por escender un poquito más en el en el
+
+67
+00:07:53.560 --> 00:07:59.640
+tiempo pero quería dar esta esta miniaturicia y es que el 5 de junio de este año ha fallecido
+
+68
+00:07:59.640 --> 00:08:06.080
+uno de los padres de los maquintos originales vale una persona conocida con el nombre de pilt adkinson
+
+69
+00:08:06.800 --> 00:08:14.480
+pues bueno el pobre pues ha fallecido a causa de un cáncer de pancreas a los 74 años y es
+
+70
+00:08:14.480 --> 00:08:20.120
+una persona muy conocida en el mundo de la de la manzana por estar ligado a ese primer maquintos y
+
+71
+00:08:20.120 --> 00:08:25.520
+aplicaciones tan importantes que que se tuvieron en aquella época como por ejemplo quickdraw
+
+72
+00:08:25.520 --> 00:08:32.960
+magpaint hipercard y otra serie de de aplicaciones y sobre todo de la interfaz gráfica de este primer
+
+73
+00:08:32.960 --> 00:08:41.120
+maquintos vale desde aquí bueno descans en paz y pues bueno era una noticia que no quería dejar
+
+74
+00:08:41.120 --> 00:08:48.840
+pasar para que todo no fuera conferencia de desarrolladores y bueno chicos y chicas pues eso es eso es
+
+75
+00:08:48.840 --> 00:08:55.240
+todo como siempre seguro que los próximos manzanas enfrentadas y perdón informadas y en el próximo
+
+76
+00:08:55.240 --> 00:09:00.680
+manzanas enfrentadas tendremos mucha más información de cositas que basaban descubriendo de los nuevos
+
+77
+00:09:00.680 --> 00:09:07.520
+sistemas operativos y pues como siempre os digo déjanos vuestras vuestras comentarios vuestras
+
+78
+00:09:07.520 --> 00:09:12.640
+reseñas y vuestros feedback en los grupos de de telegram y si podéis suscribiros con el prime
+
+79
+00:09:12.640 --> 00:09:18.160
+mucho mejor que a nosotros nos ayuda muchísimo nos vemos en los próximos días y como siempre
+
+80
+00:09:18.160 --> 00:09:19.760
+nos decimos lo tenemos chavales
+
