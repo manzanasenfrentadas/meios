@@ -1,0 +1,3158 @@
+WEBVTT - Manzanas Enfrentadas Transcripción Oficial
+
+1
+00:00:00.000 --> 00:00:29.000
+¡Hola, buenas noches!
+
+2
+00:00:29.000 --> 00:00:36.600
+Hola buenas noches, estas en manzanas enfrentadas en el episodio 271 y es que el siguiente día
+
+3
+00:00:36.600 --> 00:00:45.080
+que nos vea llamos a ver aquí en YouTube o en Twitch, va a ser la wwwdc 2025, lunes,
+
+4
+00:00:45.080 --> 00:00:53.760
+día 9 a la 630 de la tarde, hora de España, tenéis cita todos con nosotros para retransmidir
+
+5
+00:00:53.760 --> 00:01:00.640
+en directo la conferencia de Apple, que nos tienen en virus a muchos, a otros nos da
+
+6
+00:01:00.640 --> 00:01:06.040
+por culo y a otros nos importan pepino y como que este podcast es explícito, puede decir
+
+7
+00:01:06.040 --> 00:01:10.320
+estas cosas, hola David, buenas tardes, buenos días, buenas noches, como se diga eso
+
+8
+00:01:10.320 --> 00:01:16.760
+en el mundo del podcasting, ¿qué tal estás? Muy buenas noches, hola muy buenas, soy David,
+
+9
+00:01:16.760 --> 00:01:21.440
+si no lo digo, es como tengo medio toque, si no lo digo, no arranco, pues por la pola, yo
+
+10
+00:01:21.440 --> 00:01:28.600
+soy Matropa, estoy deseoso, estoy inquieto, primero por ver cómo resolvemos este tema en
+
+11
+00:01:28.600 --> 00:01:32.880
+luego en edición para meterla, hago un yadera intro, porque tengo el equipo de edición
+
+12
+00:01:32.880 --> 00:01:38.520
+aquí detrás, los upalumpas, no sé si así lo palumpas, lo es un palumpa, lo es un palumpa
+
+13
+00:01:38.520 --> 00:01:45.720
+y luego estoy muy nervioso, estoy muy nervioso porque hace casos minutos hemos estado
+
+14
+00:01:45.720 --> 00:01:53.880
+debatiendo en un interesante en Mazanás, en un ron guán, de Mazanás enfrentadas y cada
+
+15
+00:01:53.880 --> 00:01:58.680
+vez que sale algún tema, cada vez que tal, todos los caminos llevan a Roma, todos los caminos
+
+16
+00:01:58.680 --> 00:02:08.960
+llevan a la UWWC y todo me vuelvo a repetir la frase, pero Apple tiene una muy buena oportunidad
+
+17
+00:02:09.960 --> 00:02:17.520
+de dar un lavado de cara, porque lleva un año pasado por el barro y que todavía no se
+
+18
+00:02:17.520 --> 00:02:25.360
+ha visto reflejado, como verán lo último número, la última cifra que hablamos del Q1, pero
+
+19
+00:02:25.360 --> 00:02:31.760
+a partir de ahí yo creo que si esa sensación de que Apple ya no es amiga, esa Apple que
+
+20
+00:02:31.760 --> 00:02:36.840
+se creó en un garaje, pero que hace mejor teléfono, sino que ahora simplemente no hacen
+
+21
+00:02:37.360 --> 00:02:43.360
+un garaje, creo que ya el siguiente cuarto se puede llegar a la tarra, a notar esto y no
+
+22
+00:02:43.360 --> 00:02:48.800
+quiero, por supuesto, no quiero que esto pase, y si la oportunidad latina ahí, la tienen
+
+23
+00:02:48.800 --> 00:02:56.080
+votando, UWWC, problemas lo de siempre, el problema que cuando pasa, nos hemos venido
+
+24
+00:02:56.080 --> 00:03:01.480
+muy arriba en la expectativa y acabamos con la mítica frase de Vaya Mierda de Keynote.
+
+25
+00:03:02.480 --> 00:03:08.880
+Pero yo tengo una pregunta sería, adivir que a hacerte además esta no está en el guión,
+
+26
+00:03:08.880 --> 00:03:13.480
+se me ha acabado de ocurrir, ¿tú piensas que Apple tiene más que ganar o más que perder en
+
+27
+00:03:13.480 --> 00:03:22.120
+esta WWWC? Podríamos, es muy buena pregunta al ver, pero podíamos ver la botella en mi vacía,
+
+28
+00:03:22.120 --> 00:03:28.480
+la botella en medio llena, ¿no? Podría decirte que tiene mucho que ganar, porque lo vine haciendo
+
+29
+00:03:29.480 --> 00:03:40.360
+regular como fanboy, regular, entonces a partir de ahí todo lo que puede ganar, y también te
+
+30
+00:03:40.360 --> 00:03:45.760
+puede decir que todo al contrario la botella en medio vacía, porque todo lo que puede hacer es
+
+31
+00:03:45.760 --> 00:03:53.040
+perder, ¿por qué? Porque como ahora no lo haga, otro año más, no le van a dar la oportunidad,
+
+32
+00:03:53.600 --> 00:04:01.040
+te digo yo siendo fanboy, reconocido, a mí hay muchos que me tientan, entre ellos lo he dicho
+
+33
+00:04:01.040 --> 00:04:08.280
+uno y cien veces, el es 75 ultra y el fall me encantan, me encantan, si veo que el año pasado,
+
+34
+00:04:08.280 --> 00:04:14.040
+o sea es que de verdad te digo, a ti no te da pena, o sea a mí si me da pena como fanboy me da
+
+35
+00:04:14.040 --> 00:04:21.720
+te digo de verdad, por lo me alegro, pero por el otro lado me da pena, él decía, es que no tengo
+
+36
+00:04:21.720 --> 00:04:28.820
+te lo prometo, ni la más mínima duda, ni la más mínima espinita clavada de no ver me
+
+37
+00:04:28.820 --> 00:04:41.720
+pasaba del 15 al 16, la más mínima, y eso me habla muy mal de la marca, muy mal, de decir no es
+
+38
+00:04:41.720 --> 00:04:50.880
+que apeliente a funcionar mejor, perdona a pel que, no es que, perdona, voy perfecto con mi 15
+
+39
+00:04:50.880 --> 00:04:56.720
+promacs, es más, el otro día estaba pensando, digo, cuando hablábamos de, no me acuerdo que
+
+40
+00:04:56.720 --> 00:05:04.920
+última característica del 17 se rumoreaba y, y pensé, digo, tío, tú eres capaz de quedarte
+
+41
+00:05:04.920 --> 00:05:10.640
+otro año en el, en el 15 más, no sé si lo dije aquí en el podcast, fue una conversación entre
+
+42
+00:05:10.640 --> 00:05:16.880
+amigos, que me dijeron, oye qué tal el 15 y dije, el 15 promo, digo, qué tal, digo, este no lo
+
+43
+00:05:16.880 --> 00:05:23.360
+voy viendo, te se queda conmigo, si lo dijiste que no el programa, sí, sí, estoy encantado con
+
+44
+00:05:23.360 --> 00:05:29.320
+él, es un papino, me va estupendamente, todo lo que no me dio el primer iPhone, el primer
+
+45
+00:05:29.320 --> 00:05:34.360
+14 promacs, porque tuve dos, el segundo sí me fue bien, pero el primero me fue desastroso,
+
+46
+00:05:34.360 --> 00:05:40.720
+entonces, en este sitio tan contento que me daba, me daba temor cambiarme al 16, porque la
+
+47
+00:05:40.720 --> 00:05:47.800
+apariencia no fuera la misma, y por supuesto por gastar un dinero que no le encuentro sentido,
+
+48
+00:05:47.800 --> 00:05:54.720
+no, y el año que viene perdón, y el año que viene no, este tiembre puede que me vuelvo a pasar
+
+49
+00:05:54.720 --> 00:06:02.720
+lo mismo, y sigue igual de frío con el 17 que con el que con el 16, dime tú qué te vuelve
+
+50
+00:06:02.720 --> 00:06:11.240
+loco el 17, el botón de control cámara, tío, el 16 no vale, si ya está utilizada, si ya
+
+51
+00:06:11.240 --> 00:06:19.240
+tú utiliza, pero cuándo se honesto con esto con la mano al corazón, cuantas veces en tu día
+
+52
+00:06:19.240 --> 00:06:25.440
+dia utiliza ser botón de cámara, entre 0 y ninguno, pero si que es verdad que si te
+
+53
+00:06:25.440 --> 00:06:34.360
+fuerzas a utilizarlo es cómodo, pasa que es claro, recuerda, sí, efectivamente, si te tienes
+
+54
+00:06:34.360 --> 00:06:38.440
+que forzar a utilizar una cosa es porque no es natural, o porque quizás no es tan buena
+
+55
+00:06:38.440 --> 00:06:44.000
+pues cómodo, no, no, no están en el sitio, estoy, mira, estoy de acuerdo, y luego el visual
+
+56
+00:06:44.000 --> 00:06:51.840
+inteligen, el ya, eso sí lo hizo binable, en el botón, en el botón deación, del resto
+
+57
+00:06:51.840 --> 00:07:02.000
+de, de tal, es que no le encuentro sentido, de verdad, que no es por intentar alabar
+
+58
+00:07:02.000 --> 00:07:10.720
+mi postura ni defender mi decisión, es que no lo, no hay tal, al contrario, es una queja
+
+59
+00:07:10.720 --> 00:07:17.640
+es decir, no, apel que fácil me ha puesto, no querer cambiarme de teléfono, que fácil me
+
+60
+00:07:17.640 --> 00:07:23.520
+ha puesto otros años cuando había un cambio, cuando pasaba, aunque fuera tonto, de 11 al
+
+61
+00:07:23.520 --> 00:07:29.760
+dofe, te acuerdas del pasar del redondeado al de aristas, al cuadrado, tú dices, coño, y
+
+62
+00:07:29.760 --> 00:07:36.480
+hoy es tontería, no, se coge mejor en la mano, cosas así, lo noto mejor en la mano, lo siento
+
+63
+00:07:36.480 --> 00:07:40.840
+mejor, pues tú dices, coño, pues yo lo quiero sentir también, no voy a cambiar, y te
+
+64
+00:07:40.840 --> 00:07:46.560
+cambiaban, no, o notabás una mejoría en proceso, notabás incluso los arranques, notabás
+
+65
+00:07:46.560 --> 00:07:50.640
+cosas que iban, aunque no apagamos nunca el teléfono, pero desde entonces lo probamos, vamos
+
+66
+00:07:50.640 --> 00:07:53.320
+vamos a apagar, lo voy a ser arranca más tal, vamos a ver, porque se decía que arrancaba
+
+67
+00:07:53.320 --> 00:07:58.600
+más rápido, cosas que él le contaba sentido, pero hoy en día de verdad lo digo que no es
+
+68
+00:07:58.600 --> 00:08:05.600
+ni por daros el homorro, por poricar ni por yo decir que yo tenía razón, pero es que
+
+69
+00:08:05.600 --> 00:08:11.800
+no le encuentro sentido una verdadera razón, haber actualizado mi teléfono y el 17 es que
+
+70
+00:08:11.800 --> 00:08:16.720
+me va a pasar igual, tío, entonces eso no es problema mío, eso es problema de apel,
+
+71
+00:08:16.720 --> 00:08:21.080
+problema de decir, machón, no estás haciendo los deberes, hago una cosa que pique, hago
+
+72
+00:08:21.080 --> 00:08:28.000
+una cosa que digas, coño, tengo un 15 y un 16, pero yo quiero ese, yo quiero ese, mirá
+
+73
+00:08:28.000 --> 00:08:35.120
+lo que finito es, aunque sea por lo definito, mirá lo, yo quiero ese teléfono, y eso es
+
+74
+00:08:35.120 --> 00:08:40.240
+frango, también es como la tal, pero yo quiero, tiene como cositas que pueden llamar
+
+75
+00:08:40.240 --> 00:08:43.920
+la atención, sobre todo su del cadet, falta ver el resultado que tiene con la duración
+
+76
+00:08:43.920 --> 00:08:48.560
+de batería, falta ver también el resultado que puede tener con, vamos a llamar así el
+
+77
+00:08:48.560 --> 00:08:54.640
+Ben Gate, el hecho de que se pueda dolar fácilmente, a pesar de que hoy he visto un vídeo,
+
+78
+00:08:54.640 --> 00:08:59.080
+los deciden y he tenido la oportunidad de verlo, he venido a Dani, esta noche en el 271.
+
+79
+00:08:59.080 --> 00:09:04.560
+Muy buenas noches a todos, qué tal? Bien, estábamos debatiendo decir, había algo, bueno,
+
+80
+00:09:04.560 --> 00:09:13.000
+yo le he hecho una pregunta a, no sé, le veo un poco triste, está frío, está frío, bueno,
+
+81
+00:09:13.000 --> 00:09:22.240
+perdonvento, soy como del Batman, no era Batman en dos caras, por un lado estoy triste, porque
+
+82
+00:09:22.240 --> 00:09:27.840
+frío, porque no veo tal, y por otro lado el David que mira por la economía familiar está
+
+83
+00:09:27.840 --> 00:09:32.200
+loco de contento, por ejemplo como la señora de, la señora de espejo,
+
+84
+00:09:35.560 --> 00:09:41.800
+domingo, en mi casa siempre hay una cama y un plato de sopa para ti, o sea, tú da la
+
+85
+00:09:41.800 --> 00:09:48.760
+hiduro, la tarjeta, que aquí te esperamos, amigo. Bueno pues, adjetivamente, quiero saludar a
+
+86
+00:09:48.760 --> 00:09:52.840
+todos los que están en directo y disculpas de la intromisión, que estaba escuchando
+
+87
+00:09:52.840 --> 00:09:58.160
+atentamente mientras venía a MacTrombay a David, sobre todo, que se estaba arrasgando un poco
+
+88
+00:09:58.160 --> 00:10:04.140
+las vestiduras, y yo la animo a que, que nunca hay que dejar de creer y que además te puedes
+
+89
+00:10:04.140 --> 00:10:08.380
+equivocar perfectamente yéndote a Samsung en cualquier momento David, la puerta está
+
+90
+00:10:08.380 --> 00:10:13.020
+ahí siempre y sé que vas a volver, no hay ningún tipo de problema, vas a cogerlo,
+
+91
+00:10:13.020 --> 00:10:20.300
+el día siguiente vas a volver. Pero si el tema está en que te doy la razón, pero si el
+
+92
+00:10:20.300 --> 00:10:26.700
+tema está en que no me voy porque donde estoy me gusta más, pero lo que te digo es que el
+
+93
+00:10:27.420 --> 00:10:34.300
+hijo del vecino cada vez es más guapo, esa para mí hijo es muy guapo, pero es que el vecino
+
+94
+00:10:34.300 --> 00:10:39.140
+está más durando mejor que el mío, entonces digo cuando me pregunto en el barrio oye, quién es
+
+95
+00:10:39.140 --> 00:10:42.580
+el guapo, el niño o el espejito, no? El otro día que vi el desastre de blanca en el
+
+96
+00:10:42.580 --> 00:10:47.980
+evento, un espejito, espejito, espejito, quién es el teléfono más bonito? Pues ya no eres
+
+97
+00:10:47.980 --> 00:10:56.100
+tu iPhone, ya no eres tu corazón, ahí el vecino, Samsung lo está haciendo del copón, que sí que
+
+98
+00:10:56.100 --> 00:11:02.420
+verdad que son todos iguales, pero la centaña está muy bien y Huawei si no tuviera a Trump,
+
+99
+00:11:02.420 --> 00:11:09.060
+no me quiero ni imaginar dónde estaría ahora mismo. Bastante mejor posicionada la altura de Xiaomi,
+
+100
+00:11:09.060 --> 00:11:15.580
+si el problema de Samsung ya sabemos todos que es que es Android, pero los teléfono son auténticas,
+
+101
+00:11:15.580 --> 00:11:20.540
+malavillas, le hemos dicho una y mil veces en el programa, si tuviera otro sistema operativo,
+
+102
+00:11:20.540 --> 00:11:25.100
+la altura de iOS que para mí Android sé que es muy bueno, pero prefiero el ecosistema de
+
+103
+00:11:25.100 --> 00:11:30.860
+Apple y lo que aporta es la joya de la corona para que Apple mediante esta nueva UWWC que se va a
+
+104
+00:11:30.860 --> 00:11:38.100
+incorporar logicamente el lunes, pues ahí muchos podránirse y yo se estaré esperando para que
+
+105
+00:11:38.100 --> 00:11:42.740
+regreséis luego nuevamente, si las portas están tanto abiertas para salida como para entrada.
+
+106
+00:11:42.740 --> 00:11:49.340
+¡Qué facilidad! Perdóname, Matrona, ¿y cuál que salís puede volver a entrar? Es que no hay ningún
+
+107
+00:11:49.340 --> 00:11:54.020
+problema, hay que esperar. Mira, pues todo eso hemos estado hablando en el
+
+108
+00:11:54.020 --> 00:12:01.020
+ronguán de hoy, ¿vale? Así que si el que escucha este programa no ha escuchado el programa anterior
+
+109
+00:12:01.020 --> 00:12:08.340
+del sábado, sí que va a corresponder por emisión el ronguán que lo vaya a escuchar y que bueno,
+
+110
+00:12:08.340 --> 00:12:11.380
+que saque sus propias conclusiones y que nos lo hagas a ver en el grupo de Telegram.
+
+111
+00:12:11.380 --> 00:12:18.580
+Sea como sea, ya que has llegado y ya que has venido, vamos a empezar como tal el programa,
+
+112
+00:12:18.580 --> 00:12:23.140
+si es que no lo hemos hecho ya. Hombre, ya está empezado, yo escucha decir, yo soy David.
+
+113
+00:12:23.140 --> 00:12:29.740
+Sí, sí, hasta ahí, hasta ahí, pero no hemos encontrado la entradilla, así que la
+
+114
+00:12:29.740 --> 00:12:33.500
+entradilla la va a poner en post-producción. Esta puesta, esta puesta ya. El equipo de
+
+115
+00:12:33.500 --> 00:12:38.140
+producción ya la ha puesto. Está en esta, ¿eh? De hecho, lo garantizo. Sí, sí, yo no,
+
+116
+00:12:38.140 --> 00:12:42.500
+digo que no esté, yo no le he sabido encontrar. Aludo a Markus, que dice cuídate que Dani
+
+117
+00:12:42.500 --> 00:12:48.540
+lleva las Rayban meta e igual nos está grabando para sacar un curso de seducción con su
+
+118
+00:12:49.060 --> 00:12:54.980
+emoticonos correspondientes el diablo. Este Markus Fernández, es otro de los que tiene las
+
+119
+00:12:54.980 --> 00:12:59.140
+puertas abiertas viales. Está en manzanas enfrentadas, pero tiene un Samsung. Aquí, ¿es que
+
+120
+00:12:59.140 --> 00:13:04.060
+estáis? Tienes que vida a todos. Porque todo el mundo tiene derecho a equivocarse, ¿verdad,
+
+121
+00:13:04.060 --> 00:13:07.980
+Dani? ¿Puesto? Sí, está claro. Y Markus también puede volver cuando el quiera, ¿no?
+
+122
+00:13:07.980 --> 00:13:12.500
+Sí, sí, por supuesto. Sí. Markus aquí, el programa, ¿deci?
+
+123
+00:13:12.500 --> 00:13:18.020
+¿Cuál hijo, por lo digo? El tiene luego un maquestudio de la nada, pero claro, no tiene
+
+124
+00:13:18.020 --> 00:13:22.060
+tan buen gusto para los smartphones. No pasa nada, es lo que hay.
+
+125
+00:13:22.060 --> 00:13:31.180
+Bueno, eso es una señal de objetividad. Sí, también. Hay muchos que tienen iPad y tienen un
+
+126
+00:13:31.180 --> 00:13:36.740
+smartphone de un Android o cualquier otra cosa, que no sea otro iPhone. Bueno, eso por un lado
+
+127
+00:13:36.740 --> 00:13:40.700
+no tiene sentido, pero otro lo tiene más sentido del mundo, porque no hay nada peor que una tableta
+
+128
+00:13:40.700 --> 00:13:45.900
+Android con todo mi respeto. Igual que alabo los teléfonos Android que me encantan, las tabletas Android
+
+129
+00:13:45.900 --> 00:13:51.780
+son padejada hablarles. Sí, la verdad que están haciendo cada vez mejor trabajo, pero donde esté
+
+130
+00:13:51.780 --> 00:13:57.280
+una iPad, creo que hizo que lo quiera todavía mucho por demostrarnos. Las expectativas del
+
+131
+00:13:57.280 --> 00:14:04.760
+AWS y lo que viene entre manos para un directo, como siempre, bueno, como siempre no, como siempre
+
+132
+00:14:04.760 --> 00:14:10.500
+estamos, pero esta vez es al puro estilo, matan las enfrentadas porque nos estrenamos teniendo
+
+133
+00:14:10.500 --> 00:14:17.040
+entre comillas, el control de la emisión, de al lo poder estar invitados en el podcast y
+
+134
+00:14:17.040 --> 00:14:23.940
+Senacode, que es donde nos hermanamos siempre, vendrán a lo mejor algunos tertulianos habituales
+
+135
+00:14:23.940 --> 00:14:31.500
+o miembros del podcast y programa de Isenacode, es así malverte. Confirmado, tenemos confirmado,
+
+136
+00:14:31.500 --> 00:14:37.140
+alguno viene con nosotros. Fijo, vale, bueno, además te van a hacer una cosa, es mucho más
+
+137
+00:14:37.720 --> 00:14:44.420
+ueco que tú. Yo me deten, lo hago, sé fácilmente, lo sé, es así, sobre gustos, sobre gustos.
+
+138
+00:14:44.420 --> 00:14:47.040
+No, no, no, no me da mi revolución. No, no, no, no, no, no. Neé.
+
+139
+00:14:47.040 --> 00:14:52.120
+No es buena discusión, bueno, no sé si hemos empezado con alguno noticias y quieres
+
+140
+00:14:52.120 --> 00:14:57.140
+alguna reflexión. No, no no. Está ahí, no, alguien. Ya que estábamos hablando del AWS
+
+141
+00:14:57.140 --> 00:15:04.820
+DC, pues vamos a empezar con todo ese run-run que ha empezado. No sé si fue priso David, creo
+
+142
+00:15:04.820 --> 00:15:14.180
+fue prisa con las nuevas funciones que pueden llegar a los Airpods, la bici se ha filtrado,
+
+143
+00:15:14.180 --> 00:15:19.460
+verdad? Pues bueno, también se han filtrado cositas muy interesantes sobre algo que normalmente
+
+144
+00:15:19.460 --> 00:15:23.820
+no sólo hemos tenido en cuenta y que hace muchos años que más o menos conocemos igual,
+
+145
+00:15:23.820 --> 00:15:33.380
+pero es que Watch OS también va a pasar a para llamarse Watch OS 26 y va a ver un rediseño
+
+146
+00:15:33.860 --> 00:15:40.780
+muy grande en principio y además vamos a tener un centro de control mucho más personalizable y
+
+147
+00:15:40.780 --> 00:15:46.220
+es que según nos comentan los compañeros, porque ya son compañeros de Mac rumors,
+
+148
+00:15:47.220 --> 00:15:54.860
+Mac rumors o Night Firemark esta gente, no lo sé, uno de los dos de igual, que lo tenían
+
+149
+00:15:54.860 --> 00:16:02.500
+explosiva, han conseguido pues eso, que confirmar que habrá un rediseño visual en Watch OS 26,
+
+150
+00:16:02.500 --> 00:16:12.580
+muy basado e inspirado en Vision OS, con efectos transducidos también en el reloj y lo que
+
+151
+00:16:12.580 --> 00:16:18.060
+sí es muy interesante porque todo esto más o menos ya lo podíamos intuir, ya que en iPhone OS,
+
+152
+00:16:18.060 --> 00:16:23.840
+hay patudes y demás y va a hacer así, se ha sabido la lista de compatibilites de
+
+153
+00:16:23.840 --> 00:16:35.160
+web, perdón, de compatibilidad, con los relojes que van a aguantar Watch OS 26 y si me
+
+154
+00:16:35.160 --> 00:16:40.880
+permitiros los voy a decir va a ser Apple Watch SE de segunda generación, a pesar de que en
+
+155
+00:16:40.880 --> 00:16:47.080
+la noticia original aparece también el serie 1, se cree que es de manera errónea,
+
+156
+00:16:47.080 --> 00:16:52.600
+porque la generación quiere decir, sí el S de primera generación, porque ya hace años que
+
+157
+00:16:52.600 --> 00:16:57.640
+dejó de estar fuera de las de las rotaciones de sistema operativa, así que aquí se les ha
+
+158
+00:16:57.640 --> 00:17:05.720
+debido a colar un uno seguramente, vuelvo a repetir Watch, S de segunda generación,
+
+159
+00:17:05.720 --> 00:17:14.560
+serie 6, 7, 8 y 9, lógicamente el DS también, el que venga a partir de ahora y los Apple Watch
+
+160
+00:17:14.560 --> 00:17:21.920
+ultra y ultra dos, tanto en un color como en otro, que no se me enfadenos, ya tengan un color,
+
+161
+00:17:21.920 --> 00:17:28.040
+u otro, hay grandes cambios, entre el ultrador de color negro y el ultrador de color titanio,
+
+162
+00:17:28.040 --> 00:17:36.160
+no te sé la ironea en mi vida a la noticia, del vídeo. Bueno os sorprende este cambio que están
+
+163
+00:17:36.160 --> 00:17:42.120
+confirmando en este caso creo que la nitufema que efectivamente Apple Watch SE de segunda generación
+
+164
+00:17:42.120 --> 00:17:50.160
+serie 6, 7, 8 y 9, lógicamente el DS, el que venga y Apple Watch ultra uno y dos, o sea que
+
+165
+00:17:50.160 --> 00:17:58.760
+dejan fuera el S de primera y el serie 5, por ejemplo el que tiene el mayor de mis hijos ahora para
+
+166
+00:17:58.760 --> 00:18:07.880
+poder, pues no tiene iPhone y tiene Apple Watch serie 5 celular, bueno pues creo que es interesante
+
+167
+00:18:07.880 --> 00:18:13.600
+que vayan dejando los más atrasados y esta vez creo que la compatibilidad desde donde venía
+
+168
+00:18:13.600 --> 00:18:18.320
+los anteriores Matronpa, esta parte las sabemos cuánto cual es la que actualiza hasta ahora mismo,
+
+169
+00:18:18.320 --> 00:18:25.120
+no gracias por pillarme, vale es que eso es muy importante saber cuál es el que quitan,
+
+170
+00:18:25.120 --> 00:18:29.560
+ahora mismo actualiza serie 5, esa es la parte que tenemos que...
+
+171
+00:18:30.560 --> 00:18:37.560
+con 8 es 11, no lo sé, no, no, no, no, no, no, no, no, me voy a equivocarnos, no lo sé,
+
+172
+00:18:37.560 --> 00:18:44.120
+mira por lo ve consultando. Vale, la otra parte de la noticia es mucho más
+
+173
+00:18:44.120 --> 00:18:50.040
+interesante, sí cabe porque una de las grandes novedades que se habla de que va a tener este
+
+174
+00:18:50.040 --> 00:18:58.200
+watch o es 26 es la posibilidad de personalizar el centro de control con widgets y accesos de
+
+175
+00:18:58.200 --> 00:19:05.040
+terceros hasta ahora, como sabemos, solo era posible añadir o quitar los botoncitos de las
+
+176
+00:19:05.040 --> 00:19:10.320
+funciones de Apple, pues bien con este nueva iteración de sistema operativo, los desarrolladores
+
+177
+00:19:10.320 --> 00:19:17.400
+podrán ofacer nuevos accesorios y los usuarios van a poder personalizar mucho más este panel
+
+178
+00:19:17.400 --> 00:19:25.440
+directamente desde la aplicación de watch en iPhone, esto es lo que nos cuenta 9 to 5 Mac,
+
+179
+00:19:25.960 --> 00:19:34.360
+a mi me parece, sobre todo esta segunda parte, una muy muy buena noticia para los usuarios de watch,
+
+180
+00:19:34.360 --> 00:19:40.800
+que siempre nos hemos quejado de que se innova muy poquito en esta parte y que estamos a
+
+181
+00:19:40.800 --> 00:19:48.960
+expansas de los desarrolladores, pues bueno, parece ser que Apple planta un poquito más de,
+
+182
+00:19:49.560 --> 00:19:57.280
+de, vas a decir propiedades a watch o es y va a permitir que desarrolladores de terceros tengan
+
+183
+00:19:57.280 --> 00:20:03.640
+acceso al centro control y a widgets, ¿cómo lo veis? Esta parte es genial, le dejamos
+
+184
+00:20:03.640 --> 00:20:10.480
+a lógicamente a David que vaya preparando el golpe, es que lo hay, porque watch o es 11 es
+
+185
+00:20:10.480 --> 00:20:16.760
+compatible exactamente lo mismo que watch o es 26, inclusive pasando todos los números que han
+
+186
+00:20:16.760 --> 00:20:29.160
+pasado del 11 26, pues así no me equivocaba, bueno, pues David estamos esperando, pues me puede
+
+187
+00:20:29.160 --> 00:20:36.520
+repetir brevemente la grande novedades, para que me vuelva a reír, grandes novedades no hay que
+
+188
+00:20:36.520 --> 00:20:42.000
+comer, la única noticia me da cuenta que cuando lo has dicho y me reído estaba silenciado y quiero
+
+189
+00:20:42.000 --> 00:20:49.440
+que se me oiga las cargajadas, no hay novedades novedades, pero confirmadas, si me apúren a poner,
+
+190
+00:20:49.440 --> 00:21:00.320
+si me apúren cuando dices, van a visionizar los sistemas, es que en el watch o es el sistema de
+
+191
+00:21:00.320 --> 00:21:08.880
+cono, si tal, suspendido, flotante, redondo, ya era muy similar a la visión, ahí va, ahí va a
+
+192
+00:21:09.220 --> 00:21:16.000
+querer ir yo, entonces me lo haran en el paréntico, oh de Dios, están trabajando duros en
+
+193
+00:21:16.000 --> 00:21:23.500
+cupertina, para hacer los transparentes, pero también te digo una cosa, llega un momento en el
+
+194
+00:21:23.500 --> 00:21:33.240
+que dices tú, vamos a innovar en un mexero nuevo, como con mexero, si el mexero que tienes que dar
+
+195
+00:21:33.240 --> 00:21:37.200
+el botón y que en fin da la llama, que vas a innovar, que la llama salga por debajo,
+
+196
+00:21:37.200 --> 00:21:41.240
+perdón en ti en la mano para quemarte o que le des al botón y quitar el tres
+
+197
+00:21:41.240 --> 00:21:46.760
+segundos para que te sirve eso, pues en este ejemplo tan tonto yo quiero que mi
+
+198
+00:21:46.760 --> 00:21:50.320
+voz funcione como ahora o sea es que te den cuenta es que a mí me da miedo cuando
+
+199
+00:21:50.320 --> 00:21:54.760
+quieren innovar cuando quieren innovar ya pasó que nos quitaron la manera de
+
+200
+00:21:54.760 --> 00:22:00.040
+de cambiar las esferas rápidamente se dieron cuenta y lo tuvieron que poner
+
+201
+00:22:00.040 --> 00:22:07.960
+de nuevo y volvieron bueno casi mejor que no innoven entonces cómo vas a
+
+202
+00:22:07.960 --> 00:22:14.400
+cambiar en esa pantalla en esas una como 22 pulgas de senor me a pelwatch
+
+203
+00:22:14.400 --> 00:22:20.760
+serie 10 cómo vas a innovar ahí ya no es que es que tocaron fondo tocaron
+
+204
+00:22:20.760 --> 00:22:28.800
+te hecho muy rápido no no no pueden no cómo lo van a hacer con la personalización
+
+205
+00:22:28.800 --> 00:22:33.040
+yo eso sí lo veo muy interesante la pelwatch siempre ha tenido un toque de
+
+206
+00:22:33.040 --> 00:22:39.160
+personalización interesante en cómo te haces la esfera y ahora van a tener no
+
+207
+00:22:39.160 --> 00:22:43.080
+para la esfera porque a pues ya sabemos que eso se lo reserva mucho lo va a hacer
+
+208
+00:22:43.080 --> 00:22:50.360
+para widgets y accesos de terceros los desarrolladores tendrán mucho trabajo para
+
+209
+00:22:50.360 --> 00:22:56.360
+poder disfrutar o que podamos integrar este tipo de funcionalidades y es la
+
+210
+00:22:56.360 --> 00:23:01.000
+punta de lanza de una filtración que parece que tiene todo el sentido y que
+
+211
+00:23:01.000 --> 00:23:04.640
+todavía se la faltan a muchas cosas más espero que no solamente sea esto porque
+
+212
+00:23:04.640 --> 00:23:10.000
+por ahora la actualización es la misma es para los mismos dispositivos entonces
+
+213
+00:23:10.000 --> 00:23:17.240
+entiendo que esto es una cosa interesante pero es una menudencia es a lo mejor el
+
+214
+00:23:17.240 --> 00:23:23.240
+5 por ciento de la presentación me encantaría cuando vas a borrar las
+
+215
+00:23:23.240 --> 00:23:30.880
+aplicaciones dejarme borrar siete aplicaciones del tiro yo cuando cambio de
+
+216
+00:23:30.880 --> 00:23:36.640
+actualizo el watch o lo pongo de cero o tal y tengo que ir borrando aplicaciones
+
+217
+00:23:36.640 --> 00:23:43.560
+una de una y dejando pulsado y dejando tal me gustaría más crecimiento mejor para
+
+218
+00:23:43.560 --> 00:23:47.720
+hacerlo desde el propio reloja no sé qué lo que siempre tiene si es hacerlo a lo
+
+219
+00:23:47.720 --> 00:23:52.560
+mejor en el propio iphone para tardar un poco menos porque la verdad que es un
+
+220
+00:23:52.560 --> 00:23:55.860
+poco a ti es si lo pasa que en momento es que los que no debería estar
+
+221
+00:23:55.860 --> 00:24:00.800
+mirando un reloj tipo misas que me perdones es el momento en el que aprovecho
+
+222
+00:24:00.800 --> 00:24:08.520
+para hacer esas cosas y y me es un poco incordio a mí que ya me encanta como es me
+
+223
+00:24:08.520 --> 00:24:11.840
+encanta o sea creo que todo lo que puedo venir creo que todo lo pueden innobar para
+
+224
+00:24:11.840 --> 00:24:16.840
+hacerlo diferente para decir hoy esto lo han cambiado
+
+225
+00:24:17.280 --> 00:24:22.040
+creo que nos puede perjudicar volviendo al ejemplo de la asesfera volviendo
+
+226
+00:24:22.360 --> 00:24:26.280
+a cualquier otra cosa bueno ni que decir que que entre algún problema de
+
+227
+00:24:26.280 --> 00:24:32.760
+confrontación o enfrentamiento con alguna normativa europea nido me da nido
+
+228
+00:24:32.760 --> 00:24:39.000
+me da porque igual que no se puede ver igual que no se puede ver el iphone en el
+
+229
+00:24:39.000 --> 00:24:44.080
+mac igual te dicen que no se puede ver el watch en el iphone
+
+230
+00:24:44.080 --> 00:24:49.860
+¿a qué te refieres con ver ahí cuando tú manejas el el watch desde tu
+
+231
+00:24:49.860 --> 00:24:57.780
+me lo ha dicho borrar las aplicaciones del resto o hay una
+
+232
+00:24:57.780 --> 00:25:01.680
+función que a mí me encanta y es que tú puedes ver la pantalla del watch en el
+
+233
+00:25:01.680 --> 00:25:07.140
+iphone la accesibilidad entonces que te aquí te en yo eso lo uso a mí me gusta a
+
+234
+00:25:07.140 --> 00:25:10.340
+vez como tonteo con el watch entonces lo veo en la pantalla del iphone y me
+
+235
+00:25:10.340 --> 00:25:15.680
+encanta o para capturas o para cosas y que te quiten cosas así o sea bueno eso
+
+236
+00:25:16.200 --> 00:25:21.400
+creo que lo quiten porque eso además vengo de una formación y eso el sentido
+
+237
+00:25:21.400 --> 00:25:27.400
+que le daban era para que la gente que no solamente tiene una mano o que tiene
+
+238
+00:25:27.400 --> 00:25:31.320
+problemas para manipular el watch que gracias a eso lo pueden hacer además
+
+239
+00:25:31.320 --> 00:25:36.200
+como bien dices tiene el play se puede poner por una pantalla y manejarlo un
+
+240
+00:25:36.200 --> 00:25:41.160
+poco más precisión la pantalla es grande pero tan grande como la que
+
+241
+00:25:41.160 --> 00:25:45.440
+tenemos en el iphone son cosas que sí que tienen mucho sentido y que en
+
+242
+00:25:45.440 --> 00:25:50.120
+la accesibilidad sabemos que tiene en la parte que yo conozco un 10 luego hay
+
+243
+00:25:50.120 --> 00:25:54.600
+algún detractor o piensa que pueden mejorar mucho más por parte de nuestro
+
+244
+00:25:54.600 --> 00:25:59.760
+amigo josete que siempre quiere lógicamente cada vez tener mejores
+
+245
+00:25:59.760 --> 00:26:03.600
+prestaciones yo creo que a ver en esto es el rey indiscutible aunque se ha
+
+246
+00:26:03.600 --> 00:26:08.960
+dormido un poco saludamos a Juan Sebastián es otro mayor se bas mor 4.000 el
+
+247
+00:26:08.960 --> 00:26:13.280
+azote de 3.23 que bueno verlos crack un poco tarde pero veré la
+
+248
+00:26:13.280 --> 00:26:16.640
+repetición muchísimas gracias por estar ahí siempre sabemos que no te había
+
+249
+00:26:16.640 --> 00:26:22.640
+esperido y que estás creo que estás en el lugar correcto patruma y más
+
+250
+00:26:22.640 --> 00:26:31.000
+cositas una una cosa que yo mientras está haciendo el guion esta tarde no he visto
+
+251
+00:26:31.000 --> 00:26:38.640
+en ningún sitio pero me he llegado podemos decir en manzanas enfrentadas que
+
+252
+00:26:38.640 --> 00:26:46.880
+apel está preparando para guacho es 27
+
+253
+00:26:46.880 --> 00:26:56.400
+pero si no está el 26 me encanta esta cosa un lavado de cara muy intensivo muy
+
+254
+00:26:56.400 --> 00:27:03.320
+grande con la ayuda de la inteligencia artificial en las aplicaciones de
+
+255
+00:27:03.320 --> 00:27:10.840
+calendario y de salud y eso no lo vais a ver publicado ni mac rumours ni
+
+256
+00:27:10.840 --> 00:27:16.480
+night to fae mac a día de hoy ya viernes seis de junio
+
+257
+00:27:21.320 --> 00:27:25.600
+os lo hice manzanas enfrentadas bueno pues algo podemos decir la verdad hacemos un
+
+258
+00:27:25.600 --> 00:27:29.600
+cubo porque claro vas a salir siempre pues el 27 será mucho mejor que 26 como
+
+259
+00:27:29.600 --> 00:27:33.680
+diría tre aquí está muy bien que estás puntualizando que es en calendario y
+
+260
+00:27:33.680 --> 00:27:38.320
+salud y si esto es lo que te ha llegado y tú vas investigado pues bueno pues
+
+261
+00:27:38.320 --> 00:27:42.560
+está bien que lo diga porque estás en tu momento pero además de tirar a la
+
+262
+00:27:42.560 --> 00:27:46.160
+piscina como dentro ni medio no nos vamos a acordar paixá te lo encarga ni de
+
+263
+00:27:46.160 --> 00:27:51.920
+caña bueno pero marcos y se va a acordar sí marcos seguro y además se puede
+
+264
+00:27:51.920 --> 00:27:57.280
+una alarma no tener calendario por el caso bueno pues sí sí la verdad que sí que
+
+265
+00:27:57.280 --> 00:28:01.660
+está muy pendiente será me está estrenando bueno sí marcos es hablado no se
+
+266
+00:28:01.660 --> 00:28:05.200
+me llamó maravilloso que mi quemado
+
+267
+00:28:05.200 --> 00:28:11.760
+en tus muertos de la esfera del reloj citado es mucho en apagar una arma y
+
+268
+00:28:11.760 --> 00:28:15.880
+no vación con hashtag hasta aquí no tiene cosas porque no te dejan personalizas
+
+269
+00:28:15.880 --> 00:28:18.320
+esas cosas
+
+270
+00:28:19.000 --> 00:28:23.440
+mira qué tontería pero para yo quiero a mi que me dice mi quemado lo diga yo o sea
+
+271
+00:28:23.440 --> 00:28:27.720
+escribe lo que quieres que te diga buenos días mi quemados y que te digan bueno
+
+272
+00:28:27.720 --> 00:28:31.520
+veas y tú porque tienes el buenos días pero sí me mandaste a cabrón
+
+273
+00:28:32.800 --> 00:28:36.680
+bueno porque no perdóname que esto está muy interesante la personalización que a
+
+274
+00:28:36.680 --> 00:28:40.240
+mí me encanta que lo he dicho 80 veces en el culo programa diciendo que la
+
+275
+00:28:40.240 --> 00:28:43.920
+vibración la quiero adaptar y los sonidos a lo que yo quiero y no me deja hacerlo
+
+276
+00:28:43.920 --> 00:28:49.840
+la pelwot que esto quizá en el guacho 26 27 pero y sin dos sin embargo que también
+
+277
+00:28:49.840 --> 00:28:54.160
+está muy tanto dice que esto ya lo ha dicho en el twitter de górmán a mí no me
+
+278
+00:28:54.160 --> 00:29:00.560
+ha llegado de górmán y estoy en la silla de górmán solo digo eso bueno vale pero qué
+
+279
+00:29:00.560 --> 00:29:06.600
+parece que o lo hice antes o le ponos otros o imagino que es muy complicado yo me entera
+
+280
+00:29:06.600 --> 00:29:11.720
+a esta tarde sobre las cuatro las cinco de la cara no podía perdón a tu no podía
+
+281
+00:29:11.720 --> 00:29:19.120
+personalizar el el tono de vibración hace tiempo no como tú quieras hacerlo está no
+
+282
+00:29:19.120 --> 00:29:25.320
+tiene pesellaciones de que te de tres maneras una que es más pronunciada como que
+
+283
+00:29:25.320 --> 00:29:29.440
+tú puedes decir la intensidad de la vibración pero no personalizar que para cualquier
+
+284
+00:29:29.440 --> 00:29:36.240
+notificación cambia la vibración o sea que si me lo manda David que vibre de dos toques y si me
+
+285
+00:29:36.240 --> 00:29:41.480
+manda más tronpa tres por ejemplo yo te digo hasta la secuencia de vibración no eso solamente
+
+286
+00:29:41.480 --> 00:29:45.680
+eso no la tenía que yo sepa nunca la tenía el guacho no me suena David no quiere ser que no la he
+
+287
+00:29:45.680 --> 00:29:51.720
+tenido pero no me suena y el iphone si y el iphone te permite personalizar lo que tú quieras la
+
+288
+00:29:51.720 --> 00:29:56.680
+vibración o que es lo que tú quieras igual el tipo de inne con eso y por ejemplo una banda
+
+289
+00:29:56.680 --> 00:30:00.000
+actividad de 29 euros de Xiaomi personaliza la vibración
+
+290
+00:30:02.680 --> 00:30:08.480
+bueno más cositas familia más sistemas operativos que se van a actualizar y que hemos dejado un
+
+291
+00:30:08.480 --> 00:30:15.720
+poquito de lado porque son más minoritarios apple tv plus vale el apel el bueno el
+
+292
+00:30:15.720 --> 00:30:25.160
+tv o es 26 también se ha filtrado la lista de compatibilidad y os la voy a arreglar a partir de
+
+293
+00:30:25.160 --> 00:30:41.000
+hora a pel tv hd de 2015 si esto es cierto 10 años de actualizaciones de sistema operativo en el
+
+294
+00:30:41.000 --> 00:30:49.720
+apel tv hd de 2015 y lógicamente los modelos modernos el apel tv 4k del 2017 2021 y 2022
+
+295
+00:30:50.480 --> 00:30:58.680
+otro otro año más que ese pedazo de dispositivo que tanto lo gusta David el apel tv de 2015 es
+
+296
+00:30:58.680 --> 00:31:08.280
+muy posible que entre dentro de la ruedante de actualizaciones para tv o es 26 una auténtica barbaridad
+
+297
+00:31:08.280 --> 00:31:15.600
+sí pero esto como yo lo cojo como una buena noticia pero si tuviera la botella en medio o al
+
+298
+00:31:15.600 --> 00:31:22.920
+el vaso medio vacío y pensar a un poco como piensa danie diría esto quiere decir que en tv o es
+
+299
+00:31:22.920 --> 00:31:31.280
+26 bueno no hay nada en nada si arrastra hasta ese modelo que yo lo celebro de me encanta porque además
+
+300
+00:31:31.280 --> 00:31:37.680
+quiero que alguno de los que tengo yo es ese pero por otro lado esa punta a que no va a haber nada
+
+301
+00:31:37.680 --> 00:31:44.160
+de ruptor no creo que haya bueno o que sea una característica solo presente en el último modelo
+
+302
+00:31:44.160 --> 00:31:49.800
+ojalá es lo que hemos dicho más de una vez que los dispositivos antiguos no las traen a los antiguos
+
+303
+00:31:49.800 --> 00:32:01.480
+o sea a los nuevos ojalá ojalá efectivamente cuando actualiza un dispositivo tan antiguo de esta
+
+304
+00:32:01.480 --> 00:32:08.760
+década el 2015 del primer del primer apel tv que tiene sistema operativo contienda aplicaciones y
+
+305
+00:32:08.760 --> 00:32:15.000
+en la renovación por completo de aquel full hd de la ipad de tercera de perdón del apel tv de tercera
+
+306
+00:32:15.000 --> 00:32:21.280
+generación es muy llamativo apositivo para todos aquellos que sean poseedores como David como yo y
+
+307
+00:32:21.280 --> 00:32:28.760
+como muchos otros que es un estupendo apel tv pero que lógicamente llega hasta donde llega y esta vez
+
+308
+00:32:28.760 --> 00:32:35.680
+va a llegar muy lejos porque va a tener otra vez actualizaciones increíbles a increíble y chapo por
+
+309
+00:32:35.680 --> 00:32:42.800
+apel si esto se cumple pero simplemente con la expectativa de saber si van a tener una esturación al 26
+
+310
+00:32:42.800 --> 00:32:49.360
+guionizada o en plan con algún cuello con algún techo en el cual el techo se rompe para el resto de los
+
+311
+00:32:49.360 --> 00:32:59.280
+otros dispositivos no es si va a llegar tan lejos pero tengo ahí toda la carne en el asador para el día 9 para
+
+312
+00:32:59.280 --> 00:33:06.960
+saber qué se cueste en apel tv que debería de ser pues un producto que si les sacamos todos aquellos
+
+313
+00:33:06.960 --> 00:33:12.600
+que tenemos la versión más actualizada un poquito más de rendimiento y no solamente de calidad de pantalla
+
+314
+00:33:12.600 --> 00:33:18.080
+marcó Fernández más tronpa dice lo del calendario saludos o todo gurmán a las cuatro de la tarde o la
+
+315
+00:33:18.080 --> 00:33:24.400
+española per insular pero no mencionas si la fuente es mactrónpa o Times New Roman
+
+316
+00:33:25.400 --> 00:33:32.320
+que era albética que era albética que me gusta bastante más que 25 roman no sería San Francisco la letra
+
+317
+00:33:32.320 --> 00:33:37.360
+nuestras San Francisco niño bueno a mí me gusta más el Beto no está petando francesco que le están petando ni
+
+318
+00:33:39.240 --> 00:33:48.960
+bueno por Dios es que claro debe te da tanta rinbombuante como si fuera no no no no no yo no no no tal no se rama y rama
+
+319
+00:33:49.680 --> 00:33:57.360
+claro que te rama si es chiringuito cuando la gente lo ve tan claro lo pública a mí me ha llegado me he
+
+320
+00:33:57.360 --> 00:34:05.000
+querido lanzar la piscina llamarlo como queráis me ha parecido muy interesante insisto no me ha venido
+
+321
+00:34:07.000 --> 00:34:12.600
+de gurmap me ha venido de otro lado lojecamente las fuentes no se pueden decir alguna vez
+
+322
+00:34:13.080 --> 00:34:21.120
+algunas veces bueno pende están en un pendraif o no creo que quieres que diga yo también cosas o solamente
+
+323
+00:34:21.120 --> 00:34:29.560
+de las que decir tú no no por favor adelante no estábase está hue de lvc qué queréis vaso lleno o medio
+
+324
+00:34:29.560 --> 00:34:35.320
+vésio no cuéchame eso es para el último para el final del programa venga vale vale eso es para el final del programa
+
+325
+00:34:35.320 --> 00:34:48.840
+venga vamos a bueno que te han hecho otro chiste javier delgado muy buenas vética vética o sevillana
+
+326
+00:34:54.080 --> 00:35:05.280
+que grande pero tajo de la mejor tajo de si no te gusta tajo de tajo de esta es muy
+
+327
+00:35:05.280 --> 00:35:12.560
+buena muy buena sí sí son grandes vale pues bueno vamos vamos a la siguiente noticia está con
+
+328
+00:35:12.560 --> 00:35:23.880
+mínimos curiosa viene del medio de register y dice que celebrait compra corellium para
+
+329
+00:35:23.880 --> 00:35:32.440
+reforzar su tecnología de desbloqueo de móviles os pongo un situación en el suelo sí por favor sí en el
+
+330
+00:35:32.440 --> 00:35:38.280
+mundo de la seguridad y del desbloqueo de dispositivos existía una presencia real y que se llama
+
+331
+00:35:38.280 --> 00:35:50.360
+celebrait que permitía a los gobiernos supuestamente acceder a teléfonos a dispositivos sin
+
+332
+00:35:50.360 --> 00:35:55.000
+incluso tener el dispositivo físicamente y lo de celebrates porque los celebraban luego cuando
+
+333
+00:35:55.000 --> 00:36:01.280
+lo había conseguido como celebrait es el nombre de la empresa ahora ha comprado otra que se llama
+
+334
+00:36:01.280 --> 00:36:08.080
+corellium por alrededor de 170 millones de dólares vale y estas dos empresas son conocidos para
+
+335
+00:36:08.080 --> 00:36:13.480
+desarrollar este tipo de herramientas que pues vamos a llamar que vamos a decir que las fuerzas de
+
+336
+00:36:13.480 --> 00:36:22.560
+seguridad les les ayuda a acceder a teléfonos protegidos bueno pues esta tecnología era tan
+
+337
+00:36:22.560 --> 00:36:29.000
+avanzada que a pel llegó a intentar comprar esta empresa a comprar corellium vale no le salió
+
+338
+00:36:29.000 --> 00:36:36.160
+del todo bien o no le salió como ellos querían y a pel demandó a corellium por una supuesta
+
+339
+00:36:36.160 --> 00:36:44.200
+infracción de copyright esto se acabó como muchas veces resolviendo fuera de lo que son los
+
+340
+00:36:44.200 --> 00:36:52.040
+tribunales en 2023 no se sabe montante pero quedó así bueno pues uno de los fundadores de corellium
+
+341
+00:36:52.040 --> 00:36:58.920
+Chris weight que siempre ha sido un personaje bastante polémico que incluso pues fue indultado por
+
+342
+00:36:58.920 --> 00:37:04.320
+Donald Trump en 2020 tras haber sido arrestado en los años 2000 aproximadamente por actividad de
+
+343
+00:37:04.320 --> 00:37:10.520
+relacionadas con el spam bueno pues ahora tras esta adquisición weight pasa a ser el director técnico
+
+344
+00:37:10.520 --> 00:37:19.880
+al cteo de celebripe el ceo no no cteo al ceo no cteo al ceo es el director técnico
+
+345
+00:37:19.880 --> 00:37:33.560
+claro esto va a permitir a los gobiernos que se puede acceder de manera remota incluso a teléfonos
+
+346
+00:37:33.560 --> 00:37:45.000
+iphone protegidos es decir que viene a un movimiento vale que va a viva sin ningún tipo de duda y va a
+
+347
+00:37:45.000 --> 00:37:53.240
+generar muchísimo debate sobre lo que es el tema otra vez privacidad seguridad y el tipo de papel que
+
+348
+00:37:53.240 --> 00:38:00.520
+tienen este tipo de herramientas en manos de gobiernos y de las empresas es una noticia que está
+
+349
+00:38:00.520 --> 00:38:10.000
+poco vista me ha parecido interesante que la tuvieramos nosotros como lo veis ya el caballo
+
+350
+00:38:10.000 --> 00:38:16.040
+grande se vuelva a comer a otro caballo tan grande como él y este hace de caballo de troya porque
+
+351
+00:38:16.040 --> 00:38:25.400
+se meten en lo de tu teléfono yo me perdí ante los cteo los feo los celebre y los caballos lo esto
+
+352
+00:38:25.400 --> 00:38:32.000
+en resumen otra vez no van a detrás por detrás en resumen una empresa que ya tenía herramientas
+
+353
+00:38:32.000 --> 00:38:37.520
+para entrar a tu teléfono por si sigo compra otra que tiene una herramienta para poder entrar a tu
+
+354
+00:38:37.520 --> 00:38:47.240
+teléfono a distancia de todo manera te digo otra cosa lo parece que estas cosas yo creo que somos
+
+355
+00:38:47.240 --> 00:38:55.800
+más felices ignorándolas pero yo te digo que lo sé que nuestra fuerza de seguridad del estado ya
+
+356
+00:38:55.800 --> 00:39:06.520
+dispone de esta herramienta es posible yo no tengo que ver que no estaba silenciado es exclusiva también
+
+357
+00:39:06.520 --> 00:39:16.720
+de no sé esa herramienta exactamente cuál es pero yo te digo que tienen herramientas muy interesantes
+
+358
+00:39:18.240 --> 00:39:26.120
+a ver que esto efectivamente que tenga el propósito de entrar en tu teléfono de una manera o de
+
+359
+00:39:26.120 --> 00:39:31.440
+otra con la empresa está fuertes como esta y encima haciendo ese más grandes es verdad que si te
+
+360
+00:39:31.440 --> 00:39:37.280
+puedas a pensar pues lo típico entiendes a mucha gente yo que yo no lo quiero entender a la
+
+361
+00:39:37.280 --> 00:39:43.760
+típica que te pone un espor adrapo en la web cam que ahora mejor soy mucho de vosotros lo que
+
+362
+00:39:43.760 --> 00:39:50.240
+estoy haciendo y efectivamente pues bueno pues es respetable y a alguien que puedan entrar en tu
+
+363
+00:39:50.240 --> 00:39:57.180
+máquina pues puede verte si se lo propone que estas empresas sean más grandes y tengamos que
+
+364
+00:39:57.180 --> 00:40:01.880
+preocuparnos yo simplemente creo que estando en el ecosistema de este tipo aunque también tenga
+
+365
+00:40:01.880 --> 00:40:09.000
+windows creo que espero no ser tan importante para que alguien se meta en equipo o quiera ver lo que
+
+366
+00:40:09.520 --> 00:40:16.180
+haciendo pero como decía David las puertas algunas veces hay algunas vulnerabilidades que pueden
+
+367
+00:40:16.180 --> 00:40:21.520
+aprovechar y que hay que poner pues actualizaciones de por medio y están empresas lo más confiables
+
+368
+00:40:21.520 --> 00:40:27.480
+posibles con la última actualización y confiando en que empezas como Apple Microsoft y el resto
+
+369
+00:40:27.480 --> 00:40:34.000
+están poniendo solidificidas a gente para que la gente esté tranquila para que la población pueda
+
+370
+00:40:34.000 --> 00:40:41.680
+descansar en paz y o no tenga que hacer como David de no pensarlo podemos pensar que tenemos que
+
+371
+00:40:41.680 --> 00:40:47.560
+ser precavidos y que tenemos que poner tener y y actuar con nuestro dispositivo de la mejor manera
+
+372
+00:40:47.560 --> 00:40:56.560
+posible pero también por otro lado que confiar en las empresas como Apple por ejemplo es el mensaje
+
+373
+00:40:56.560 --> 00:41:03.280
+tranquilizador de la noche muy bien muy bien pues esta está bien en salvo
+
+374
+00:41:05.280 --> 00:41:15.520
+perdón yo te vuelvo a decir lo mismo el problema creo que estas herramientas creo que siempre han
+
+375
+00:41:15.520 --> 00:41:24.080
+existido siempre van a existir el problema de vuelvo a decir es que no tengan un acceso que un
+
+376
+00:41:24.080 --> 00:41:29.700
+mendundi como yo no tenga acceso a estas herramientas ese es el tema también no pero
+
+377
+00:41:29.700 --> 00:41:37.960
+que estas herramientas existan creo que son algo necesario el tema es que a mí sí sí dan
+
+378
+00:41:37.960 --> 00:41:47.000
+y sí porque mañana puede haber un indeseable que diga que le cae mal todo el mundo en alcovendas en
+
+379
+00:41:47.980 --> 00:41:55.560
+Sevilla y que valiar la parda entonces por de gracia tenemos que tener un gran hermano entonces
+
+380
+00:41:55.560 --> 00:42:02.360
+el tema está que esta herramienta la tenga a alguien que sea verdaderamente un buen gran hermano
+
+381
+00:42:02.360 --> 00:42:09.160
+decir que a lo mejor en mí no hay nada que se pueda ver interesante pero que en otra persona
+
+382
+00:42:09.160 --> 00:42:14.440
+puede asintentar prever alguna catástrofe como la que está diciendo eso lo entiendo
+
+383
+00:42:14.440 --> 00:42:20.480
+el paso tiene que haber unos indicios y unas investigaciones de los agentes las ahí evidentemente y
+
+384
+00:42:20.480 --> 00:42:29.080
+tienen cuenta que que se supone se supone que el orden y el orden correcto es anti indicios se
+
+385
+00:42:29.080 --> 00:42:37.640
+pide en una orden judicial y se aplica en estas aplicaciones se supone ese es el orden bien lo
+
+386
+00:42:37.640 --> 00:42:44.280
+va a caso práctico y a mí no me importa no me importa porque yo te vuelvo a decir yo en mi
+
+387
+00:42:44.280 --> 00:42:51.400
+teléfono a mí me llaman a la puerta el cualquier fuerza de seguridad al estado y le digo tomo
+
+388
+00:42:51.400 --> 00:42:58.080
+usted mi teléfono y mi nemelado donde usted vea que no tiene que mirarnos miles salvo te quiero
+
+389
+00:42:58.080 --> 00:43:05.840
+decir no hay pero es que es que vivimos hace poco donde ha vivido un otro pecho otro loco que se ha ido
+
+390
+00:43:06.800 --> 00:43:11.200
+todo lo que se puede evitar todo lo que se pueda y yo creo que por ejemplo al reino unido en este
+
+391
+00:43:11.200 --> 00:43:19.960
+caso está siendo demasiado está pasando una línea en cuanto a privacidad en favor de la seguridad
+
+392
+00:43:19.960 --> 00:43:27.360
+traen está perdido a la cabeza en esas cosas pero creo que deberíamos guilar o sea deberíamos
+
+393
+00:43:27.360 --> 00:43:35.080
+tener un uno bueno límite pero nuestra privacidad ya
+
+394
+00:43:36.560 --> 00:43:42.680
+hay que poner la balanza están tenemos teniendo mensajes y saludamos alberto peñar ver Moreno que
+
+395
+00:43:42.680 --> 00:43:49.240
+como la verdad ni tan emocionado de cara a la u wc un saludo figura muchas gracias está
+
+396
+00:43:49.240 --> 00:43:56.320
+diciendo haber dergado trámquilizador no es y luego añadir un dargarín muchas gracias por
+
+397
+00:43:56.320 --> 00:44:01.920
+unirte a la cita y teníamos ganas de verte cierto pero también puede haber alguien en cargo de
+
+398
+00:44:01.920 --> 00:44:08.880
+controlar pero que también sea indeseable yo no lo veo nada claro a esto lo que hice David depende
+
+399
+00:44:08.880 --> 00:44:12.840
+de las manos porque hay muchos intereses como estamos viendo últimamente los últimos años y
+
+400
+00:44:12.840 --> 00:44:20.920
+muchos no sabemos de qué manera acceden a ciertos personas importantes de sean presidentes
+
+401
+00:44:20.920 --> 00:44:30.360
+cargos políticos futbolistas directivos y nos hace mucha no grafici así no nos haremos donde sale
+
+402
+00:44:30.360 --> 00:44:36.920
+todo esto el caso que se filtra y luego al final pues quedan en evidencia y no sé si servirá
+
+403
+00:44:36.920 --> 00:44:42.360
+como prueba o no pero la verdad es que bueno aquí ni nadie dimita ni nadie hace nada pero ahí están las
+
+404
+00:44:42.360 --> 00:44:48.440
+cosas y veremos más adelante si es que les sirve para algo porque esto estas personas que han hecho
+
+405
+00:44:48.440 --> 00:44:54.080
+algo mal no sabemos de qué manera han accedido a sus datos y aquí más trompa es que depende
+
+406
+00:44:54.080 --> 00:44:58.200
+quién tenga la herramienta en cuestión no solamente por tener dinero tienes acceso de tener
+
+407
+00:44:58.200 --> 00:45:04.720
+meterte del teléfono que a ti te de la gana esto es que la gente policía de internet y muchos
+
+408
+00:45:04.720 --> 00:45:11.240
+organismos que lo hagan por evitar catástrofe pero que no lo hagan por divertimiento o cambio de
+
+409
+00:45:11.240 --> 00:45:16.840
+silla en la política por ejemplo es lo más que es lo más fácil que puede pasar verdad
+
+410
+00:45:19.440 --> 00:45:26.200
+o nada yo si queréis pasó la siguiente noticia que tampoco es demasiado buena pero bueno ahí está
+
+411
+00:45:26.200 --> 00:45:35.440
+vamos a dar una noticia de mi bueno no por esperable es menos mala y es que en este caso si
+
+412
+00:45:35.440 --> 00:45:44.040
+margurman de Bloomberg ha dicho que apel intelligence no va a integrar un jemini en la www de c
+
+413
+00:45:44.040 --> 00:45:50.640
+de 2025 es decir a pesar de que apela mantenido conversación el conguel para ofrecer este servicio
+
+414
+00:45:51.360 --> 00:46:00.000
+como alternativa a chat gpt de momento esto no entra en sus planes y no es por un motivo técnico si
+
+415
+00:46:00.000 --> 00:46:05.880
+no más bien estratégico me explico en estos momentos el acuerdo actual entre google y apple sobre
+
+416
+00:46:05.880 --> 00:46:11.400
+el buscador predeterminado está en el centro de una investigación como sabéis en el
+
+417
+00:46:11.400 --> 00:46:17.720
+departamento de justicia de Estados Unidos e incluir ahora mismo un nuevo acuerdo de peso como
+
+418
+00:46:17.720 --> 00:46:26.200
+podría ser incluir en jemini esa extensión a favor de chat gpt o detener las dos pues podría
+
+419
+00:46:26.200 --> 00:46:31.080
+tener aún más presión sobre ambas compañías y parece ser que de momento lo van a dejar para
+
+420
+00:46:31.080 --> 00:46:39.280
+otro ratito maricarme por lo tanto y de momento pues chat gpt seguirá siendo la única ya de terceros
+
+421
+00:46:39.280 --> 00:46:44.720
+que integrará de oficial ecosistema de apel intelligence o sea que si esperamos novedades sobre
+
+422
+00:46:44.720 --> 00:46:58.040
+esto en esta www de c lo vamos a tener complicado parece ser eso sí se espera que se abra esos
+
+423
+00:46:58.040 --> 00:47:03.680
+modelos de inteligencia artificial a desarrolladores y potenciar funciones como la traducción en todo
+
+424
+00:47:03.680 --> 00:47:12.900
+el sistema o atajos mucho más inteligentes a través de lo que son chat gpt a que no las
+
+425
+00:47:12.900 --> 00:47:19.460
+esperabais esto están lo habéis visto venir el minuto de silencio
+
+426
+00:47:21.460 --> 00:47:27.460
+nada muy triste muy triste yo quería ver muchas extensiones y ver cómo apel iba yo lo más la
+
+427
+00:47:27.460 --> 00:47:31.300
+expectación mayor que tenía con las extensiones es saber cómo la van a minister a la pés y van a
+
+428
+00:47:31.300 --> 00:47:36.900
+trabajar de forma conjunta y van a trabajar de forma predefinida era una de las partes que querías
+
+429
+00:47:36.900 --> 00:47:44.420
+saber de la web de vc que aparentemente según guberman pues no vamos a ver trimentristece porque creo
+
+430
+00:47:44.420 --> 00:47:51.140
+que es una cosa muy interesante que que tiene solamente apel o que yo conozco que solamente
+
+431
+00:47:51.140 --> 00:47:57.140
+le obtiene apel y creo que esto lo ha pensado bastante bien porque lógicamente con lo que
+
+432
+00:47:57.140 --> 00:48:03.100
+tenemos de apel interi y en sí con la privacidad apel hace por h por b que no pueda servir de
+
+433
+00:48:03.100 --> 00:48:09.100
+ella misma para darte la respuesta y que lo puedan hacer las mejores interijefes artificiales del
+
+434
+00:48:09.100 --> 00:48:16.860
+planeta que entre ellos está open a y con xgpt y google con jiminay pues mientras te es saber que mi
+
+435
+00:48:16.860 --> 00:48:26.300
+teléfono pues no lo tengo no me estoy la grana se entendido esto lo dice guberman esto lo dice guberman
+
+436
+00:48:26.300 --> 00:48:34.540
+si no lo dices un cualquiera la dice guberman me cuesta mi creerlo y de hecho tanto como que no me lo
+
+437
+00:48:34.540 --> 00:48:43.300
+crea lo jala pues en la verdad digo por qué yo creo que guberman ha oído campanas pero no sabe bien
+
+438
+00:48:43.300 --> 00:48:52.780
+de dónde vienen y te explico mi resonamiento había de hoy que apelé a no obligado a abrir todas las
+
+439
+00:48:52.780 --> 00:49:00.940
+ventanas le obligan a abrir el apel estor le obligan a abrir los navegadores le obligan a abrir tu
+
+440
+00:49:00.940 --> 00:49:10.020
+aplicación pre determinada y ahora no o sea lo que va a tratar jiminay en montar el pollo en buscarle
+
+441
+00:49:10.020 --> 00:49:17.380
+las coquillas no tiene sentido ninguno a pero simplemente elige tuía y la lige puto ya está por
+
+442
+00:49:17.380 --> 00:49:23.740
+eso me extraña me parecería vivir una torpeza por parte de apel una torpeza porque porque no puedo
+
+443
+00:49:23.740 --> 00:49:30.060
+elegir una una ya por qué chage pptc y jiminino bueno final son acuerdos de extensión de David que
+
+444
+00:49:30.060 --> 00:49:34.820
+tienen que ponerse de acuerdo la de la manera que van a trabajar apel con google en tener esa
+
+445
+00:49:34.820 --> 00:49:43.300
+en tener esa inteligencia artificial como extensión en apel inteligencia y quizá sí pero yo puedo
+
+446
+00:49:43.300 --> 00:49:48.940
+elegir perdóname yo puedo elegir el producto de música puedo elegir navegador pero no puedo elegir ya
+
+447
+00:49:49.740 --> 00:49:56.420
+la vas a poder elegir había yo el acuerdo está con no el penay pero no está con google o hay un
+
+448
+00:49:56.420 --> 00:50:01.220
+litigio o algo que le frena tenerlo en esta wwwc por ahora
+
+449
+00:50:02.980 --> 00:50:08.620
+es esto lo que está diciendo margurman yo también quiero que se equivoque porque a ver esto no es
+
+450
+00:50:08.620 --> 00:50:16.820
+perjudica podemos tener mucho mejor respuestas en nuestro sitio en el día ha habido una
+
+451
+00:50:16.820 --> 00:50:25.460
+con comentario muy bueno de creo que ha sido no lo veo se ha ido alberto alberto peñal ver
+
+452
+00:50:25.460 --> 00:50:34.500
+así que le ha dicho algo treque ojo me ha dicho treque que lo de hay es 26 no es diseño de vidrio
+
+453
+00:50:34.500 --> 00:50:41.820
+sino diseño de humo o sea no es moque de sign y me ha hecho mucha no es clas de
+
+454
+00:50:41.820 --> 00:50:47.100
+sign sino es moque de sign yo le he contestado que el esmoque de sign es poco traslucido que no
+
+455
+00:50:47.100 --> 00:50:54.700
+puede ser bueno a ver a mi también gustaría poder escoger o incluso compatibilizar porque hay
+
+456
+00:50:54.700 --> 00:51:00.180
+ciertas cosas que llemináis hace mejor que el chat gbt y al revés o algo como perplexity hace
+
+457
+00:51:00.180 --> 00:51:06.300
+cosas que también hace mejor que otras ya y así tantas ya es como puede haber en el en el mercado
+
+458
+00:51:06.300 --> 00:51:14.180
+al final se tienen que dar varios cosas tienen que construir varias cosas a la vez que a pelqueera que
+
+459
+00:51:14.180 --> 00:51:18.260
+la otra compañía quiera que lleguen más acuerdo económico de quién tiene que pagar aquí para
+
+460
+00:51:18.260 --> 00:51:27.460
+tener servicio de cuánto tiene que ser ese montante la razón por la queda urman no posible acuerdo y
+
+461
+00:51:27.460 --> 00:51:34.340
+por eso no lo vemos en la en la wwwdc de este año me parece bastante lógico o sea lo veo con
+
+462
+00:51:34.340 --> 00:51:39.900
+ps y cabeza lo veo con sentido el hecho de que hoy estamos siendo muchos problemas por ese
+
+463
+00:51:39.900 --> 00:51:45.860
+acuerdo que tenemos tu y yo de tener a Google como buscador predeterminado que me dan una pasta y
+
+464
+00:51:45.860 --> 00:51:52.180
+a Google todavía ganará más porque si no no pagaría la millonada que le paga quizá me
+
+465
+00:51:52.180 --> 00:52:00.540
+tendré más presión para obtener más herramientas para que el departamento de justicia antimonoporido
+
+466
+00:52:00.540 --> 00:52:05.500
+los Estados Unidos tenga más herramientas para poder juzgarles y decirle pés ves que encima
+
+467
+00:52:05.500 --> 00:52:13.180
+ahora vas y haces esto nuevo y peor que la anterior bueno quizá quieren ver calmar las aguas un
+
+468
+00:52:13.180 --> 00:52:18.940
+poquito ver hacia donde va esa investigación a ver qué determina que es intensidad que es
+
+469
+00:52:18.940 --> 00:52:26.500
+intensiada y a partir de aquí puesto más decisiones cualquier caso hay muchas masías por
+
+470
+00:52:26.500 --> 00:52:30.940
+suerte podemos utilizar la gemina y como aplicación no ha integrado dentro de este operativo por supuesto
+
+471
+00:52:30.940 --> 00:52:39.300
+como tantas otras como podemos utilizar agrocua perplexity o adipsic pero bueno sí es que actúan
+
+472
+00:52:39.300 --> 00:52:42.940
+de manera diferente de quedarse cuenta de que apel cuando tienes esta cuerda con Open
+
+473
+00:52:42.940 --> 00:52:52.420
+ahí que que le ha pagado un dinero recordamos que no es lo mismo utilizar la aplicación de Open
+
+474
+00:52:52.420 --> 00:52:59.820
+Eye de XGPT en tu dispositivo que tiene la extensión puesta que quiere decir con esto que aunque nos
+
+475
+00:52:59.820 --> 00:53:07.420
+de aunque ya nos den igual nuestros datos apel que si mira por nosotros que éramos o no que éramos
+
+476
+00:53:07.420 --> 00:53:14.340
+porque le sale de donde le sale a ellos porque su empresa dicen que no hay ningún tipo de envío ni
+
+477
+00:53:14.340 --> 00:53:22.180
+se guardan ningún tipo de información en ningún sitio y lo asegura y por eso firma se acorda y
+
+478
+00:53:22.180 --> 00:53:27.180
+por eso paga una millonada entonces lo que yo no entiendo es cómo vas a ir una distensión de
+
+479
+00:53:27.180 --> 00:53:33.180
+Gemini y le va a interesar darse la pena es que apel va a pagar para que esto sea así no es que no es
+
+480
+00:53:33.180 --> 00:53:39.420
+como el buscador el buscador es diferente o sea perdón el nave cuando ponemos a Safari y edamos a
+
+481
+00:53:39.420 --> 00:53:46.940
+que a buscador y elegimos Google Google si sabe cosas nuestras de lo de la trazabilidad de los datos en el
+
+482
+00:53:46.940 --> 00:53:52.060
+caso que se lo consintamos o de alguna manera alguna trazabilidad se tiene en el caso de esta
+
+483
+00:53:52.060 --> 00:53:58.540
+interés de artificial integrada de no pela inteligencio en principio los datos aunque viajen están
+
+484
+00:53:58.540 --> 00:54:06.540
+asegurados por eso está dentro de la inteligencio sino no estaría de hecho no guarda el contexto no
+
+485
+00:54:06.540 --> 00:54:13.620
+te guarda la información de que eres tú ni de lo que le preguntaste ayer es siempre desde cero
+
+486
+00:54:13.620 --> 00:54:23.100
+porque no guarda nada en memoria no sabe quién eres y esto es lo importante para apel para muchos
+
+487
+00:54:23.100 --> 00:54:27.860
+no lo será pero es la empresa de apel y en los productos que tenemos y como he dicho la puerta
+
+488
+00:54:27.860 --> 00:54:29.860
+está abierta para que sabe a que quiera y que entre que quiera
+
+489
+00:54:35.300 --> 00:54:43.540
+sí sí sí sí sí sí entre yo y emini y emini va a entrar no sé que me apuerta será claro será
+
+490
+00:54:43.540 --> 00:54:48.700
+por cuando entre será por que apel está ahí dejándose bien los dólares
+
+491
+00:54:48.700 --> 00:54:57.980
+a Google en mi caso yo creo que apel es el que tiene que pagarlo porque es el que quiere
+
+492
+00:54:57.980 --> 00:55:04.460
+integrarlo como extensión con esas condiciones pero no lo sé qué interés puede tener Google de tener
+
+493
+00:55:04.460 --> 00:55:10.220
+la extensión en apel y entre ellas me diría que informan aún más para saber de dónde
+
+494
+00:55:10.220 --> 00:55:19.620
+gana pues yo creo que es un ejemplo similar este en el Google en el iPhone no sí pero en el
+
+495
+00:55:19.620 --> 00:55:27.860
+buscador las interacciones repito si pueden rastrearse o tener información de cookies con esto en
+
+496
+00:55:27.860 --> 00:55:31.020
+principio no lo tiene es no lo va a tener
+
+497
+00:55:32.940 --> 00:55:37.620
+que Google no va a saber lo que tú le pides a llemini
+
+498
+00:55:38.220 --> 00:55:45.260
+esto también es como por ejemplo que las aplicaciones están de cabeza con el permitir no rastrear el que no
+
+499
+00:55:45.260 --> 00:55:54.860
+rastre la aplicación y esto tiene similitud con este tipo de de manera que tiene de ver esto
+
+500
+00:55:54.860 --> 00:56:00.860
+apel de que no se vea nada de lo que no tienes que ver y es una obsesión que tiene esta marca para
+
+501
+00:56:00.860 --> 00:56:07.140
+bien o para mal bueno ese es un punto diferencial lo que tiene con la competencia es quizá el punto
+
+502
+00:56:07.140 --> 00:56:14.540
+más más diferencial que tiene con la competencia de hecho es uno del más fuerte sí sí claro si
+
+503
+00:56:14.540 --> 00:56:21.140
+dejando apostar por ello se vuelven como los demás al final claro al final efectivamente que hay que
+
+504
+00:56:21.140 --> 00:56:26.740
+les penaliza muchísimo y que hace que crezca menos también es que crece de una manera diferente
+
+505
+00:56:26.740 --> 00:56:32.980
+es que es diferente vale sí sí bueno pues se ha dejado aclarar las posturas
+
+506
+00:56:32.980 --> 00:56:39.100
+marcos dice que ojo que una cosa es que no se en un cien junio y otra es que no lleguense
+
+507
+00:56:39.100 --> 00:56:47.580
+tiembre puede ser que en la www del no en un cien cosas que no tienen asebradas legalmente
+
+508
+00:56:47.580 --> 00:56:54.500
+sí bueno marco te quiero entender y todo el razón pero la apel de ahora no va a perder la
+
+509
+00:56:54.500 --> 00:57:02.340
+oportunidad de anunciar algo que no sabe cuando va a tener seguro sí que le da igual no
+
+510
+00:57:02.340 --> 00:57:07.100
+pero ahora quieren tener un poco más de credibilidad y a lo mejor etan un poco más en el
+
+511
+00:57:07.100 --> 00:57:15.460
+te dicen ex automónex spring es spring y punto también decían que parte de lo del asistente
+
+512
+00:57:15.460 --> 00:57:22.940
+del proyecto mulberry han de more no dicen que también que va a estar en el 26 pero que va a ser
+
+513
+00:57:22.940 --> 00:57:30.780
+para para primavera o sea que no lo vamos a tener en el comienzo el asistente de médico creo
+
+514
+00:57:30.780 --> 00:57:37.460
+a ver que están diciendo más si preguntas a Gemini google sabrá todo porque Gemini no está en el
+
+515
+00:57:37.460 --> 00:57:42.260
+iphone y esto es lo que hoy se me ha ido a la televisión me ha ido el monitor y esto es
+
+516
+00:57:42.260 --> 00:57:49.700
+lo que tiene no tener ninguna idea de gente depender de todos estoy a medias de acuerdo con el verto
+
+517
+00:57:49.700 --> 00:57:56.180
+digo a medias porque apel evidentemente no tiene una inteligencia artificial no tiene un lenguaje
+
+518
+00:57:56.180 --> 00:58:06.940
+como el que tiene google lo que tiene open a y pero ese momento no lo quiere tener supongo que en
+
+519
+00:58:06.940 --> 00:58:14.180
+un futuro más cercano que que tarde lo lo tendrá de hecho ya se habla de que está trabajando en el
+
+520
+00:58:15.140 --> 00:58:19.020
+lm pero a día de hoy está trabajando con terceros como ha trabajado toda la vida desde que la
+
+521
+00:58:19.020 --> 00:58:24.180
+iphone es iphone tampoco nos vamos a rasgar las vestiguras ahora y le hemos utilizado todos y
+
+522
+00:58:24.180 --> 00:58:30.660
+creo que tampoco ha pasado nada y cuando han salido herramientas nativas propias de apel pues hay que
+
+523
+00:58:30.660 --> 00:58:36.740
+nadie decidió seguir utilizando las que ya tenía antes hay quien ha decidido cambiar y utilizar las
+
+524
+00:58:36.740 --> 00:58:43.060
+nativas por parte de apel así que lo importante aquí es que te dejen es que sobre todo escoger y yo
+
+525
+00:58:43.060 --> 00:58:48.740
+creo que es mejor tener dos opciones que una y lógicamente es mejor tener una que ninguna a partir
+
+526
+00:58:48.740 --> 00:58:56.020
+de ahí cada uno que saque sus propias conclusiones pero bueno que eres de dir alguna cosa
+
+527
+00:58:56.020 --> 00:59:01.620
+más o pasamos ya que estamos dentro de la hora de los unicornios no bueno podríamos hacer pues
+
+528
+00:59:01.620 --> 00:59:06.020
+si como vamos a tener en cuesta ya habrá que tal esto también es una buena pregunta pues tirarse
+
+529
+00:59:06.020 --> 00:59:12.060
+algún tipo de triples sobre lo que vamos a tener o que estamos equivocados en las predicciones sería
+
+530
+00:59:12.060 --> 00:59:17.820
+un enfoque interesante para antes de la web de web de ferbar que la la caducidad es del fin de
+
+531
+00:59:17.820 --> 00:59:24.700
+semana o sea desde que publicamos en la encuesta hasta que lógicamente luego nos reiremos mucho con
+
+532
+00:59:24.700 --> 00:59:31.020
+las resultados una vez finalice la web de web de fer bueno de hecho nosotros es de más danas
+
+533
+00:59:31.020 --> 00:59:36.380
+enfrentadas hemos hecho un pequeño juez y todo que no es el más original del mundo pero sí que creo
+
+534
+00:59:36.380 --> 00:59:41.580
+que es la prima vez que lo vamos a hacer de esta manera que es que hemos hecho un pequeño vingo
+
+535
+00:59:41.580 --> 00:59:50.300
+verdad un pequeño cartoncito que los usuarios para entienden desde hace un ratito en en nuestro grupo
+
+536
+00:59:50.300 --> 00:59:58.820
+de telegram y comparte en los que no son sí sí sí compártelo si quieres vale que hemos hecho
+
+537
+00:59:58.820 --> 01:00:05.380
+unas cuantas respuestas para ir tachando si esto ocurre dentro de la web de c
+
+538
+01:00:06.380 --> 01:00:14.300
+si me permitís las leo así rápido venga anunción esperado dejar guardo de software un one more
+
+539
+01:00:14.300 --> 01:00:21.540
+thing sería espectacular tener un buen morso y sí sí supuesta hay es 26 re diseño importante o
+
+540
+01:00:21.540 --> 01:00:27.460
+saber si esto es cierto o no filtración predia confirmada nuevas funciones para airpods como
+
+541
+01:00:27.460 --> 01:00:33.620
+hemos venido diciendo le manzanas informadas de esta semana está que le he puesto pensando en
+
+542
+01:00:33.620 --> 01:00:42.980
+ti daní nuestro mejor producto eber que salga a teamcook a la escenario sonriendo
+
+543
+01:00:47.300 --> 01:00:54.820
+esa frase de Phil shifters que tanto le gusta decir el it ya es war es war o es decir
+
+544
+01:00:54.820 --> 01:01:02.500
+sí le dice no sí le sí simplemente funciona vale el como muy bien estamos diciendo ahora
+
+545
+01:01:02.500 --> 01:01:10.940
+we care deeply about privacy o sea nosotros cuidamos mucho lo que es la privacidad y cosas que
+
+546
+01:01:10.940 --> 01:01:18.020
+ya se está echando pero bueno vale y hay que hacer el vingo hay que hacer el vingo y publicarlo
+
+547
+01:01:18.020 --> 01:01:23.460
+antes de que salga la aquí no tientón entonces oye a partir de aquí para que me buscan de rápido en que me
+
+548
+01:01:23.460 --> 01:01:27.220
+gusta mucho dicho que iba a salir rápido siempre claro me las interrupiéndole ovelin
+
+549
+01:01:28.420 --> 01:01:34.980
+vea nueva maquestudio mac pro we sing you are going to love it vamos a ser pensamos que lo vas a amar
+
+550
+01:01:34.980 --> 01:01:44.500
+el nuevo app el display city con ia generativa e alberto esto no va a pasar cambios en la aplicación de
+
+551
+01:01:44.500 --> 01:01:51.180
+mensajes o jala mejoras en apple maps necesarias anuncio de funciones de inteligencia artificial en
+
+552
+01:01:51.180 --> 01:01:59.420
+míos bueno referencia a visión prod 2 y el otro riñón de de dany y por último estadísticas como
+
+553
+01:01:59.420 --> 01:02:05.020
+lo puede ser de la manera de la app store seguro que está caído y el pivino magnificita y
+
+554
+01:02:05.020 --> 01:02:10.780
+vacional de desarrolladores así está me les ha estado perdón vídeo y motocinal motivacional perdón
+
+555
+01:02:10.780 --> 01:02:15.180
+de desarrolladores e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e
+
+556
+01:02:15.940 --> 01:02:23.800
+e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e y e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e processor
+
+557
+01:02:23.800 --> 01:02:27.480
+me te lo que cien a cosa matronpa é esto se te ocurre de ti solo porque é esto es porque é
+
+558
+01:02:27.480 --> 01:02:31.900
+se por fin se te ha pegado una cosa mía a y matronpa é esto es una cosa en interesa y esto
+
+559
+01:02:31.900 --> 01:02:36.360
+es la corrida visolo a pesar de que alguien me ha hecho la feina no es eso, no es eso.
+
+560
+01:02:36.360 --> 01:02:41.960
+Ah, me pienso que er siempre me queso porque cada estépe hace más a treque y ya está me digusta mucho porque cada vez
+
+561
+01:02:41.960 --> 01:02:45.160
+te vuelve más perro y no haces absolutamente nada, pero ¿qué hace esto?
+
+562
+01:02:45.160 --> 01:02:47.440
+Lo que hay que escuchar es escuchar la familia.
+
+563
+01:02:47.440 --> 01:02:52.360
+El brillante, que efectivamente, que esto es una cosa de marzana se enfrentadas y de
+
+564
+01:02:52.360 --> 01:02:57.120
+matromba en pura esencia, esto ahora mismo es, en la auténtica salud y bienestar,
+
+565
+01:02:57.120 --> 01:02:59.400
+no lo acabo de hacer, no lo ha vuelto a hacer, no matromba.
+
+566
+01:02:59.400 --> 01:03:07.160
+Bueno, el malero que os guste, insisto el que sea usuario Brian, me puede jugar, ya lo saben,
+
+567
+01:03:07.160 --> 01:03:15.080
+ellos tienen oportunidad doble, pueden presentar dos cartones, tachaito y que nos lo
+
+568
+01:03:15.080 --> 01:03:20.400
+hagan saber y los demás, pues que jueguen en su casa y a ver qué han adivinado.
+
+569
+01:03:20.400 --> 01:03:25.560
+Hay idea que acaba de dar marcos, que la aplicación de la pertivig que metamos el vingo
+
+570
+01:03:25.560 --> 01:03:31.360
+para que podamos jugarlo en directo, ya las dafena, ya no puede dormir, ahora danista
+
+571
+01:03:31.360 --> 01:03:32.360
+que lo implementa.
+
+572
+01:03:32.360 --> 01:03:33.360
+Padre, mira qué maravillamos.
+
+573
+01:03:33.360 --> 01:03:38.920
+Yo iría, yo rizaría el rizo y metería ese cartón también en la pantalla de la
+
+574
+01:03:38.920 --> 01:03:39.920
+peruwatch.
+
+575
+01:03:39.920 --> 01:03:42.920
+Sabes que sí, sabes que soy capaz de hacerlo, pero no lo voy a decir.
+
+576
+01:03:42.920 --> 01:03:52.280
+Tu juecha me cubata, a ver, antes de que acabe el programa puede ser Dani, no, pero con
+
+577
+01:03:52.280 --> 01:03:57.320
+estas cosas al final, siempre los puntos de motivación están para poder tener cosas tan
+
+578
+01:03:57.320 --> 01:04:03.000
+interesantes como la que más trampa a dislumbrado hoy.
+
+579
+01:04:03.000 --> 01:04:09.920
+Este mes, Marco, agradecido, mico, no digo más, vamos a pasar a lo que decíamos antes,
+
+580
+01:04:09.920 --> 01:04:10.920
+¿vale?
+
+581
+01:04:10.920 --> 01:04:18.920
+Hora de los unicornios, hemos pasado a las doce de la noche, ¿cuáles vuestro deseo
+
+582
+01:04:18.920 --> 01:04:19.920
+húmedo?
+
+583
+01:04:19.920 --> 01:04:24.200
+El más húmedo para esta doble húmedo húmedo.
+
+584
+01:04:24.200 --> 01:04:30.840
+El más o sea sin barreras, sin filtros, sin filtros, sin filtros, es plícito.
+
+585
+01:04:30.840 --> 01:04:33.080
+David, por si coincidimos en lo mismo.
+
+586
+01:04:33.080 --> 01:04:36.600
+Yo quiero ir a un poco con pantalla.
+
+587
+01:04:36.600 --> 01:04:38.800
+¿Qué buena es, eh?
+
+588
+01:04:38.800 --> 01:04:39.800
+Ufff.
+
+589
+01:04:39.800 --> 01:04:40.800
+¿Qué buena?
+
+590
+01:04:40.800 --> 01:04:41.800
+Venga.
+
+591
+01:04:41.800 --> 01:04:49.840
+Yo voy más lejos y veo tu apuesta, esta falta de fi, veo tu apuesta.
+
+592
+01:04:49.840 --> 01:04:56.120
+Voy más lejos, lo que hice David tiene mucho más sentido y es hasta probable, pero
+
+593
+01:04:56.120 --> 01:04:59.120
+lo que yo voy a decir es totalmente improbable.
+
+594
+01:04:59.120 --> 01:05:04.400
+O sea, yo quiero que que se inviten a la doble húmedo húmedo húmedo ese.
+
+595
+01:05:04.400 --> 01:05:07.520
+Es eso, todo igual, igual de improbable que esa.
+
+596
+01:05:07.520 --> 01:05:14.160
+Yo quiero que que presenten el como del proyecto Orion de Meta, que lo tenga y Apple y
+
+597
+01:05:14.160 --> 01:05:15.840
+que el one more fin sea ese.
+
+598
+01:05:15.840 --> 01:05:19.800
+Eso sería para mí el mayor, vamos.
+
+599
+01:05:19.800 --> 01:05:22.840
+Oye, voy corriendo, voy corriendo a Cupertino.
+
+600
+01:05:22.840 --> 01:05:28.440
+Ojo una dirección, yo cojo una dirección y voy directamente para allá, pero sin
+
+601
+01:05:28.440 --> 01:05:33.040
+parámesa yo y como Forrest Gamm, cojo la mochina y salgo directamente para allá.
+
+602
+01:05:33.040 --> 01:05:37.600
+Solo me imagino y de verdad que pagaría por estar en esa conversación, ¿qué le
+
+603
+01:05:37.600 --> 01:05:39.960
+dices a Patrick cuando estés en Cupertino?
+
+604
+01:05:39.960 --> 01:05:43.040
+No, que me desvía o que encercaría.
+
+605
+01:05:43.040 --> 01:05:49.160
+Tengo una misión, es como cuando rentele da 20 duros, toma franco y compro un helado,
+
+606
+01:05:49.160 --> 01:05:55.800
+pues yo hago lo mismo, pero viviciones y para allá, no existe nada más que ese producto
+
+607
+01:05:55.800 --> 01:06:01.200
+en ese momento y en ese lugar y yo tengo que ir hacia la luz y la luz es esa gafa.
+
+608
+01:06:01.200 --> 01:06:02.200
+La gafa.
+
+609
+01:06:02.200 --> 01:06:09.720
+El señoría, pues es mi sueño, pero no húmedo eso ya es, vamos, mi cuarto hijo, el one more
+
+610
+01:06:09.720 --> 01:06:14.040
+sin estatua, me lo tatuó, pero vamos, pero en cada pierna y en cada mano y en igual
+
+611
+01:06:14.040 --> 01:06:19.800
+a mi en todos los lados, o sea, es que no he sabido arriba y hoy no he tenido tiempo
+
+612
+01:06:19.800 --> 01:06:22.040
+de hacerse el chintónica.
+
+613
+01:06:22.040 --> 01:06:23.040
+Perfecto.
+
+614
+01:06:23.040 --> 01:06:30.600
+Ah, pues voy a hacer un piso de con dos mingos, te viene, me voy, estamos en un patro
+
+615
+01:06:30.600 --> 01:06:32.400
+que no ha hecho en el camino.
+
+616
+01:06:32.400 --> 01:06:39.440
+Oye, recordó que a per presentó la visión pro en esta conferencia.
+
+617
+01:06:39.440 --> 01:06:42.160
+Hace dos años, vale.
+
+618
+01:06:42.160 --> 01:06:51.840
+Venga, yo antes de decir el mío quiero recordar a la gente que él lunes a las 18-30 hora
+
+619
+01:06:51.840 --> 01:06:57.240
+peninsular uno a hora antes en canarias, que si no me llaman la atención, tendréis la
+
+620
+01:06:57.240 --> 01:07:01.800
+oportunidad de vivir con nosotros en directo.
+
+621
+01:07:01.800 --> 01:07:09.280
+La presentación de Apple, la doble, doble, dice, 2025, si así lo deseáis y si no
+
+622
+01:07:09.280 --> 01:07:14.280
+podéis vosotros, compartirlo con vosotros amigos, hermanos, cuñados, sobre todo con
+
+623
+01:07:14.280 --> 01:07:20.080
+los cuñados, no gustan los cuñados, las cuñadas, las cuñadas también, las cuñadas
+
+624
+01:07:20.080 --> 01:07:21.080
+a ver.
+
+625
+01:07:21.080 --> 01:07:31.680
+Venga, pues yo digo el mío, yo cojo la puesta y la doble y digo que dos pantallas.
+
+626
+01:07:31.680 --> 01:07:35.560
+Es como de los de Jompo con pantalla, uno más pequeño que otro, no es Roma, esta
+
+627
+01:07:35.560 --> 01:07:36.560
+Roma.
+
+628
+01:07:36.560 --> 01:07:41.160
+Mira, yo mi sueño húmedo y esto lo llevo diciendo desde hace mucho tiempo, quiero que por
+
+629
+01:07:41.160 --> 01:07:49.480
+favor hay misach, me marque, hay que, hay misach, hay llegas, hay llegas, hay mi mensaje
+
+630
+01:07:49.480 --> 01:07:55.800
+para lo colegas, mensaje para lo colegas, me marque el final de una conversación cuando
+
+631
+01:07:55.800 --> 01:07:56.800
+la dejas.
+
+632
+01:07:56.800 --> 01:07:58.720
+Ah, no tiene que ser tan complicado.
+
+633
+01:07:58.720 --> 01:08:06.280
+Bueno, bueno, que humilde, que humilde, mi vetición a Apple, por Dios, no están
+
+634
+01:08:06.280 --> 01:08:07.280
+mirando.
+
+635
+01:08:07.280 --> 01:08:11.440
+Serio, yo sé que has pedido, yo sé que has pedido algo en un imposible, no, eso a Apple
+
+636
+01:08:11.440 --> 01:08:15.880
+quizá lo haga, porque dicen que van a llegar las encuestas y más cosas y copiamos.
+
+637
+01:08:15.880 --> 01:08:16.880
+Eso de hecho.
+
+638
+01:08:16.880 --> 01:08:21.880
+Yo quiero ponerlo, no quiero ponerlo, pero si si es verdad que van a llegar un par de
+
+639
+01:08:21.880 --> 01:08:26.240
+cositas inspiradas en WhatsApp si no he leído mal el titular.
+
+640
+01:08:26.240 --> 01:08:30.400
+Así que, oye, mira, bienvenido, sea.
+
+641
+01:08:30.400 --> 01:08:34.640
+Pasamos si me permitís porque esta semana José Luis que no está aquí porque no ha podido
+
+642
+01:08:34.640 --> 01:08:37.320
+venir, no ha hecho su feena.
+
+643
+01:08:37.320 --> 01:08:40.640
+Ojo, ojo, ojo, no ha hecho encuesta.
+
+644
+01:08:40.640 --> 01:08:41.640
+Esto está muy mal eh.
+
+645
+01:08:41.640 --> 01:08:44.120
+Muy mal, ahora que no está para defenderse.
+
+646
+01:08:44.120 --> 01:08:45.120
+Ahora que.
+
+647
+01:08:45.120 --> 01:08:52.040
+Señor MacLean malamente tra, tra, tra, tra, tra, bueno, pasan a, ya tendremos encuesta
+
+648
+01:08:52.040 --> 01:08:54.680
+de esta semana, ya la pensaremos y ya la colgaremos.
+
+649
+01:08:54.680 --> 01:08:55.680
+Ya, ya, ya.
+
+650
+01:08:55.680 --> 01:08:57.680
+Vamos a las noticias.
+
+651
+01:08:57.680 --> 01:09:01.280
+Vamos a las noticias rápidas, creo que alguien, pero en segundo, en segundo.
+
+652
+01:09:01.280 --> 01:09:02.280
+Dime.
+
+653
+01:09:02.280 --> 01:09:07.680
+Que tú has dicho que quieres que la gente, eh, puede habernos, ¿no?
+
+654
+01:09:07.680 --> 01:09:08.680
+¿O qué?
+
+655
+01:09:08.680 --> 01:09:09.680
+¿No?
+
+656
+01:09:09.680 --> 01:09:10.680
+Que hay gente de veros que no veo.
+
+657
+01:09:11.240 --> 01:09:12.240
+Oye, claramente.
+
+658
+01:09:12.240 --> 01:09:15.240
+Una y mejor que verlo con un vídeo de 17 segundos.
+
+659
+01:09:15.240 --> 01:09:16.240
+Es por Dios.
+
+660
+01:09:16.240 --> 01:09:17.240
+Nada más.
+
+661
+01:09:17.240 --> 01:09:18.240
+El fin.
+
+662
+01:09:18.240 --> 01:09:26.360
+Puedo abrir el 2D en 2025, el 9 de junio, en Youtube, live, en directo, como están las
+
+663
+01:09:26.360 --> 01:09:35.880
+enfrentadas en flick, flick, nos vemos en directo, están las enfrentadas y lo tenemos.
+
+664
+01:09:35.880 --> 01:09:37.880
+Lo tenemos familia, lo tenemos.
+
+665
+01:09:38.400 --> 01:09:41.440
+Supresa el vídeo de las curras, de las curras.
+
+666
+01:09:41.440 --> 01:09:44.440
+No ha sido prístila, yo he puesto la voz ahora que improvisara, nada más.
+
+667
+01:09:44.440 --> 01:09:48.440
+Ah, pues, pues, pues, prístila, que por decir que no ha podido venir hoy tampoco con nosotros,
+
+668
+01:09:48.440 --> 01:09:49.440
+pero ella ha hecho la fina.
+
+669
+01:09:49.440 --> 01:09:50.440
+Ah, sí.
+
+670
+01:09:50.440 --> 01:09:51.440
+Ah, sí.
+
+671
+01:09:51.440 --> 01:09:55.480
+Apreocupando alba que si son en Youtube, eh, también en Twitch, pero en Youtube.
+
+672
+01:09:55.480 --> 01:09:56.680
+Bien en Twitch, bien en Twitch.
+
+673
+01:09:56.680 --> 01:09:57.680
+Bien en Twitch.
+
+674
+01:09:58.680 --> 01:10:02.720
+Bien, pues la primera noticia rápida, y creo que para que había uno de los interesados,
+
+675
+01:10:02.720 --> 01:10:06.600
+que tiene que ver con la Nintendo Switch y Apple, no, me acuerdo que tenía que ser
+
+676
+01:10:07.120 --> 01:10:14.240
+que era quien era quien era quien era quien era, eh, bueno, no sé, a ver, delgado, creo que era o, bueno,
+
+677
+01:10:14.240 --> 01:10:15.240
+de igual.
+
+678
+01:10:15.240 --> 01:10:20.400
+No ha comprado un mingo espejo yo en el mingo espejo, mingo espejo, eso es, pues, ¿qué sepáis que?
+
+679
+01:10:22.400 --> 01:10:26.480
+Se el iPhone sería como webcam para la Nintendo Switch 2.
+
+680
+01:10:26.480 --> 01:10:34.080
+Gracias a un sencillo adaptador de HDMI a USB-C, es decir, es posible usar tu iPhone como cámara para las
+
+681
+01:10:34.080 --> 01:10:41.000
+videos llamadas en la Switch 2, a través de una de esta nueva función, el Game Chat, eh, y se
+
+682
+01:10:41.000 --> 01:10:46.360
+dice que la calidad es incluso mayor que con la cámara, oficial, de Nintendo.
+
+683
+01:10:46.360 --> 01:10:54.200
+Darle las gracias a quien haya hecho este descubrimiento, no he sido yo, pero, eh, me hago
+
+684
+01:10:54.200 --> 01:10:58.560
+eco del, eso sí, sale en Macroom, os hay un vídeo que te explica cómo hacerlo.
+
+685
+01:10:58.560 --> 01:11:04.240
+Adelante, eh, cuando acabe el podcast y hacerlo el que tenga a la suerte, de tener una suerte.
+
+686
+01:11:04.240 --> 01:11:07.800
+Es decir, que tiene que ser un iPhone, pues, sí, así por lo menos, si fuera un Android, pues,
+
+687
+01:11:07.800 --> 01:11:10.960
+así valdría para algo el Android, para la cámara de la suerte.
+
+688
+01:11:10.960 --> 01:11:16.000
+De todo manera, como por eso me parece bien, pero como práctico me parece una tontería.
+
+689
+01:11:16.000 --> 01:11:19.640
+Sí, porguita, a ver, eso es por si acaso.
+
+690
+01:11:19.640 --> 01:11:25.200
+Tienes una cámara específica al uso, adoc, que te vale 49 euros, pero tú vas a en
+
+691
+01:11:26.160 --> 01:11:27.480
+GPU 2499, eh.
+
+692
+01:11:27.480 --> 01:11:30.160
+¿No?
+
+693
+01:11:30.160 --> 01:11:37.640
+A mí me han dicho, eh, y no escoya, que vale cualquier cámara lo detect de estas últimas.
+
+694
+01:11:37.640 --> 01:11:42.280
+Y que yo creo que en un momento dado, eh, al no haber acceso, y es que es verdad, que los
+
+695
+01:11:42.280 --> 01:11:46.520
+accesores, por ejemplo, en mi tienda no hay de las switch, pues, que antes de compártela
+
+696
+01:11:46.520 --> 01:11:49.560
+original, si es que te la quieres comprar, pues, hacé una prueba con el iPhone X,
+
+697
+01:11:49.560 --> 01:11:55.200
+como modo experimental, si es allá a conectarlo ni simplemente bologicamente, pues coge cualquier
+
+698
+01:11:55.200 --> 01:11:59.440
+web con el campo de casa, si te funciona y en el supuesto caso de que quieras probar
+
+699
+01:11:59.440 --> 01:12:08.200
+la versión está del vídeo del vídeo jugando viendo, pues que te pongas el ada, que te
+
+700
+01:12:08.200 --> 01:12:15.840
+quiere ver como juegas a ti mismo, no porque era mejorado mucho ese tema de integración
+
+701
+01:12:15.840 --> 01:12:21.440
+en cuanto a la partada online de poder visualizar la cara en pequeño de las personas con
+
+702
+01:12:21.440 --> 01:12:28.840
+caten de juegas contra en Mario Kart War y bueno pues parece chulo y si en ese momento
+
+703
+01:12:28.840 --> 01:12:33.080
+tienes cámara y quieres el iPhone pues hombre, 1500 seguros destinados a la cámara, pues
+
+704
+01:12:33.080 --> 01:12:39.920
+si tienes un ultra de un Samsung 25, se está bien, un iPhone es jodido, pero no haber,
+
+705
+01:12:39.920 --> 01:12:43.040
+pues tiene un iPhone, hay muchos de nosotros tenemos algún iPhone escondido porque
+
+706
+01:12:43.040 --> 01:12:47.680
+nos vamos a hacer con él y podemos darle uso en eso, con USB-C y con el mejor de la clave,
+
+707
+01:12:47.680 --> 01:12:55.400
+siempre hay altadores, dos en de lighting a USB-C, tenemos que ver si funciona, pero en cualquier
+
+708
+01:12:55.400 --> 01:13:01.160
+caso, yo prefiero que funciona que no no funcione, pero ahí ya cada uno, la siguiente noticia es
+
+709
+01:13:01.160 --> 01:13:09.160
+que PlayStation ya permite pagar con Apple Pay en la PlayStation Store, es de tu PlayStation 4
+
+710
+01:13:09.160 --> 01:13:14.640
+y 5, pero ahora ya es oficial, cuando lo comentamos se estaba aparejando la idea, ahora ya es
+
+711
+01:13:14.640 --> 01:13:22.160
+oficial y lo vimos en primicia, no, ojo, eh, que más que más te venden más, gracias
+
+712
+01:13:22.160 --> 01:13:29.160
+frente a un poquito, se han montado un misterio, y lo bonito que ha quedado, me ha puesto
+
+713
+01:13:29.160 --> 01:13:33.880
+hasta ahí efectos de sonido, el bueno de Dani, ¿cómo funciona esto? pues nada, al finalizar
+
+714
+01:13:33.880 --> 01:13:38.600
+la compra, la consola muestra un código QR que se escanea con el iPhone y el iPad y se
+
+715
+01:13:38.600 --> 01:13:45.120
+confirma el pago mediante THD o Face ID, tendo del tipo de dispositivo que lo hagas,
+
+716
+01:13:45.120 --> 01:13:52.120
+otra forma más, otra forma más de implementar el Apple Pay en todos los lados, que creo que
+
+717
+01:13:52.120 --> 01:13:56.520
+todo lo que tiene el iPhone, incluso en marcus que tiene un Samsung, quiere pagar con Apple Pay
+
+718
+01:13:56.520 --> 01:14:03.040
+y por lo que es mejor que Samsung Pay o Google Pay, estoy esperando la respuesta a marcus.
+
+719
+01:14:04.040 --> 01:14:08.640
+Y la última noticia, la resolución de la cámara de las fictos, que dice que la que
+
+720
+01:14:08.640 --> 01:14:13.000
+tiene forma de planta carníbora, que creo que es inferior a la que no es planta carníbora,
+
+721
+01:14:13.000 --> 01:14:21.880
+es 40 por 480 pixel, es 59 en la cámara, sí, 599 en la cámara, pero si es de verdad que
+
+722
+01:14:21.880 --> 01:14:29.000
+480 es por la con alguien, pero esta cámara tiene menos resolución que la que no es la
+
+723
+01:14:29.000 --> 01:14:35.280
+planta carníbora, la negra tiene más resolución. La negra me hace que 720, pero no, tampoco,
+
+724
+01:14:35.280 --> 01:14:44.000
+bueno, menos llega a HD, sí, sí, por lo menos llega a HD, total para lo de CDRG, no
+
+725
+01:14:44.000 --> 01:14:47.840
+perdemos tampoco mucho. Y entonces esta cámara, cuánto Julia tiene.
+
+726
+01:14:47.840 --> 01:14:57.320
+Ni un Julia, ni un Julia. Y la otra noticia rápida que tengo por aquí, antes de acabar el programa,
+
+727
+01:14:57.320 --> 01:15:02.360
+es que Snapchat llega por fin a Apple Watch, es algo que todo el mundo había deseado,
+
+728
+01:15:02.360 --> 01:15:07.080
+bueno, aquellas personas que sigan utilizando Snapchat por alguna raya, rara razon,
+
+729
+01:15:08.280 --> 01:15:12.680
+por utilizarlo desde Apple Watch, ahí está.
+
+730
+01:15:12.680 --> 01:15:19.480
+No te rías, porque yo estoy deseando que las aplicaciones que haya para Apple Watch aparte de
+
+731
+01:15:19.480 --> 01:15:27.880
+nuestra merjan y cada vez las haya más y más y más, porque eso es síntoma, cada uno
+
+732
+01:15:27.880 --> 01:15:35.160
+que elija la plataforma que quiera en cuanto a conectividad, en este caso de en cuanto a sociabilidad
+
+733
+01:15:35.160 --> 01:15:41.480
+social, apartado social de comunicación y de Snapchat, que por ejemplo, Alba, VASPS
+
+734
+01:15:41.480 --> 01:15:44.200
+PR que ganó el PSG además de revista el contenta.
+
+735
+01:15:45.080 --> 01:15:50.040
+Ya dice que no la usa, yo he crezado que ella sí la usaba, que dice que ya no la usa,
+
+736
+01:15:50.040 --> 01:15:53.560
+o sea que ya está, hasta ella no la usa ya, que pena.
+
+737
+01:15:53.560 --> 01:15:58.800
+Imagínate, yo pensaba que estás contenta por esta primicia y resulta que no tienes ni
+
+738
+01:15:58.800 --> 01:16:03.320
+apropos. Yo te digo una cosa, lo mismo que te dije no nati en el grupo de telera, no recuerdo
+
+739
+01:16:03.320 --> 01:16:08.280
+siendo en general o en el de los prime, pero desde que más ganas enfrentadas y tuvo en concreto,
+
+740
+01:16:08.280 --> 01:16:12.760
+está trabajando en una aplicación para el podcast, están saliendo todas las aplicaciones,
+
+741
+01:16:12.760 --> 01:16:15.600
+aleguachap, saldrá Instagram, sal es Snapchat.
+
+742
+01:16:15.600 --> 01:16:17.520
+Una casualidad, eso no.
+
+743
+01:16:17.520 --> 01:16:23.040
+¿Quieres decir? No sé yo, una casualidad es que saque en un podcast diario a alguien,
+
+744
+01:16:23.040 --> 01:16:24.440
+pero quizá en aplicación.
+
+745
+01:16:24.440 --> 01:16:30.000
+Bueno, que somos inspiradores de muchas cosas, a alguien la hará a ti, a cosas y para
+
+746
+01:16:30.000 --> 01:16:32.680
+otros, pues otra aplicación, pues una más.
+
+747
+01:16:32.680 --> 01:16:38.960
+Está claro, está claro. Bueno, pues nada, ya sabes que me gusta cerrar el programa con una
+
+748
+01:16:38.960 --> 01:16:46.800
+aplicación de Apple TV, en este caso pues Apple TV estrena su última, su próxima gran
+
+749
+01:16:46.800 --> 01:16:52.160
+serie de naturaleza, se llama The Wild Wands, que es una serie de seis episodios que
+
+750
+01:16:52.160 --> 01:16:58.160
+llegará al próximo 11 de julio que está presentada por Aldo Kane, excomando de los Royal
+
+751
+01:16:58.160 --> 01:17:04.440
+Marines y bueno, pues esta serie sigue a un equipo de expertos en la vida salvaje, incluyendo
+
+752
+01:17:04.440 --> 01:17:09.920
+a un tecnólogo y a un cineasta, y tal e cual, y muy bien, lo importante aquí es que esto
+
+753
+01:17:09.920 --> 01:17:15.680
+viene de la mano de esta producida por Office Springs Films, que son los responsables de
+
+754
+01:17:15.680 --> 01:17:24.640
+la serie Health at Night in Color, que es increíble, a todos aquellas personas que estén suscritas
+
+755
+01:17:24.640 --> 01:17:31.120
+a Apple TV plus, o que no lo estén y quieran ver, ¿por qué vale lo que vale esa plataforma,
+
+756
+01:17:31.120 --> 01:17:38.640
+que vea esa serie de naturaleza, y que disfrute, pero como un niño pequeño, a menos
+
+757
+01:17:38.640 --> 01:17:44.240
+es mi opinión, así que aquí dejo la recomendación a partir del 11 de junio, podríamos disfrutar
+
+758
+01:17:44.240 --> 01:17:49.960
+de esta nueva serie, yo pienso otra gárbela, así que si queréis que haga un arribo de
+
+759
+01:17:49.960 --> 01:17:58.480
+la misma, me lo decís, y escribo un artículo para manzanasenfrentadas.com, y por eso es
+
+760
+01:17:58.480 --> 01:18:04.720
+mi opinión. O, ¿tanto eso? Genial, no soy una menebata, venía arriba, al final siempre hay alguien
+
+761
+01:18:04.720 --> 01:18:10.240
+que se emociona, si no es por una gás pasada. La naturaleza me puede. Sí, sí, mira, es que hasta
+
+762
+01:18:10.240 --> 01:18:17.720
+sus citas las masas, el domingo es pejo está sorprendido. ¡Oh, tía! Mira José, José que está
+
+763
+01:18:17.720 --> 01:18:22.880
+anechado, ha debido a ir que nos metíamos con él, le han sirvado a los oídos y ha dicho, me meto,
+
+764
+01:18:23.880 --> 01:18:32.040
+dice, ¿víjate un musco? Detrás del musco, como diría, el bueno de José Mota, ¿verdad?
+
+765
+01:18:34.280 --> 01:18:35.880
+Muy buena, José Mota, ¿qué es eso?
+
+766
+01:18:35.880 --> 01:18:44.600
+Una de cristal, nos dice domingo es pejo, sí, sí, sí, venimos. Vengo, pues hasta aquí podemos leer,
+
+767
+01:18:44.600 --> 01:18:51.680
+¿no si si tenéis algo más que decir vosotros? Sí, simplemente que os esperamos que
+
+768
+01:18:52.280 --> 01:18:57.040
+intentaremos cubrirlo de la mejor forma posible con nuestra plantilla y algún invitado que
+
+769
+01:18:57.040 --> 01:19:03.360
+peste en atentos al grupo de telegram para todas esas novedades que los prínpos tendrán, como siempre,
+
+770
+01:19:03.360 --> 01:19:09.440
+Ronguan en su tiempo, en su forma, pero con algunas anteelación antes de que salga mañana
+
+771
+01:19:09.440 --> 01:19:14.080
+a la 6 de la mañana, que lo está preparando David. De hecho, fíjate, está como una rosa para la
+
+772
+01:19:14.600 --> 01:19:22.720
+sí. Es que tú y le siguen levantado. Y nada, pues yo creo que a no ser que alguien tenga la última
+
+773
+01:19:22.720 --> 01:19:28.800
+palabra, que quedan escasos. ¿Cuánto queda? Estoy en el super nervioso, la verdad, sí, es que es un
+
+774
+01:19:28.800 --> 01:19:38.240
+día, no. Antes le hemos dicho, nos damos iniciando arrancando el programa, le dí dos horas, 18
+
+775
+01:19:38.240 --> 01:19:44.760
+minutos, 19 segundos y 45, cuarenta y cuarenta y cuarenta. Dos días, 18 horas, 19 minutos y
+
+776
+01:19:44.760 --> 01:19:50.800
+cuarenta segundos, es increíble. Entonces, está ya. Esto está a la vuelta de la esquina, pues nada,
+
+777
+01:19:50.800 --> 01:19:58.720
+familia, hasta aquí el programa de hoy, pero que ya hayáis divertido, que recomendéis este
+
+778
+01:19:58.720 --> 01:20:05.880
+podcast a todos vosotros, amigos, cuñados, cuñadas, comeciantes, y nos vemos en directo a las
+
+779
+01:20:05.880 --> 01:20:14.960
+seis y media hora, a pincular, uno hora antes en canarias, el día nueve, lunes, en dos días.
+
+780
+01:20:14.960 --> 01:20:20.840
+Sí, nosotros conectaremos media hora antes a la seis y media, intentaremos, David
+
+781
+01:20:20.840 --> 01:20:27.400
+saldrá como un torpedo de su trabajo y cada uno estará intentando curirlo como decía, para que
+
+782
+01:20:27.400 --> 01:20:33.160
+no nos perdamos nada y podamos disfrutar de una jornada de desarrollo la más interesante del
+
+783
+01:20:33.160 --> 01:20:39.200
+año, como todos sabéis, es el lunes que comienza a la siete y nosotros esa media ahorita la
+
+784
+01:20:39.200 --> 01:20:43.480
+intentaremos compartir con vosotros, al igual que luego cuando finalice unas pequeñas
+
+785
+01:20:43.480 --> 01:20:49.440
+impresiones con, como siempre hemos hecho más tan asefrentadas, solamente puedo dar
+
+786
+01:20:49.440 --> 01:20:51.880
+las gracias y nos vemos allí.
+
+787
+01:20:53.880 --> 01:20:58.120
+Chau, familia, hasta lunes. Hasta lunes familia poner un magnumos la vida.
+
+788
+01:20:58.120 --> 01:21:04.880
+Gracias chicos, lo tenemos, va, queréis quede algo donde se ve que finaliza la música o...
+
+789
+01:21:04.880 --> 01:21:12.000
+Dale, dale, pola, pola, el new, new, new, no, no, aquí ya sabes estar diferente, va.
+
